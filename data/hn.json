@@ -1,95 +1,60 @@
 {
-  "fetched_at": "2026-11-28T07:38:09.056384+00:00",
+  "fetched_at": "2026-11-30T08:01:58.088582+00:00",
   "stories": [
     {
-      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-      "url": "https://unkernel.dev",
-      "summary": "<p>Article URL: <a href=\"https://unkernel.dev\">https://unkernel.dev</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50674218\">https://news.ycombinator.com/item?id=50674218</a></p>\n<p>Points: 165</p>\n<p># Comments: 21</p>",
-      "published": "Sat, 28 Nov 2026 03:19:20 +0000",
+      "title": "Claude and I found a dwarf planet candidate",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "summary": "<p><a href=\"https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/\" rel=\"nofollow\">https://www.scientificamerican.com/article/amateur-astronome...</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50693649\">https://news.ycombi",
+      "published": "Sun, 29 Nov 2026 23:39:37 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-      "summary": "<p>Article URL: <a href=\"https://research.google/blog/supercharging-transformer-residual-connections/\">https://research.google/blog/supercharging-transformer-residual-connections/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50672565\">https://news.ycombinator.com/item?id=50",
-      "published": "Fri, 27 Nov 2026 23:06:29 +0000",
+      "title": "Why I can't sell you a \u20ac1 email inbox",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "summary": "<p>Article URL: <a href=\"https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/\">https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50690685\">https://news.ycombinator.com/item?id=50690685</a></p>\n<p>Points: 792<",
+      "published": "Sun, 29 Nov 2026 18:35:02 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
-      "url": "https://sessiongraph.ai/",
-      "summary": "<p>Article URL: <a href=\"https://sessiongraph.ai/\">https://sessiongraph.ai/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50671651\">https://news.ycombinator.com/item?id=50671651</a></p>\n<p>Points: 45</p>\n<p># Comments: 23</p>",
-      "published": "Fri, 27 Nov 2026 21:07:34 +0000",
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "summary": "<p>Article URL: <a href=\"https://www.expressvpn.com/research/2billion-credentials-exposed\">https://www.expressvpn.com/research/2billion-credentials-exposed</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50690043\">https://news.ycombinator.com/item?id=50690043</a></p>\n<p>Points",
+      "published": "Sun, 29 Nov 2026 17:26:09 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
-      "url": "https://github.com/skeeto/prospero",
-      "summary": "<p>Article URL: <a href=\"https://github.com/skeeto/prospero\">https://github.com/skeeto/prospero</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50671275\">https://news.ycombinator.com/item?id=50671275</a></p>\n<p>Points: 56</p>\n<p># Comments: 20</p>",
-      "published": "Fri, 27 Nov 2026 20:23:14 +0000",
+      "title": "If you want failover to work well, use it often",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "summary": "<p>Article URL: <a href=\"https://bencane.com/posts/2026-11-25-failover-often/\">https://bencane.com/posts/2026-11-25-failover-often/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50689816\">https://news.ycombinator.com/item?id=50689816</a></p>\n<p>Points: 385</p>\n<p># Comments:",
+      "published": "Sun, 29 Nov 2026 17:02:54 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-      "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
-      "summary": "<p>Article URL: <a href=\"https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform\">https://www.oag.state",
-      "published": "Fri, 27 Nov 2026 19:42:25 +0000",
+      "title": "Borland's DOS compilers, rebuilt from their own binaries",
+      "url": "https://github.com/abedegno/borland-reborn",
+      "summary": "<p>Article URL: <a href=\"https://github.com/abedegno/borland-reborn\">https://github.com/abedegno/borland-reborn</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50687448\">https://news.ycombinator.com/item?id=50687448</a></p>\n<p>Points: 229</p>\n<p># Comments: 84</p>",
+      "published": "Sun, 29 Nov 2026 12:51:39 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "False computer-checked proofs",
-      "url": "https://cr.yp.to/proofs/falseccp.html",
-      "summary": "<p>Article URL: <a href=\"https://cr.yp.to/proofs/falseccp.html\">https://cr.yp.to/proofs/falseccp.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50667989\">https://news.ycombinator.com/item?id=50667989</a></p>\n<p>Points: 216</p>\n<p># Comments: 83</p>",
-      "published": "Fri, 27 Nov 2026 15:26:09 +0000",
+      "title": "The state of Rust allocators in 2026: stabilised",
+      "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
+      "summary": "<p>Article URL: <a href=\"https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/\">https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50676130\">https://news.ycombinator.com/item?id=506761",
+      "published": "Sat, 28 Nov 2026 09:42:09 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Show HN: bouncemarket \u2013 a live prediction market game for a bouncing ball",
-      "url": "https://bouncemarket.minhanhday.com/",
-      "summary": "<p>a ball will fall. trade on where it lands.<p>I made this game! Some technical details:<p>The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a small buffer. Every drop is deterministic from its starting position, so rounds can be replayed ",
-      "published": "Fri, 27 Nov 2026 15:01:50 +0000",
+      "title": "New York Ban AI Chatbot Toys for 5 Years",
+      "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+      "summary": "<p>Article URL: <a href=\"https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot\">https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot</a></p>\n<p>Comments UR",
+      "published": "Tue, 24 Nov 2026 21:49:50 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Rayshader 1.0: Exit the Matrix",
-      "url": "https://www.tylermw.com/posts/rayverse/rayshader-1-0-exit-the-matrix.html",
-      "summary": "<p>Article URL: <a href=\"https://www.tylermw.com/posts/rayverse/rayshader-1-0-exit-the-matrix.html\">https://www.tylermw.com/posts/rayverse/rayshader-1-0-exit-the-matrix.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50667371\">https://news.ycombinator.com/item?id=50667371",
-      "published": "Fri, 27 Nov 2026 14:30:20 +0000",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Citro\u00ebn Hydraulic System",
-      "url": "https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html",
-      "summary": "<p>Article URL: <a href=\"https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html\">https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50662313\">https://news.ycombinator.com/item?id=50662313</a>",
-      "published": "Fri, 27 Nov 2026 03:10:19 +0000",
-      "source": "Hacker News"
-    },
-    {
-      "title": "How WinHelp Files Work",
-      "url": "https://quin.fyi/posts/how-winhelp-files-work.html",
-      "summary": "<p>Article URL: <a href=\"https://quin.fyi/posts/how-winhelp-files-work.html\">https://quin.fyi/posts/how-winhelp-files-work.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50654773\">https://news.ycombinator.com/item?id=50654773</a></p>\n<p>Points: 29</p>\n<p># Comments: 23</",
-      "published": "Thu, 26 Nov 2026 12:51:37 +0000",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Show HN: Analysis of Hacker News predictions since 2008",
-      "url": "https://hnpredictions.com/",
-      "summary": "<p>I've always been curious about market and technology predictions so I made HN Predictions.<p>I made it (prompted) in Antigravity using Gemini 4 Neon (High) orchestrator, and it took about 4 to 6 hours. Everything is hosted on Google Cloud and uses Vertex API and various Gemini models (still exper",
-      "published": "Tue, 24 Nov 2026 19:46:54 +0000",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Loom seamlessly combines weaving, knitting and braiding",
-      "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
-      "summary": "<p>Article URL: <a href=\"https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding\">https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50632052\">h",
-      "published": "Tue, 24 Nov 2026 18:10:45 +0000",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Build your own amp modeler: $78 DIY pedal kit from TONE3000",
-      "url": "https://www.guitarworld.com/gear/guitar-pedals/tone3000-daisy-audio-diy-pedal-kit",
-      "summary": "<p>Article URL: <a href=\"https://www.guitarworld.com/gear/guitar-pedals/tone3000-daisy-audio-diy-pedal-kit\">https://www.guitarworld.com/gear/guitar-pedals/tone3000-daisy-audio-diy-pedal-kit</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50631823\">https://news.ycombinator.com/",
-      "published": "Tue, 24 Nov 2026 17:55:27 +0000",
+      "title": "Mass Destruction of Weapons",
+      "url": "https://computer.rip/2026-11-22-mass-destruction-of-weapons.html",
+      "summary": "<p>Article URL: <a href=\"https://computer.rip/2026-11-22-mass-destruction-of-weapons.html\">https://computer.rip/2026-11-22-mass-destruction-of-weapons.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50617489\">https://news.ycombinator.com/item?id=50617489</a></p>\n<p>Points",
+      "published": "Mon, 23 Nov 2026 19:17:04 +0000",
       "source": "Hacker News"
     }
   ]

@@ -1,69 +1,69 @@
 {
-  "fetched_at": "2026-11-28T07:38:35.488683+00:00",
+  "fetched_at": "2026-11-30T08:02:22.223464+00:00",
   "hot_topics": [
+    {
+      "type": "repo",
+      "title": "morluto/rea",
+      "description": "Reverse engineer anything with agents, from app behavior down to native binaries",
+      "url": "https://github.com/morluto/rea",
+      "big_question": "How can LLM agents automate the reverse engineering of native binaries to accelerate security research?",
+      "head_fake": "\ud83d\udd0d Agent-driven RE is here"
+    },
     {
       "type": "repo",
       "title": "obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "url": "https://github.com/obra/superpowers",
-      "big_question": "How can structured agentic skills reduce the cognitive load of complex software development tasks?",
-      "head_fake": "\ud83e\udde0 Structuring agent skills for better dev workflows"
-    },
-    {
-      "type": "repo",
-      "title": "public-apis/public-apis",
-      "description": "A collective list of free APIs",
-      "url": "https://github.com/public-apis/public-apis",
-      "big_question": "What are the most underrated free APIs for building rapid prototypes?",
-      "head_fake": "\ud83c\udf10 The ultimate cheat sheet for free API integration"
+      "big_question": "Can structured agentic frameworks standardize software development workflows for student teams?",
+      "head_fake": "\ud83d\ude80 Structured agentic dev"
     },
     {
       "type": "hn",
-      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-      "description": "Article URL: https://unkernel.dev",
-      "url": "https://unkernel.dev",
-      "big_question": "What are the performance implications of running a full Linux kernel in a browser environment?",
-      "head_fake": "\ud83d\udc27 Linux in the browser? The WebAssembly frontier"
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "description": "A massive data breach exposes nearly two billion credentials in a publicly accessible database.",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "big_question": "What are the immediate security implications of this breach for student accounts and how should they mitigate risk?",
+      "head_fake": "\u26a0\ufe0f 2B credentials leaked"
     },
     {
       "type": "hn",
-      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "description": "Article URL: https://research.google/blog/supercharging-transformer-residual-connections/",
-      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-      "big_question": "How does DeepCrossAttention optimize transformer efficiency without sacrificing accuracy?",
-      "head_fake": "\u26a1 3x faster transformers via DeepCrossAttention"
+      "title": "The state of Rust allocators in 2026: stabilised",
+      "description": "An analysis of the current state of Rust allocators, noting their stabilization in 2026.",
+      "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
+      "big_question": "How does the stabilization of Rust allocators impact performance-critical applications for CS students?",
+      "head_fake": "\ud83e\udd80 Rust allocators stable"
     },
     {
       "type": "competition",
-      "title": "hackaTUM 2026",
-      "description": "https://hackatum26.devpost.com/",
-      "url": "https://hackatum26.devpost.com/",
-      "big_question": "What are the key themes for hackaTUM 2026 and how can students prepare effectively?",
-      "head_fake": "\ud83c\udfc6 Prepping for hackaTUM 2026: What to build"
+      "title": "OBSCURA: Satellite AI Research Challenge",
+      "description": "A research challenge focused on applying AI to satellite data and space technology.",
+      "url": "https://obscura.devpost.com/",
+      "big_question": "How can AI models be optimized for processing large-scale satellite imagery in real-time?",
+      "head_fake": "\ud83d\udef0\ufe0f Satellite AI Challenge"
     },
     {
       "type": "bugbounty",
       "title": "Twilio",
-      "description": "https://hackerone.com/twilio",
+      "description": "Bug bounty program for Twilio, a global cloud communications platform.",
       "url": "https://hackerone.com/twilio",
-      "big_question": "What are the common vulnerability classes in communication platforms like Twilio?",
-      "head_fake": "\ud83d\udee1\ufe0f Hunting bugs in Twilio's communication stack"
+      "big_question": "What are the common security vulnerabilities in cloud communication APIs that students can explore?",
+      "head_fake": "\ud83d\udcb8 Twilio Bounty Open"
     },
     {
       "type": "floater",
-      "title": "The Rise of Agentic Coding",
-      "description": "A trend analysis of how AI agents are changing the way developers write and review code.",
-      "url": "https://example.com/agentic-coding-trend",
-      "big_question": "Will agentic coding tools replace traditional IDEs in the next five years?",
-      "head_fake": "\ud83e\udd16 The shift from coding to directing AI agents"
+      "title": "Daily CS Tip",
+      "description": "Remember to commit small, atomic changes to your version control to maintain a clean history.",
+      "url": "https://github.com/git/git",
+      "big_question": "How does atomic version control improve collaboration in student group projects?",
+      "head_fake": "\ud83d\udca1 Git Tip of the Day"
     },
     {
       "type": "floater",
-      "title": "WebAssembly Beyond the Browser",
-      "description": "Exploring the use cases of WebAssembly in server-side applications and edge computing.",
-      "url": "https://example.com/wasm-beyond-browser",
-      "big_question": "How is WebAssembly reshaping cloud-native architectures?",
-      "head_fake": "\ud83c\udf0d WebAssembly's role in the next generation of cloud computing"
+      "title": "Study Break Reminder",
+      "description": "Take a 5-minute break every hour to maintain focus and prevent burnout during coding sessions.",
+      "url": "https://www.pomodoro.com/",
+      "big_question": "What is the optimal work-break ratio for maximizing coding productivity?",
+      "head_fake": "\u2615 Time for a break"
     }
   ]
 }
