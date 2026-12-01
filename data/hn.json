@@ -1,60 +1,81 @@
 {
-  "fetched_at": "2026-11-30T08:01:58.088582+00:00",
+  "fetched_at": "2026-12-01T15:56:58.146030+00:00",
   "stories": [
     {
-      "title": "Claude and I found a dwarf planet candidate",
-      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-      "summary": "<p><a href=\"https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/\" rel=\"nofollow\">https://www.scientificamerican.com/article/amateur-astronome...</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50693649\">https://news.ycombi",
-      "published": "Sun, 29 Nov 2026 23:39:37 +0000",
+      "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+      "summary": "<p>Article URL: <a href=\"https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html\">https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50713966\">https://news.ycombinator.com/item?id=50713966</a></p>\n<p>Points: 178</p",
+      "published": "Tue, 01 Dec 2026 12:13:00 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Why I can't sell you a \u20ac1 email inbox",
-      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
-      "summary": "<p>Article URL: <a href=\"https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/\">https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50690685\">https://news.ycombinator.com/item?id=50690685</a></p>\n<p>Points: 792<",
-      "published": "Sun, 29 Nov 2026 18:35:02 +0000",
+      "title": "Show HN: A GUI for polishing the text your coding agent writes",
+      "url": "https://draftmux.raine.dev/",
+      "summary": "<p>Article URL: <a href=\"https://draftmux.raine.dev/\">https://draftmux.raine.dev/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50713581\">https://news.ycombinator.com/item?id=50713581</a></p>\n<p>Points: 117</p>\n<p># Comments: 41</p>",
+      "published": "Tue, 01 Dec 2026 11:29:50 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Nearly 2B credentials exposed in a publicly accessible database",
-      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
-      "summary": "<p>Article URL: <a href=\"https://www.expressvpn.com/research/2billion-credentials-exposed\">https://www.expressvpn.com/research/2billion-credentials-exposed</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50690043\">https://news.ycombinator.com/item?id=50690043</a></p>\n<p>Points",
-      "published": "Sun, 29 Nov 2026 17:26:09 +0000",
+      "title": "Goals don't work. Rely on your values",
+      "url": "https://adam.ci/train/goals-do-not-work/",
+      "summary": "<p>Article URL: <a href=\"https://adam.ci/train/goals-do-not-work/\">https://adam.ci/train/goals-do-not-work/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50713342\">https://news.ycombinator.com/item?id=50713342</a></p>\n<p>Points: 180</p>\n<p># Comments: 68</p>",
+      "published": "Tue, 01 Dec 2026 11:00:09 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "If you want failover to work well, use it often",
-      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
-      "summary": "<p>Article URL: <a href=\"https://bencane.com/posts/2026-11-25-failover-often/\">https://bencane.com/posts/2026-11-25-failover-often/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50689816\">https://news.ycombinator.com/item?id=50689816</a></p>\n<p>Points: 385</p>\n<p># Comments:",
-      "published": "Sun, 29 Nov 2026 17:02:54 +0000",
+      "title": "Hetzner Inference API",
+      "url": "https://www.hetzner.com/ai/inference-api/",
+      "summary": "<p>Article URL: <a href=\"https://www.hetzner.com/ai/inference-api/\">https://www.hetzner.com/ai/inference-api/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50712416\">https://news.ycombinator.com/item?id=50712416</a></p>\n<p>Points: 398</p>\n<p># Comments: 136</p>",
+      "published": "Tue, 01 Dec 2026 08:51:47 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Borland's DOS compilers, rebuilt from their own binaries",
-      "url": "https://github.com/abedegno/borland-reborn",
-      "summary": "<p>Article URL: <a href=\"https://github.com/abedegno/borland-reborn\">https://github.com/abedegno/borland-reborn</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50687448\">https://news.ycombinator.com/item?id=50687448</a></p>\n<p>Points: 229</p>\n<p># Comments: 84</p>",
-      "published": "Sun, 29 Nov 2026 12:51:39 +0000",
+      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+      "url": "https://blog.cloudflare.com/open-clairic/",
+      "summary": "<p>Article URL: <a href=\"https://blog.cloudflare.com/open-clairic/\">https://blog.cloudflare.com/open-clairic/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50710269\">https://news.ycombinator.com/item?id=50710269</a></p>\n<p>Points: 242</p>\n<p># Comments: 48</p>",
+      "published": "Tue, 01 Dec 2026 03:08:58 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "The state of Rust allocators in 2026: stabilised",
-      "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
-      "summary": "<p>Article URL: <a href=\"https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/\">https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50676130\">https://news.ycombinator.com/item?id=506761",
-      "published": "Sat, 28 Nov 2026 09:42:09 +0000",
+      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "summary": "<p>Article URL: <a href=\"https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf\">https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf</a></p>\n<p>Comments URL: <a href=\"https://news.ycomb",
+      "published": "Mon, 30 Nov 2026 23:00:42 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "New York Ban AI Chatbot Toys for 5 Years",
-      "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
-      "summary": "<p>Article URL: <a href=\"https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot\">https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot</a></p>\n<p>Comments UR",
-      "published": "Tue, 24 Nov 2026 21:49:50 +0000",
+      "title": "Usb2shell: Root on Linux from a USB Plug-In",
+      "url": "https://usb2shell.com/",
+      "summary": "<p>Article URL: <a href=\"https://usb2shell.com/\">https://usb2shell.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50706614\">https://news.ycombinator.com/item?id=50706614</a></p>\n<p>Points: 332</p>\n<p># Comments: 143</p>",
+      "published": "Mon, 30 Nov 2026 21:26:04 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Mass Destruction of Weapons",
-      "url": "https://computer.rip/2026-11-22-mass-destruction-of-weapons.html",
-      "summary": "<p>Article URL: <a href=\"https://computer.rip/2026-11-22-mass-destruction-of-weapons.html\">https://computer.rip/2026-11-22-mass-destruction-of-weapons.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50617489\">https://news.ycombinator.com/item?id=50617489</a></p>\n<p>Points",
-      "published": "Mon, 23 Nov 2026 19:17:04 +0000",
+      "title": "CrowdGPT \u2013 A Collaboratively Trained AI",
+      "url": "https://www.crowdgpt.net/",
+      "summary": "<p>Article URL: <a href=\"https://www.crowdgpt.net/\">https://www.crowdgpt.net/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50705136\">https://news.ycombinator.com/item?id=50705136</a></p>\n<p>Points: 548</p>\n<p># Comments: 208</p>",
+      "published": "Mon, 30 Nov 2026 19:48:01 +0000",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Finding and fixing Android memory leaks with Perfetto, SQL, and AI agents",
+      "url": "https://perfetto.dev/blog/hunting-android-memory-leaks",
+      "summary": "<p>Article URL: <a href=\"https://perfetto.dev/blog/hunting-android-memory-leaks\">https://perfetto.dev/blog/hunting-android-memory-leaks</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50701614\">https://news.ycombinator.com/item?id=50701614</a></p>\n<p>Points: 9</p>\n<p># Comment",
+      "published": "Mon, 30 Nov 2026 16:07:12 +0000",
+      "source": "Hacker News"
+    },
+    {
+      "title": "The Exponential Rise of Agent Instruction Files",
+      "url": "https://homes.cs.washington.edu/~reshabh/posts/exponential-rise-of-agent-instruction-files.html",
+      "summary": "<p>Article URL: <a href=\"https://homes.cs.washington.edu/~reshabh/posts/exponential-rise-of-agent-instruction-files.html\">https://homes.cs.washington.edu/~reshabh/posts/exponential-rise-of-agent-instruction-files.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50688056\">h",
+      "published": "Sun, 29 Nov 2026 14:10:50 +0000",
+      "source": "Hacker News"
+    },
+    {
+      "title": "'Big fat lady' hawk who ate too many chickens to fly soars free once again",
+      "url": "https://www.cbc.ca/radio/asithappens/hefty-hawk-released-9.7439479",
+      "summary": "<p>Article URL: <a href=\"https://www.cbc.ca/radio/asithappens/hefty-hawk-released-9.7439479\">https://www.cbc.ca/radio/asithappens/hefty-hawk-released-9.7439479</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50680403\">https://news.ycombinator.com/item?id=50680403</a></p>\n<p>Po",
+      "published": "Sat, 28 Nov 2026 18:17:16 +0000",
       "source": "Hacker News"
     }
   ]

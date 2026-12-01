@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T08:01:51.435434+00:00",
+  "fetched_at": "2026-12-01T15:56:56.306126+00:00",
   "bug_bounties": [
     {
       "title": "Omarchy",
@@ -1036,6 +1036,12 @@
     {
       "title": "Quora",
       "url": "https://hackerone.com/quora",
+      "bounty": "Bounty offered",
+      "source": "HackerOne"
+    },
+    {
+      "title": "Brave Software",
+      "url": "https://hackerone.com/brave",
       "bounty": "Bounty offered",
       "source": "HackerOne"
     },
@@ -3110,12 +3116,6 @@
       "source": "Intigriti"
     },
     {
-      "title": "Axel Springer National Media & Tech",
-      "url": "https://www.intigriti.com/programs/axelspringerse/nmt/detail",
-      "bounty": "\u20ac2,500",
-      "source": "Intigriti"
-    },
-    {
       "title": "Axel Springer SE Vulnerability Disclosure Program",
       "url": "https://www.intigriti.com/programs/axelspringerse/axelspringersevulnerabilitydisclosureprogram/detail",
       "bounty": "Bounty offered",
@@ -3236,6 +3236,12 @@
       "source": "Intigriti"
     },
     {
+      "title": "DataCamp",
+      "url": "https://www.intigriti.com/programs/datacamp/datacamp/detail",
+      "bounty": "\u20ac1,500",
+      "source": "Intigriti"
+    },
+    {
       "title": "De Morgen",
       "url": "https://www.intigriti.com/programs/dpgm/demorgen/detail",
       "bounty": "\u20ac2,200",
@@ -3353,12 +3359,6 @@
       "title": "HRS Group VDP",
       "url": "https://www.intigriti.com/programs/hrsgroup/hrsgroupvdp/detail",
       "bounty": "Bounty offered",
-      "source": "Intigriti"
-    },
-    {
-      "title": "Here Technologies",
-      "url": "https://www.intigriti.com/programs/heretechnologies/heretechnologies/detail",
-      "bounty": "\u20ac2,000",
       "source": "Intigriti"
     },
     {
@@ -3533,6 +3533,12 @@
       "title": "Nexuzhealth Web PACS",
       "url": "https://www.intigriti.com/programs/uz%20leuven/nexuzhealthwebpacs/detail",
       "bounty": "\u20ac1,000",
+      "source": "Intigriti"
+    },
+    {
+      "title": "Ninja Kiwi Games Bug Bounty program",
+      "url": "https://www.intigriti.com/programs/ninjakiwigames/ninjakiwigames/detail",
+      "bounty": "\u20ac4,125",
       "source": "Intigriti"
     },
     {
@@ -3773,6 +3779,12 @@
       "title": "Tweakers",
       "url": "https://www.intigriti.com/programs/dpgm/tweakers/detail",
       "bounty": "\u20ac2,200",
+      "source": "Intigriti"
+    },
+    {
+      "title": "UZ Leuven",
+      "url": "https://www.intigriti.com/programs/uz%20leuven/uzleuven/detail",
+      "bounty": "\u20ac5,000",
       "source": "Intigriti"
     },
     {

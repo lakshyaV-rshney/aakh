@@ -1,74 +1,74 @@
 {
-  "fetched_at": "2026-11-30T08:01:54.930335+00:00",
+  "fetched_at": "2026-12-01T15:56:59.655883+00:00",
   "competitions": [
     {
-      "title": "OBSCURA: Satellite AI Research Challenge",
-      "url": "https://obscura.devpost.com/",
-      "deadline": "Nov 18 - 30, 2026",
-      "prize": "$50",
+      "title": "thanksgiving thank you hackathon",
+      "url": "https://thanksgiving-hackathon.devpost.com/",
+      "deadline": "Nov 27 - Dec 01, 2026",
+      "prize": "$0",
       "source": "Devpost"
     },
     {
-      "title": "Bath Game Jam 2026",
-      "url": "https://jam26.devpost.com/",
-      "deadline": "Nov 23 - 30, 2026",
-      "prize": "\u00a30",
+      "title": "Code for Change",
+      "url": "https://code-for-change-global.devpost.com/",
+      "deadline": "Nov 05 - Dec 01, 2026",
+      "prize": "$200",
       "source": "Devpost"
     },
     {
-      "title": "KickStart 2026",
-      "url": "https://kickstart-2026.devpost.com/",
-      "deadline": "Nov 26 - 30, 2026",
-      "prize": "$CAD 1,500",
+      "title": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
+      "url": "https://ml-build-challenge-4.devpost.com/",
+      "deadline": "Nov 01 - Dec 02, 2026",
+      "prize": "$0",
+      "source": "Devpost"
+    },
+    {
+      "title": "Fanshawe Hacks",
+      "url": "https://fanshawe-hacks.devpost.com/",
+      "deadline": "Nov 25 - Dec 03, 2026",
+      "prize": "$0",
+      "source": "Devpost"
+    },
+    {
+      "title": "DIU Dev Meetup 2026",
+      "url": "https://diu-devthon.devpost.com/",
+      "deadline": "Nov 22 - Dec 03, 2026",
+      "prize": "$0",
+      "source": "Devpost"
+    },
+    {
+      "title": "LaunchPad Hacks (580k In Prizes!)",
+      "url": "https://launchpad-hacks.devpost.com/",
+      "deadline": "Oct 16 - Dec 04, 2026",
+      "prize": "$300",
       "source": "Devpost"
     },
     {
       "title": "Creators AI Winter Challenge ",
       "url": "https://creators-ai-winter-challenge.devpost.com/",
-      "deadline": "Nov 19 - 30, 2026",
+      "deadline": "Nov 19 - Dec 04, 2026",
       "prize": "$0",
       "source": "Devpost"
     },
     {
-      "title": "#BuildHybridAI 2026",
-      "url": "https://firebasehybridaihackathon.devpost.com/",
-      "deadline": "Nov 11 - 30, 2026",
-      "prize": "$30,000",
+      "title": "Kiroween 2026",
+      "url": "https://kiroween.devpost.com/",
+      "deadline": "Oct 30 - Dec 04, 2026",
+      "prize": "$100,000",
       "source": "Devpost"
     },
     {
-      "title": "National Hackathon 2026: AWS Student Builder Group COMSATS Sahiwal \u00d7 ILC\u00d7Devsinc",
-      "url": "https://aws-sbg-cui-sahiwal-hack-2026.devpost.com/",
-      "deadline": "Nov 26 - 30, 2026",
+      "title": "PIXL Project Showcase",
+      "url": "https://pixl-project-showcase.devpost.com/",
+      "deadline": "Nov 30 - Dec 04, 2026",
       "prize": "$0",
       "source": "Devpost"
     },
     {
-      "title": "Code For DFW",
-      "url": "https://code-for-dfw.devpost.com/",
-      "deadline": "Oct 20 - Nov 30, 2026",
+      "title": "AI for Medicine: A Global Student Hackathon on the Future of Care",
+      "url": "https://ai-for-medicine.devpost.com/",
+      "deadline": "Nov 04 - Dec 04, 2026",
       "prize": "$0",
-      "source": "Devpost"
-    },
-    {
-      "title": "305 Veterans Hackathon Edition November 2026 \u2014 305Hackathons.vercel.app",
-      "url": "https://305veteransnov2026.devpost.com/",
-      "deadline": "Nov 01 - 30, 2026",
-      "prize": "$0",
-      "source": "Devpost"
-    },
-    {
-      "title": "IdeaLab Hacks",
-      "url": "https://idealab-hacks.devpost.com/",
-      "deadline": "Nov 04 - 30, 2026",
-      "prize": "$0",
-      "source": "Devpost"
-    },
-    {
-      "title": "Acodemic X KeebsforWater Global SDG Hackathon",
-      "url": "https://hackathon-draft-32215.devpost.com/",
-      "deadline": "Nov 23 - 30, 2026",
-      "prize": "$35",
       "source": "Devpost"
     }
   ]
