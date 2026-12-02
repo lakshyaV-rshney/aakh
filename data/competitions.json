@@ -1,24 +1,10 @@
 {
-  "fetched_at": "2026-12-01T15:56:59.655883+00:00",
+  "fetched_at": "2026-12-02T21:35:15.260860+00:00",
   "competitions": [
     {
-      "title": "thanksgiving thank you hackathon",
-      "url": "https://thanksgiving-hackathon.devpost.com/",
-      "deadline": "Nov 27 - Dec 01, 2026",
-      "prize": "$0",
-      "source": "Devpost"
-    },
-    {
-      "title": "Code for Change",
-      "url": "https://code-for-change-global.devpost.com/",
-      "deadline": "Nov 05 - Dec 01, 2026",
-      "prize": "$200",
-      "source": "Devpost"
-    },
-    {
-      "title": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
-      "url": "https://ml-build-challenge-4.devpost.com/",
-      "deadline": "Nov 01 - Dec 02, 2026",
+      "title": "TestSubmissionHackathon",
+      "url": "https://testsubmissionhackathon.devpost.com/",
+      "deadline": "Dec 02, 2026",
       "prize": "$0",
       "source": "Devpost"
     },
@@ -37,17 +23,17 @@
       "source": "Devpost"
     },
     {
-      "title": "LaunchPad Hacks (580k In Prizes!)",
-      "url": "https://launchpad-hacks.devpost.com/",
-      "deadline": "Oct 16 - Dec 04, 2026",
-      "prize": "$300",
-      "source": "Devpost"
-    },
-    {
       "title": "Creators AI Winter Challenge ",
       "url": "https://creators-ai-winter-challenge.devpost.com/",
       "deadline": "Nov 19 - Dec 04, 2026",
       "prize": "$0",
+      "source": "Devpost"
+    },
+    {
+      "title": "LaunchPad Hacks (580k In Prizes!)",
+      "url": "https://launchpad-hacks.devpost.com/",
+      "deadline": "Oct 16 - Dec 04, 2026",
+      "prize": "$300",
       "source": "Devpost"
     },
     {
@@ -69,6 +55,20 @@
       "url": "https://ai-for-medicine.devpost.com/",
       "deadline": "Nov 04 - Dec 04, 2026",
       "prize": "$0",
+      "source": "Devpost"
+    },
+    {
+      "title": "Artificiathon 2026",
+      "url": "https://artificiathon-2026.devpost.com/",
+      "deadline": "Nov 29 - Dec 05, 2026",
+      "prize": "$0",
+      "source": "Devpost"
+    },
+    {
+      "title": "The Dawn of Superintelligence | Kaya AI Grand Challenge ",
+      "url": "https://kaya-ai-grand-challenge.devpost.com/",
+      "deadline": "Nov 29 - Dec 06, 2026",
+      "prize": "$3,000",
       "source": "Devpost"
     }
   ]

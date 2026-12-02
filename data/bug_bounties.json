@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T15:56:56.306126+00:00",
+  "fetched_at": "2026-12-02T21:35:12.200172+00:00",
   "bug_bounties": [
     {
       "title": "Omarchy",
@@ -398,6 +398,12 @@
       "source": "HackerOne"
     },
     {
+      "title": "Abercrombie & Fitch Bug Bounty",
+      "url": "https://hackerone.com/abercrombie_fitch_bbp",
+      "bounty": "Bounty offered",
+      "source": "HackerOne"
+    },
+    {
       "title": "Yuga Labs",
       "url": "https://hackerone.com/yuga_labs",
       "bounty": "Bounty offered",
@@ -466,6 +472,12 @@
     {
       "title": "Compass",
       "url": "https://hackerone.com/compass-bbp",
+      "bounty": "Bounty offered",
+      "source": "HackerOne"
+    },
+    {
+      "title": "Corporate Tools",
+      "url": "https://hackerone.com/corporatetools",
       "bounty": "Bounty offered",
       "source": "HackerOne"
     },
@@ -3116,6 +3128,12 @@
       "source": "Intigriti"
     },
     {
+      "title": "Axel Springer National Media & Tech",
+      "url": "https://www.intigriti.com/programs/axelspringerse/nmt/detail",
+      "bounty": "\u20ac2,500",
+      "source": "Intigriti"
+    },
+    {
       "title": "Axel Springer SE Vulnerability Disclosure Program",
       "url": "https://www.intigriti.com/programs/axelspringerse/axelspringersevulnerabilitydisclosureprogram/detail",
       "bounty": "Bounty offered",
@@ -3149,12 +3167,6 @@
       "title": "BorgWarner Vulnerability Disclosure Program",
       "url": "https://www.intigriti.com/programs/borgwarner/borgwarnervdp/detail",
       "bounty": "Bounty offered",
-      "source": "Intigriti"
-    },
-    {
-      "title": "Bpost",
-      "url": "https://www.intigriti.com/programs/bpost/dummy/detail",
-      "bounty": "\u20ac1,500",
       "source": "Intigriti"
     },
     {
@@ -3233,12 +3245,6 @@
       "title": "Dashlane Vulnerability Disclosure Program",
       "url": "https://www.intigriti.com/programs/dashlane/dashlanevulnerabilitydisclosureprogram/detail",
       "bounty": "Bounty offered",
-      "source": "Intigriti"
-    },
-    {
-      "title": "DataCamp",
-      "url": "https://www.intigriti.com/programs/datacamp/datacamp/detail",
-      "bounty": "\u20ac1,500",
       "source": "Intigriti"
     },
     {
@@ -3362,6 +3368,12 @@
       "source": "Intigriti"
     },
     {
+      "title": "Here Technologies",
+      "url": "https://www.intigriti.com/programs/heretechnologies/heretechnologies/detail",
+      "bounty": "\u20ac2,000",
+      "source": "Intigriti"
+    },
+    {
       "title": "Het Laatste Nieuws",
       "url": "https://www.intigriti.com/programs/dpgm/hetlaatstenieuws/detail",
       "bounty": "\u20ac2,200",
@@ -3371,6 +3383,12 @@
       "title": "Het Parool",
       "url": "https://www.intigriti.com/programs/dpgm/hetparool/detail",
       "bounty": "\u20ac2,200",
+      "source": "Intigriti"
+    },
+    {
+      "title": "Hex Vulnerability Disclosure Program",
+      "url": "https://www.intigriti.com/programs/hex/hex/detail",
+      "bounty": "Bounty offered",
       "source": "Intigriti"
     },
     {
@@ -3500,6 +3518,12 @@
       "source": "Intigriti"
     },
     {
+      "title": "NVIDIA Public Bug Bounty",
+      "url": "https://www.intigriti.com/programs/nvidia/nvidiapublicbugbounty/detail",
+      "bounty": "$15,000",
+      "source": "Intigriti"
+    },
+    {
       "title": "NVIDIA Vulnerability Disclosure Program",
       "url": "https://www.intigriti.com/programs/nvidia/nvidiavdp/detail",
       "bounty": "Bounty offered",
@@ -3533,12 +3557,6 @@
       "title": "Nexuzhealth Web PACS",
       "url": "https://www.intigriti.com/programs/uz%20leuven/nexuzhealthwebpacs/detail",
       "bounty": "\u20ac1,000",
-      "source": "Intigriti"
-    },
-    {
-      "title": "Ninja Kiwi Games Bug Bounty program",
-      "url": "https://www.intigriti.com/programs/ninjakiwigames/ninjakiwigames/detail",
-      "bounty": "\u20ac4,125",
       "source": "Intigriti"
     },
     {
@@ -3593,12 +3611,6 @@
       "title": "Posten Bring Responsible Disclosure",
       "url": "https://www.intigriti.com/programs/postenbringas/vdp/detail",
       "bounty": "Bounty offered",
-      "source": "Intigriti"
-    },
-    {
-      "title": "Posti Bug Bounty ",
-      "url": "https://www.intigriti.com/programs/posti/postibugbounty/detail",
-      "bounty": "\u20ac2,000",
       "source": "Intigriti"
     },
     {
@@ -3683,6 +3695,12 @@
       "title": "SimScale",
       "url": "https://www.intigriti.com/programs/simscale/simscale/detail",
       "bounty": "\u20ac6,000",
+      "source": "Intigriti"
+    },
+    {
+      "title": "Skoda Auto Bug Bounty Program",
+      "url": "https://www.intigriti.com/programs/skodaauto/skodaautoprivatebugbountyprogram/detail",
+      "bounty": "\u20ac5,000",
       "source": "Intigriti"
     },
     {
@@ -3782,12 +3800,6 @@
       "source": "Intigriti"
     },
     {
-      "title": "UZ Leuven",
-      "url": "https://www.intigriti.com/programs/uz%20leuven/uzleuven/detail",
-      "bounty": "\u20ac5,000",
-      "source": "Intigriti"
-    },
-    {
       "title": "Ubisoft Responsible Disclosure Program",
       "url": "https://www.intigriti.com/programs/ubisoft/ubisoftvdp/detail",
       "bounty": "Bounty offered",
@@ -3803,6 +3815,12 @@
       "title": "Universit\u00e4tsspital Z\u00fcrich VDP",
       "url": "https://www.intigriti.com/programs/universitatsspitalzurich/usz-vdp/detail",
       "bounty": "Bounty offered",
+      "source": "Intigriti"
+    },
+    {
+      "title": "Uphold",
+      "url": "https://www.intigriti.com/programs/Uphold/upholdcom/detail",
+      "bounty": "\u20ac6,000",
       "source": "Intigriti"
     },
     {
@@ -3869,12 +3887,6 @@
       "title": "Yacht",
       "url": "https://www.intigriti.com/programs/randstad/yacht/detail",
       "bounty": "Bounty offered",
-      "source": "Intigriti"
-    },
-    {
-      "title": "Yahoo Bug Bounty",
-      "url": "https://www.intigriti.com/programs/yahoo/yahoobugbounty/detail",
-      "bounty": "$15,000",
       "source": "Intigriti"
     },
     {

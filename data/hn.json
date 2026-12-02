@@ -1,81 +1,109 @@
 {
-  "fetched_at": "2026-12-01T15:56:58.146030+00:00",
+  "fetched_at": "2026-12-02T21:35:43.502958+00:00",
   "stories": [
     {
-      "title": "Squashfs: Fix a lot of AI issues and AI style issues",
-      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-      "summary": "<p>Article URL: <a href=\"https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html\">https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50713966\">https://news.ycombinator.com/item?id=50713966</a></p>\n<p>Points: 178</p",
-      "published": "Tue, 01 Dec 2026 12:13:00 +0000",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "summary": "<p>Article URL: <a href=\"https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html\">https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50736464\">https://news.ycombinator.com/item?id=50736464</a></p>",
+      "published": "Wed, 02 Dec 2026 21:26:00 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Show HN: A GUI for polishing the text your coding agent writes",
-      "url": "https://draftmux.raine.dev/",
-      "summary": "<p>Article URL: <a href=\"https://draftmux.raine.dev/\">https://draftmux.raine.dev/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50713581\">https://news.ycombinator.com/item?id=50713581</a></p>\n<p>Points: 117</p>\n<p># Comments: 41</p>",
-      "published": "Tue, 01 Dec 2026 11:29:50 +0000",
+      "title": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
+      "url": "https://therightsmonster.org/",
+      "summary": "<p>Article URL: <a href=\"https://therightsmonster.org/\">https://therightsmonster.org/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50736019\">https://news.ycombinator.com/item?id=50736019</a></p>\n<p>Points: 8</p>\n<p># Comments: 3</p>",
+      "published": "Wed, 02 Dec 2026 20:55:39 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Goals don't work. Rely on your values",
-      "url": "https://adam.ci/train/goals-do-not-work/",
-      "summary": "<p>Article URL: <a href=\"https://adam.ci/train/goals-do-not-work/\">https://adam.ci/train/goals-do-not-work/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50713342\">https://news.ycombinator.com/item?id=50713342</a></p>\n<p>Points: 180</p>\n<p># Comments: 68</p>",
-      "published": "Tue, 01 Dec 2026 11:00:09 +0000",
+      "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
+      "url": "https://guitarist.tools",
+      "summary": "<p>Article URL: <a href=\"https://guitarist.tools\">https://guitarist.tools</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50735795\">https://news.ycombinator.com/item?id=50735795</a></p>\n<p>Points: 9</p>\n<p># Comments: 0</p>",
+      "published": "Wed, 02 Dec 2026 20:40:38 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Hetzner Inference API",
-      "url": "https://www.hetzner.com/ai/inference-api/",
-      "summary": "<p>Article URL: <a href=\"https://www.hetzner.com/ai/inference-api/\">https://www.hetzner.com/ai/inference-api/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50712416\">https://news.ycombinator.com/item?id=50712416</a></p>\n<p>Points: 398</p>\n<p># Comments: 136</p>",
-      "published": "Tue, 01 Dec 2026 08:51:47 +0000",
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "summary": "<p>Article URL: <a href=\"https://www.dwarkesh.com/p/no-internal-external-gap\">https://www.dwarkesh.com/p/no-internal-external-gap</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50735572\">https://news.ycombinator.com/item?id=50735572</a></p>\n<p>Points: 137</p>\n<p># Comments: 3",
+      "published": "Wed, 02 Dec 2026 20:28:54 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
-      "url": "https://blog.cloudflare.com/open-clairic/",
-      "summary": "<p>Article URL: <a href=\"https://blog.cloudflare.com/open-clairic/\">https://blog.cloudflare.com/open-clairic/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50710269\">https://news.ycombinator.com/item?id=50710269</a></p>\n<p>Points: 242</p>\n<p># Comments: 48</p>",
-      "published": "Tue, 01 Dec 2026 03:08:58 +0000",
+      "title": "A counterexample to the invariant subspace problem [pdf]",
+      "url": "https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf",
+      "summary": "<p>Article URL: <a href=\"https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf\">https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50734752\">https://news.ycombinator.com/it",
+      "published": "Wed, 02 Dec 2026 19:42:49 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
-      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
-      "summary": "<p>Article URL: <a href=\"https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf\">https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf</a></p>\n<p>Comments URL: <a href=\"https://news.ycomb",
-      "published": "Mon, 30 Nov 2026 23:00:42 +0000",
+      "title": "OpenSSH Post-Quantum Cryptography",
+      "url": "https://www.openssh.org/pq.html",
+      "summary": "<p>Article URL: <a href=\"https://www.openssh.org/pq.html\">https://www.openssh.org/pq.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50734745\">https://news.ycombinator.com/item?id=50734745</a></p>\n<p>Points: 37</p>\n<p># Comments: 4</p>",
+      "published": "Wed, 02 Dec 2026 19:42:32 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Usb2shell: Root on Linux from a USB Plug-In",
-      "url": "https://usb2shell.com/",
-      "summary": "<p>Article URL: <a href=\"https://usb2shell.com/\">https://usb2shell.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50706614\">https://news.ycombinator.com/item?id=50706614</a></p>\n<p>Points: 332</p>\n<p># Comments: 143</p>",
-      "published": "Mon, 30 Nov 2026 21:26:04 +0000",
+      "title": "AI Adoption Is an Org Design Problem",
+      "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+      "summary": "<p>Article URL: <a href=\"https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem\">https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50733215\">https://news.ycombinator.com/item?id=50733215</a></p>\n<p>Poin",
+      "published": "Wed, 02 Dec 2026 18:22:32 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "CrowdGPT \u2013 A Collaboratively Trained AI",
-      "url": "https://www.crowdgpt.net/",
-      "summary": "<p>Article URL: <a href=\"https://www.crowdgpt.net/\">https://www.crowdgpt.net/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50705136\">https://news.ycombinator.com/item?id=50705136</a></p>\n<p>Points: 548</p>\n<p># Comments: 208</p>",
-      "published": "Mon, 30 Nov 2026 19:48:01 +0000",
+      "title": "The end of freelance web development",
+      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+      "summary": "<p>Article URL: <a href=\"https://marcarea.com/weblog/2026/11/04/ai-and-me\">https://marcarea.com/weblog/2026/11/04/ai-and-me</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50732864\">https://news.ycombinator.com/item?id=50732864</a></p>\n<p>Points: 210</p>\n<p># Comments: 192</p>",
+      "published": "Wed, 02 Dec 2026 18:00:41 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Finding and fixing Android memory leaks with Perfetto, SQL, and AI agents",
-      "url": "https://perfetto.dev/blog/hunting-android-memory-leaks",
-      "summary": "<p>Article URL: <a href=\"https://perfetto.dev/blog/hunting-android-memory-leaks\">https://perfetto.dev/blog/hunting-android-memory-leaks</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50701614\">https://news.ycombinator.com/item?id=50701614</a></p>\n<p>Points: 9</p>\n<p># Comment",
-      "published": "Mon, 30 Nov 2026 16:07:12 +0000",
+      "title": "How I Made a RISC-V CPU in Minecraft",
+      "url": "https://www.pureengineering.com/projects/verilog-to-redstone-chip-compiler/",
+      "summary": "<p>Article URL: <a href=\"https://www.pureengineering.com/projects/verilog-to-redstone-chip-compiler/\">https://www.pureengineering.com/projects/verilog-to-redstone-chip-compiler/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50732698\">https://news.ycombinator.com/item?id=5073",
+      "published": "Wed, 02 Dec 2026 17:49:36 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "The Exponential Rise of Agent Instruction Files",
-      "url": "https://homes.cs.washington.edu/~reshabh/posts/exponential-rise-of-agent-instruction-files.html",
-      "summary": "<p>Article URL: <a href=\"https://homes.cs.washington.edu/~reshabh/posts/exponential-rise-of-agent-instruction-files.html\">https://homes.cs.washington.edu/~reshabh/posts/exponential-rise-of-agent-instruction-files.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50688056\">h",
-      "published": "Sun, 29 Nov 2026 14:10:50 +0000",
+      "title": "Fortnite is now available on Linux through Proton",
+      "url": "https://twitter.com/FortniteStatus/status/2128130519758234032",
+      "summary": "<p>Article URL: <a href=\"https://twitter.com/FortniteStatus/status/2128130519758234032\">https://twitter.com/FortniteStatus/status/2128130519758234032</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50732593\">https://news.ycombinator.com/item?id=50732593</a></p>\n<p>Points: 139<",
+      "published": "Wed, 02 Dec 2026 17:42:25 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "'Big fat lady' hawk who ate too many chickens to fly soars free once again",
-      "url": "https://www.cbc.ca/radio/asithappens/hefty-hawk-released-9.7439479",
-      "summary": "<p>Article URL: <a href=\"https://www.cbc.ca/radio/asithappens/hefty-hawk-released-9.7439479\">https://www.cbc.ca/radio/asithappens/hefty-hawk-released-9.7439479</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50680403\">https://news.ycombinator.com/item?id=50680403</a></p>\n<p>Po",
-      "published": "Sat, 28 Nov 2026 18:17:16 +0000",
+      "title": "Show HN: Pryzmera \u2013 Fast PDF viewer, over 1200x faster rendering than Acrobat",
+      "url": "https://pryzmera.com/",
+      "summary": "<p>In September of 2021, my father told me he was struggling to open PDFs.\nAs part of his job, he had to view many PDFs with millions of vector paths that were generated by CAD software,\nand we could not find any PDF viewer that would render them at more than a few frames per second.<p>I thought tha",
+      "published": "Wed, 02 Dec 2026 15:27:15 +0000",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Don't Trust People Who Talk Like This",
+      "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+      "summary": "<p>Article URL: <a href=\"https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this\">https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50728302\">https://news.ycombinator.com/item?id=50728302</a></p>\n<",
+      "published": "Wed, 02 Dec 2026 12:37:23 +0000",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Autostep (YC P26) Is Hiring \u2013 AI/Software Engineering Contractor",
+      "url": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244",
+      "summary": "<p>Article URL: <a href=\"https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244\">https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50727977\">https://news.ycombinator.com/item?id=50727977</a></p>\n<",
+      "published": "Wed, 02 Dec 2026 12:00:58 +0000",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: Who is hiring? (December 2026)",
+      "url": "https://news.ycombinator.com/item?id=50716606",
+      "summary": "<p>Please state the location and include REMOTE for remote work, REMOTE (US)\nor similar if the country is restricted, and ONSITE when remote work is <i>not</i> an option.<p>Please only post if you personally are part of the hiring company\u2014no\nrecruiting firms or job boards. One post per company. If i",
+      "published": "Tue, 01 Dec 2026 16:01:40 +0000",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: Who wants to be hired? (December 2026)",
+      "url": "https://news.ycombinator.com/item?id=50716605",
+      "summary": "<p>Share your information if you are looking for work. Please use this format:<p><pre><code>  Location:\n  Remote:\n  Willing to relocate:\n  Technologies:\n  R\u00e9sum\u00e9/CV:\n  Email:\n</code></pre>\nPlease only post if you are personally looking for work. Agencies, recruiters, job boards,\nand so on, are off t",
+      "published": "Tue, 01 Dec 2026 16:01:40 +0000",
       "source": "Hacker News"
     }
   ]

@@ -1,69 +1,69 @@
 {
-  "fetched_at": "2026-12-01T15:57:29.873627+00:00",
+  "fetched_at": "2026-12-02T21:35:46.144772+00:00",
   "hot_topics": [
     {
       "type": "repo",
       "title": "morluto/rea",
       "description": "Reverse engineer anything with agents, from app behavior down to native binaries",
       "url": "https://github.com/morluto/rea",
-      "big_question": "Can autonomous agents truly bridge the gap between high-level app behavior and low-level native binary analysis?",
-      "head_fake": "The lobster is cracking the shell of binary analysis."
+      "big_question": "Can LLM agents automate the tedious parts of reverse engineering to lower the barrier for security research?",
+      "head_fake": "I spent 4 hours on a binary that an agent could have mapped in 4 minutes."
     },
     {
       "type": "repo",
-      "title": "practical-tutorials/project-based-learning",
-      "description": "Curated list of project-based tutorials",
-      "url": "https://github.com/practical-tutorials/project-based-learning",
-      "big_question": "Is project-based learning the most effective way to transition from theoretical CS knowledge to practical engineering skills?",
-      "head_fake": "Building things beats reading about them, every single time."
+      "title": "EbookFoundation/free-programming-books",
+      "description": ":books: Freely available programming books",
+      "url": "https://github.com/EbookFoundation/free-programming-books",
+      "big_question": "How can a student build a comprehensive self-study curriculum without spending a dime on textbooks?",
+      "head_fake": "Found the exact CS theory book I needed for my thesis, free."
     },
     {
       "type": "hn",
-      "title": "Finding and fixing Android memory leaks with Perfetto, SQL, and AI agents",
-      "description": "A deep dive into using Perfetto, SQL, and AI agents to hunt down Android memory leaks.",
-      "url": "https://perfetto.dev/blog/hunting-android-memory-leaks",
-      "big_question": "How are AI agents changing the landscape of mobile performance debugging and memory management?",
-      "head_fake": "AI agents are now the new debugger for mobile apps."
+      "title": "How I Made a RISC-V CPU in Minecraft",
+      "description": "A detailed walkthrough of building a functional RISC-V CPU using Minecraft Redstone logic.",
+      "url": "https://www.pureengineering.com/projects/verilog-to-redstone-chip-compiler/",
+      "big_question": "What does it take to translate high-level Verilog logic into physical game mechanics?",
+      "head_fake": "Redstone is just the worst assembly language ever invented."
     },
     {
       "type": "hn",
-      "title": "The Exponential Rise of Agent Instruction Files",
-      "description": "An analysis of the growing trend and complexity of instruction files for AI agents.",
-      "url": "https://homes.cs.washington.edu/~reshabh/posts/exponential-rise-of-agent-instruction-files.html",
-      "big_question": "Are we creating a new, complex programming language just to talk to AI agents?",
-      "head_fake": "The prompt is the new code, and it's getting complicated."
+      "title": "A counterexample to the invariant subspace problem [pdf]",
+      "description": "A mathematical paper presenting a counterexample to a long-standing problem in functional analysis.",
+      "url": "https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf",
+      "big_question": "How does formal verification change the way we approach unsolved mathematical conjectures?",
+      "head_fake": "My brain hurts just looking at the Hilbert space notation."
     },
     {
       "type": "competition",
-      "title": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
-      "description": "A major machine learning hackathon with significant prize money.",
-      "url": "https://ml-build-challenge-4.devpost.com/",
-      "big_question": "What is the most impactful ML project a student can build in a short timeframe to win a large prize?",
-      "head_fake": "250K in prizes is a serious incentive for ML innovation."
+      "title": "LaunchPad Hacks (580k In Prizes!)",
+      "description": "A major hackathon offering over 580k in prizes for student developers.",
+      "url": "https://launchpad-hacks.devpost.com/",
+      "big_question": "Is the prize pool worth the 48-hour sleep deprivation for a student team?",
+      "head_fake": "580k in prizes? I'm already drafting the pitch deck."
     },
     {
       "type": "bugbounty",
-      "title": "Robinhood Markets Bounty",
-      "description": "Bug bounty program for Robinhood Markets.",
-      "url": "https://hackerone.com/robinhood",
-      "big_question": "What are the most common security vulnerabilities in high-frequency trading platforms?",
-      "head_fake": "Hunting for bugs in the world's most popular trading app."
+      "title": "Twilio",
+      "description": "Bug bounty program for Twilio, a major communication API provider.",
+      "url": "https://hackerone.com/twilio",
+      "big_question": "What are the most common API security misconfigurations in communication platforms?",
+      "head_fake": "Twilio's API docs are a goldmine for finding auth bypasses."
     },
     {
       "type": "floater",
-      "title": "The Psychology of Code Review",
-      "description": "Understanding the social dynamics and best practices for effective code reviews.",
-      "url": "https://example.com/code-review-psychology",
-      "big_question": "How can developers make code reviews less stressful and more productive for everyone involved?",
-      "head_fake": "Code review is a social skill, not just a technical one."
+      "title": "Post-Quantum Cryptography in OpenSSH",
+      "description": "Updates on the integration of post-quantum algorithms into OpenSSH.",
+      "url": "https://www.openssh.org/pq.html",
+      "big_question": "How will the transition to post-quantum cryptography affect existing infrastructure?",
+      "head_fake": "My SSH keys are about to become obsolete, isn't it?"
     },
     {
       "type": "floater",
-      "title": "The Future of Local-First Software",
-      "description": "Exploring the rise of local-first software and its implications for privacy and performance.",
-      "url": "https://example.com/local-first-software",
-      "big_question": "Will local-first software become the standard for privacy-conscious developers?",
-      "head_fake": "Your data stays on your machine, and that's a good thing."
+      "title": "AI Adoption Is an Org Design Problem",
+      "description": "An article arguing that AI integration failures are due to organizational structure, not technology.",
+      "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+      "big_question": "Why do most student teams fail to effectively integrate AI tools into their workflow?",
+      "head_fake": "It's not the model, it's the team structure that's broken."
     }
   ]
 }
