@@ -1,69 +1,69 @@
 {
-  "fetched_at": "2026-12-02T21:35:46.144772+00:00",
+  "fetched_at": "2026-12-04T01:00:01.750509+00:00",
   "hot_topics": [
     {
       "type": "repo",
       "title": "morluto/rea",
       "description": "Reverse engineer anything with agents, from app behavior down to native binaries",
       "url": "https://github.com/morluto/rea",
-      "big_question": "Can LLM agents automate the tedious parts of reverse engineering to lower the barrier for security research?",
-      "head_fake": "I spent 4 hours on a binary that an agent could have mapped in 4 minutes."
+      "big_question": "How can LLM agents automate the reverse engineering of native binaries to lower the barrier for security research?",
+      "head_fake": "\ud83d\udd0d Reverse Engineering Agents"
     },
     {
       "type": "repo",
-      "title": "EbookFoundation/free-programming-books",
-      "description": ":books: Freely available programming books",
-      "url": "https://github.com/EbookFoundation/free-programming-books",
-      "big_question": "How can a student build a comprehensive self-study curriculum without spending a dime on textbooks?",
-      "head_fake": "Found the exact CS theory book I needed for my thesis, free."
+      "title": "firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web.",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "big_question": "What is the optimal architecture for converting unstructured web content into structured data for LLM consumption?",
+      "head_fake": "\ud83d\udd78\ufe0f Web to Agent Data"
     },
     {
       "type": "hn",
-      "title": "How I Made a RISC-V CPU in Minecraft",
-      "description": "A detailed walkthrough of building a functional RISC-V CPU using Minecraft Redstone logic.",
-      "url": "https://www.pureengineering.com/projects/verilog-to-redstone-chip-compiler/",
-      "big_question": "What does it take to translate high-level Verilog logic into physical game mechanics?",
-      "head_fake": "Redstone is just the worst assembly language ever invented."
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "description": "Research on running a massive 748B parameter model on a single consumer-grade GPU.",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "big_question": "What quantization and memory management techniques allow 700B+ parameter models to run on 24GB VRAM?",
+      "head_fake": "\ud83d\ude80 748B Model on 4090"
     },
     {
       "type": "hn",
-      "title": "A counterexample to the invariant subspace problem [pdf]",
-      "description": "A mathematical paper presenting a counterexample to a long-standing problem in functional analysis.",
-      "url": "https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf",
-      "big_question": "How does formal verification change the way we approach unsolved mathematical conjectures?",
-      "head_fake": "My brain hurts just looking at the Hilbert space notation."
+      "title": "How Far Behind Are Open-Weight Models?",
+      "description": "An analysis of the performance gap between open-weight models and proprietary frontier models.",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "big_question": "Is the performance gap between open and closed models narrowing fast enough for enterprise adoption?",
+      "head_fake": "\ud83d\udcc9 Open vs Closed Gap"
     },
     {
       "type": "competition",
       "title": "LaunchPad Hacks (580k In Prizes!)",
-      "description": "A major hackathon offering over 580k in prizes for student developers.",
+      "description": "A major hackathon offering significant prize pools for student developers.",
       "url": "https://launchpad-hacks.devpost.com/",
-      "big_question": "Is the prize pool worth the 48-hour sleep deprivation for a student team?",
-      "head_fake": "580k in prizes? I'm already drafting the pitch deck."
+      "big_question": "How do high-stakes prize structures influence the risk-taking behavior of student teams in hackathons?",
+      "head_fake": "\ud83d\udcb0 580k Prize Pool"
     },
     {
       "type": "bugbounty",
       "title": "Twilio",
-      "description": "Bug bounty program for Twilio, a major communication API provider.",
+      "description": "Bug bounty program for Twilio, a major communications platform.",
       "url": "https://hackerone.com/twilio",
-      "big_question": "What are the most common API security misconfigurations in communication platforms?",
-      "head_fake": "Twilio's API docs are a goldmine for finding auth bypasses."
+      "big_question": "What are the most common vulnerability classes in cloud-native communication APIs?",
+      "head_fake": "\ud83d\udc1b Twilio Security"
     },
     {
       "type": "floater",
-      "title": "Post-Quantum Cryptography in OpenSSH",
-      "description": "Updates on the integration of post-quantum algorithms into OpenSSH.",
-      "url": "https://www.openssh.org/pq.html",
-      "big_question": "How will the transition to post-quantum cryptography affect existing infrastructure?",
-      "head_fake": "My SSH keys are about to become obsolete, isn't it?"
+      "title": "The Psychology of Code Review",
+      "description": "Understanding why engineers dread large PRs and how to structure reviews for better outcomes.",
+      "url": "https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer",
+      "big_question": "How does PR size correlate with code quality and developer burnout?",
+      "head_fake": "\ud83e\udde0 PR Psychology"
     },
     {
       "type": "floater",
-      "title": "AI Adoption Is an Org Design Problem",
-      "description": "An article arguing that AI integration failures are due to organizational structure, not technology.",
-      "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
-      "big_question": "Why do most student teams fail to effectively integrate AI tools into their workflow?",
-      "head_fake": "It's not the model, it's the team structure that's broken."
+      "title": "Post-Quantum Key Exchange in Tailscale",
+      "description": "Implementation details of post-quantum cryptography in a popular networking tool.",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "big_question": "What are the practical latency and bandwidth costs of implementing post-quantum key exchange in real-time networks?",
+      "head_fake": "\ud83d\udd10 Post-Quantum Crypto"
     }
   ]
 }

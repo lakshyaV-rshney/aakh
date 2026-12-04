@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02T21:35:12.200172+00:00",
+  "fetched_at": "2026-12-04T00:59:28.892667+00:00",
   "bug_bounties": [
     {
       "title": "Omarchy",
@@ -178,6 +178,12 @@
     {
       "title": "Varonis",
       "url": "https://hackerone.com/varonis",
+      "bounty": "Bounty offered",
+      "source": "HackerOne"
+    },
+    {
+      "title": "Klarna",
+      "url": "https://hackerone.com/klarna",
       "bounty": "Bounty offered",
       "source": "HackerOne"
     },
@@ -646,12 +652,6 @@
     {
       "title": "Polygon Technology",
       "url": "https://hackerone.com/polygon-technology",
-      "bounty": "Bounty offered",
-      "source": "HackerOne"
-    },
-    {
-      "title": "Insightly",
-      "url": "https://hackerone.com/insightly",
       "bounty": "Bounty offered",
       "source": "HackerOne"
     },
@@ -1150,12 +1150,6 @@
     {
       "title": "FetLife",
       "url": "https://hackerone.com/fetlife",
-      "bounty": "Bounty offered",
-      "source": "HackerOne"
-    },
-    {
-      "title": "Algolia",
-      "url": "https://hackerone.com/algolia",
       "bounty": "Bounty offered",
       "source": "HackerOne"
     },
@@ -3092,12 +3086,6 @@
       "source": "Intigriti"
     },
     {
-      "title": "Anaconda Vulnerability Disclosure Program",
-      "url": "https://www.intigriti.com/programs/anacondainc/anacondavdp/detail",
-      "bounty": "Bounty offered",
-      "source": "Intigriti"
-    },
-    {
       "title": "Arbonia VDP program",
       "url": "https://www.intigriti.com/programs/arbonia/arboniavdpprogram/detail",
       "bounty": "Bounty offered",
@@ -3166,6 +3154,12 @@
     {
       "title": "BorgWarner Vulnerability Disclosure Program",
       "url": "https://www.intigriti.com/programs/borgwarner/borgwarnervdp/detail",
+      "bounty": "Bounty offered",
+      "source": "Intigriti"
+    },
+    {
+      "title": "Bpost",
+      "url": "https://www.intigriti.com/programs/bpost/dummy/detail",
       "bounty": "Bounty offered",
       "source": "Intigriti"
     },
@@ -3368,12 +3362,6 @@
       "source": "Intigriti"
     },
     {
-      "title": "Here Technologies",
-      "url": "https://www.intigriti.com/programs/heretechnologies/heretechnologies/detail",
-      "bounty": "\u20ac2,000",
-      "source": "Intigriti"
-    },
-    {
       "title": "Het Laatste Nieuws",
       "url": "https://www.intigriti.com/programs/dpgm/hetlaatstenieuws/detail",
       "bounty": "\u20ac2,200",
@@ -3448,6 +3436,12 @@
     {
       "title": "KU Leuven Vulnerability Disclosure Program (VDP)",
       "url": "https://www.intigriti.com/programs/kuleuven/kuleuvenrdp/detail",
+      "bounty": "Bounty offered",
+      "source": "Intigriti"
+    },
+    {
+      "title": "KiloCode Vulnerability Disclosure Program",
+      "url": "https://www.intigriti.com/programs/anacondainc/kilocodevulnerabilitydisclosureprogram/detail",
       "bounty": "Bounty offered",
       "source": "Intigriti"
     },
@@ -3611,6 +3605,12 @@
       "title": "Posten Bring Responsible Disclosure",
       "url": "https://www.intigriti.com/programs/postenbringas/vdp/detail",
       "bounty": "Bounty offered",
+      "source": "Intigriti"
+    },
+    {
+      "title": "Posti Bug Bounty ",
+      "url": "https://www.intigriti.com/programs/posti/postibugbounty/detail",
+      "bounty": "\u20ac2,000",
       "source": "Intigriti"
     },
     {
