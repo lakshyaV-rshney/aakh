@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T00:59:28.892667+00:00",
+  "fetched_at": "2026-12-05T07:33:41.765850+00:00",
   "bug_bounties": [
     {
       "title": "Omarchy",
@@ -94,12 +94,6 @@
     {
       "title": "Coupang",
       "url": "https://hackerone.com/coupang",
-      "bounty": "Bounty offered",
-      "source": "HackerOne"
-    },
-    {
-      "title": "Northern.tech",
-      "url": "https://hackerone.com/northerntechhq",
       "bounty": "Bounty offered",
       "source": "HackerOne"
     },
@@ -1052,12 +1046,6 @@
       "source": "HackerOne"
     },
     {
-      "title": "Brave Software",
-      "url": "https://hackerone.com/brave",
-      "bounty": "Bounty offered",
-      "source": "HackerOne"
-    },
-    {
       "title": "PortSwigger Web Security",
       "url": "https://hackerone.com/portswigger",
       "bounty": "Bounty offered",
@@ -1275,7 +1263,7 @@
     },
     {
       "title": "X / xAI",
-      "url": "https://hackerone.com/x",
+      "url": "https://hackerone.com/spacexsi",
       "bounty": "Bounty offered",
       "source": "HackerOne"
     },
@@ -3086,6 +3074,12 @@
       "source": "Intigriti"
     },
     {
+      "title": "Altera",
+      "url": "https://www.intigriti.com/programs/altera/altera/detail",
+      "bounty": "$4,000",
+      "source": "Intigriti"
+    },
+    {
       "title": "Arbonia VDP program",
       "url": "https://www.intigriti.com/programs/arbonia/arboniavdpprogram/detail",
       "bounty": "Bounty offered",
@@ -3292,7 +3286,7 @@
     {
       "title": "Dstny",
       "url": "https://www.intigriti.com/programs/dstny/dstnybugbounty/detail",
-      "bounty": "\u20ac1,100",
+      "bounty": "\u20ac770",
       "source": "Intigriti"
     },
     {
@@ -3446,12 +3440,6 @@
       "source": "Intigriti"
     },
     {
-      "title": "Kinepolis Group",
-      "url": "https://www.intigriti.com/programs/kinepolis/website/detail",
-      "bounty": "\u20ac5,000",
-      "source": "Intigriti"
-    },
-    {
       "title": "Kiwa Vulnerability Disclosure Program",
       "url": "https://www.intigriti.com/programs/kiwa/kiwavdp/detail",
       "bounty": "Bounty offered",
@@ -3509,12 +3497,6 @@
       "title": "Monzo Public Bug Bounty Program",
       "url": "https://www.intigriti.com/programs/monzobank/monzopublicbugbountyprogram/detail",
       "bounty": "GBP12,500",
-      "source": "Intigriti"
-    },
-    {
-      "title": "NVIDIA Public Bug Bounty",
-      "url": "https://www.intigriti.com/programs/nvidia/nvidiapublicbugbounty/detail",
-      "bounty": "$15,000",
       "source": "Intigriti"
     },
     {
@@ -3605,12 +3587,6 @@
       "title": "Posten Bring Responsible Disclosure",
       "url": "https://www.intigriti.com/programs/postenbringas/vdp/detail",
       "bounty": "Bounty offered",
-      "source": "Intigriti"
-    },
-    {
-      "title": "Posti Bug Bounty ",
-      "url": "https://www.intigriti.com/programs/posti/postibugbounty/detail",
-      "bounty": "\u20ac2,000",
       "source": "Intigriti"
     },
     {
@@ -3815,12 +3791,6 @@
       "title": "Universit\u00e4tsspital Z\u00fcrich VDP",
       "url": "https://www.intigriti.com/programs/universitatsspitalzurich/usz-vdp/detail",
       "bounty": "Bounty offered",
-      "source": "Intigriti"
-    },
-    {
-      "title": "Uphold",
-      "url": "https://www.intigriti.com/programs/Uphold/upholdcom/detail",
-      "bounty": "\u20ac6,000",
       "source": "Intigriti"
     },
     {

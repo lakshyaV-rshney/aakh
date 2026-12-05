@@ -1,69 +1,69 @@
 {
-  "fetched_at": "2026-12-04T01:00:01.750509+00:00",
+  "fetched_at": "2026-12-05T07:34:06.711954+00:00",
   "hot_topics": [
     {
       "type": "repo",
-      "title": "morluto/rea",
-      "description": "Reverse engineer anything with agents, from app behavior down to native binaries",
-      "url": "https://github.com/morluto/rea",
-      "big_question": "How can LLM agents automate the reverse engineering of native binaries to lower the barrier for security research?",
-      "head_fake": "\ud83d\udd0d Reverse Engineering Agents"
+      "title": "firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects to the web and converts it into clean, structured data for LLMs.",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "big_question": "How can we structure unstructured web data to improve LLM context windows?",
+      "head_fake": "\ud83d\udd25"
     },
     {
       "type": "repo",
-      "title": "firecrawl/firecrawl",
-      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web.",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "big_question": "What is the optimal architecture for converting unstructured web content into structured data for LLM consumption?",
-      "head_fake": "\ud83d\udd78\ufe0f Web to Agent Data"
+      "title": "public-apis/public-apis",
+      "description": "A collective list of free APIs for developers to use in their projects.",
+      "url": "https://github.com/public-apis/public-apis",
+      "big_question": "Which free API can I use to build a quick prototype without backend costs?",
+      "head_fake": "\ud83d\udcda"
     },
     {
       "type": "hn",
-      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-      "description": "Research on running a massive 748B parameter model on a single consumer-grade GPU.",
-      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-      "big_question": "What quantization and memory management techniques allow 700B+ parameter models to run on 24GB VRAM?",
-      "head_fake": "\ud83d\ude80 748B Model on 4090"
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "description": "OpenAI's research into matrix multiplication has unexpectedly solved a long-standing problem in computer science theory.",
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "big_question": "What are the implications of AI-driven mathematical discoveries for theoretical CS?",
+      "head_fake": "\ud83e\uddee"
     },
     {
       "type": "hn",
-      "title": "How Far Behind Are Open-Weight Models?",
-      "description": "An analysis of the performance gap between open-weight models and proprietary frontier models.",
-      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-      "big_question": "Is the performance gap between open and closed models narrowing fast enough for enterprise adoption?",
-      "head_fake": "\ud83d\udcc9 Open vs Closed Gap"
+      "title": "The spectrum between coding and vibe coding",
+      "description": "An analysis of the evolving relationship between traditional software engineering and AI-assisted 'vibe coding'.",
+      "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+      "big_question": "Where is the optimal balance between human control and AI autonomy in development?",
+      "head_fake": "\ud83c\udfb9"
     },
     {
       "type": "competition",
-      "title": "LaunchPad Hacks (580k In Prizes!)",
-      "description": "A major hackathon offering significant prize pools for student developers.",
-      "url": "https://launchpad-hacks.devpost.com/",
-      "big_question": "How do high-stakes prize structures influence the risk-taking behavior of student teams in hackathons?",
-      "head_fake": "\ud83d\udcb0 580k Prize Pool"
+      "title": "AI for Medicine: A Global Student Hackathon on the Future of Care",
+      "description": "A global student hackathon focused on applying AI to medical challenges and future healthcare solutions.",
+      "url": "https://ai-for-medicine.devpost.com/",
+      "big_question": "How can AI be ethically and effectively deployed in critical healthcare scenarios?",
+      "head_fake": "\ud83c\udfe5"
     },
     {
       "type": "bugbounty",
       "title": "Twilio",
-      "description": "Bug bounty program for Twilio, a major communications platform.",
+      "description": "Bug bounty program for Twilio, a cloud communications platform.",
       "url": "https://hackerone.com/twilio",
-      "big_question": "What are the most common vulnerability classes in cloud-native communication APIs?",
-      "head_fake": "\ud83d\udc1b Twilio Security"
+      "big_question": "What are the common security vulnerabilities in cloud communication APIs?",
+      "head_fake": "\ud83d\udce1"
     },
     {
       "type": "floater",
-      "title": "The Psychology of Code Review",
-      "description": "Understanding why engineers dread large PRs and how to structure reviews for better outcomes.",
-      "url": "https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer",
-      "big_question": "How does PR size correlate with code quality and developer burnout?",
-      "head_fake": "\ud83e\udde0 PR Psychology"
+      "title": "Post-Quantum Cryptography Transition",
+      "description": "NSA is urging a transition to post-quantum cryptography as P-256 may be compromised.",
+      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+      "big_question": "How should developers prepare their systems for the post-quantum era?",
+      "head_fake": "\ud83d\udd10"
     },
     {
       "type": "floater",
-      "title": "Post-Quantum Key Exchange in Tailscale",
-      "description": "Implementation details of post-quantum cryptography in a popular networking tool.",
-      "url": "https://tailscale.com/blog/pqc-key-exchange",
-      "big_question": "What are the practical latency and bandwidth costs of implementing post-quantum key exchange in real-time networks?",
-      "head_fake": "\ud83d\udd10 Post-Quantum Crypto"
+      "title": "Rust Engine Rewrite in C#",
+      "description": "The popular game Rust is being rewritten in C# for its new engine.",
+      "url": "https://rust.facepunch.com/news/skin-deep#RustEngine",
+      "big_question": "What are the performance and development trade-offs of switching game engines?",
+      "head_fake": "\ud83c\udfae"
     }
   ]
 }

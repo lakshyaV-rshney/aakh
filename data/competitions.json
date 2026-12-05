@@ -1,59 +1,24 @@
 {
-  "fetched_at": "2026-12-04T00:59:32.574436+00:00",
+  "fetched_at": "2026-12-05T07:33:45.304770+00:00",
   "competitions": [
     {
-      "title": "Fanshawe Hacks",
-      "url": "https://fanshawe-hacks.devpost.com/",
-      "deadline": "Nov 25 - Dec 03, 2026",
-      "prize": "$0",
-      "source": "Devpost"
-    },
-    {
-      "title": "Creators AI Winter Challenge ",
-      "url": "https://creators-ai-winter-challenge.devpost.com/",
-      "deadline": "Nov 19 - Dec 04, 2026",
+      "title": "Artificiathon 2026",
+      "url": "https://artificiathon-2026.devpost.com/",
+      "deadline": "Nov 29 - Dec 05, 2026",
       "prize": "$0",
       "source": "Devpost"
     },
     {
       "title": "Dev Winter of Creativity",
       "url": "https://devwoc.devpost.com/",
-      "deadline": "Dec 02 - 04, 2026",
+      "deadline": "Dec 02 - 05, 2026",
       "prize": "$0",
       "source": "Devpost"
     },
     {
-      "title": "LaunchPad Hacks (580k In Prizes!)",
-      "url": "https://launchpad-hacks.devpost.com/",
-      "deadline": "Oct 16 - Dec 04, 2026",
-      "prize": "$300",
-      "source": "Devpost"
-    },
-    {
-      "title": "Kiroween 2026",
-      "url": "https://kiroween.devpost.com/",
-      "deadline": "Oct 30 - Dec 04, 2026",
-      "prize": "$100,000",
-      "source": "Devpost"
-    },
-    {
-      "title": "PIXL Project Showcase",
-      "url": "https://pixl-project-showcase.devpost.com/",
-      "deadline": "Nov 30 - Dec 04, 2026",
-      "prize": "$0",
-      "source": "Devpost"
-    },
-    {
-      "title": "AI for Medicine: A Global Student Hackathon on the Future of Care",
-      "url": "https://ai-for-medicine.devpost.com/",
-      "deadline": "Nov 04 - Dec 04, 2026",
-      "prize": "$0",
-      "source": "Devpost"
-    },
-    {
-      "title": "Artificiathon 2026",
-      "url": "https://artificiathon-2026.devpost.com/",
-      "deadline": "Nov 29 - Dec 05, 2026",
+      "title": "Creators AI Winter Challenge ",
+      "url": "https://creators-ai-winter-challenge.devpost.com/",
+      "deadline": "Nov 19 - Dec 05, 2026",
       "prize": "$0",
       "source": "Devpost"
     },
@@ -65,10 +30,45 @@
       "source": "Devpost"
     },
     {
+      "title": "Hack the Waveform",
+      "url": "https://hackthewaveform.devpost.com/",
+      "deadline": "Dec 04 - 06, 2026",
+      "prize": "$5,000",
+      "source": "Devpost"
+    },
+    {
+      "title": "Women's Health Research Acceleration Challenge",
+      "url": "https://whrac.devpost.com/",
+      "deadline": "Dec 04 - 06, 2026",
+      "prize": "$1,000",
+      "source": "Devpost"
+    },
+    {
+      "title": "Hack AI x Stan",
+      "url": "https://hackai-toronto.devpost.com/",
+      "deadline": "Dec 05 - 06, 2026",
+      "prize": "$CAD 23,000",
+      "source": "Devpost"
+    },
+    {
+      "title": "AI for Medicine: A Global Student Hackathon on the Future of Care",
+      "url": "https://ai-for-medicine.devpost.com/",
+      "deadline": "Nov 04 - Dec 06, 2026",
+      "prize": "$0",
+      "source": "Devpost"
+    },
+    {
       "title": "Zyrelyx Global AI Hackathon",
       "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
       "deadline": "Dec 01 - 07, 2026",
       "prize": "$15,000",
+      "source": "Devpost"
+    },
+    {
+      "title": "Zero-G Hacks",
+      "url": "https://zero-g-hacks.devpost.com/",
+      "deadline": "Dec 04 - 07, 2026",
+      "prize": "$120",
       "source": "Devpost"
     }
   ]

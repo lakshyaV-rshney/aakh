@@ -1,109 +1,123 @@
 {
-  "fetched_at": "2026-12-04T00:59:28.830266+00:00",
+  "fetched_at": "2026-12-05T07:33:44.917277+00:00",
   "stories": [
     {
-      "title": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal",
-      "url": "https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/",
-      "summary": "<p>Article URL: <a href=\"https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/\">https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/</a></p>\n<p>Comments URL: <a hr",
-      "published": "Thu, 03 Dec 2026 23:44:49 +0000",
+      "title": "Pipedream Cybersecurity Incident",
+      "url": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+      "summary": "<p>Article URL: <a href=\"https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE\">https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50770684\">https://news.ycombinator.com/item?id=50770684</a></p>\n<p>Po",
+      "published": "Sat, 05 Dec 2026 05:43:42 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "How I Stopped Dreading 9000-Line PRs and Remain the Engineer",
-      "url": "https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer",
-      "summary": "<p>Article URL: <a href=\"https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer\">https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id",
-      "published": "Thu, 03 Dec 2026 21:45:42 +0000",
+      "title": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "summary": "<p><a href=\"https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026\" rel=\"nofollow\">https://github.com/openai/math/tree/main/preprints/Exotic-fo...</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50769342\">htt",
+      "published": "Sat, 05 Dec 2026 01:56:13 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-      "summary": "<p>Article URL: <a href=\"https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090\">https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50751970\">https://news.ycombinator.com/item?id=50751970</a></p>\n<p>Po",
-      "published": "Thu, 03 Dec 2026 20:30:54 +0000",
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "summary": "<p>Article URL: <a href=\"https://andonlabs.com/evals/mmm-bench\">https://andonlabs.com/evals/mmm-bench</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50769052\">https://news.ycombinator.com/item?id=50769052</a></p>\n<p>Points: 64</p>\n<p># Comments: 48</p>",
+      "published": "Sat, 05 Dec 2026 01:02:50 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Flux 3.1 Image",
-      "url": "https://bfl.ai/blog/flux-3-1",
-      "summary": "<p>Article URL: <a href=\"https://bfl.ai/blog/flux-3-1\">https://bfl.ai/blog/flux-3-1</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50750293\">https://news.ycombinator.com/item?id=50750293</a></p>\n<p>Points: 96</p>\n<p># Comments: 24</p>",
-      "published": "Thu, 03 Dec 2026 18:30:20 +0000",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "summary": "<p>Article URL: <a href=\"https://echo.ls/dots-cwc/\">https://echo.ls/dots-cwc/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50768834\">https://news.ycombinator.com/item?id=50768834</a></p>\n<p>Points: 476</p>\n<p># Comments: 199</p>",
+      "published": "Sat, 05 Dec 2026 00:32:42 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Post-quantum key exchange in Tailscale v1.106",
-      "url": "https://tailscale.com/blog/pqc-key-exchange",
-      "summary": "<p>Article URL: <a href=\"https://tailscale.com/blog/pqc-key-exchange\">https://tailscale.com/blog/pqc-key-exchange</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50750276\">https://news.ycombinator.com/item?id=50750276</a></p>\n<p>Points: 275</p>\n<p># Comments: 48</p>",
-      "published": "Thu, 03 Dec 2026 18:29:02 +0000",
+      "title": "How to find and upgrade SSH and PGP keys using P\u2011256, ED25519, and Curve25519",
+      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+      "summary": "<p>Article URL: <a href=\"https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys\">https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50767789\">https://news.ycombinator.com/item?id=50767789</a></p>\n<p>Po",
+      "published": "Fri, 04 Dec 2026 22:28:51 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Prelude 9B open European model",
-      "url": "https://openeurollm.eu/blog/prelude-announcement",
-      "summary": "<p>Article URL: <a href=\"https://openeurollm.eu/blog/prelude-announcement\">https://openeurollm.eu/blog/prelude-announcement</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50749376\">https://news.ycombinator.com/item?id=50749376</a></p>\n<p>Points: 791</p>\n<p># Comments: 194</p>",
-      "published": "Thu, 03 Dec 2026 17:32:51 +0000",
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "summary": "<p><a href=\"https://archive.ph/vNsW4\" rel=\"nofollow\">https://archive.ph/vNsW4</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50767519\">https://news.ycombinator.com/item?id=50767519</a></p>\n<p>Points: 162</p>\n<p># Comments: 25</p>",
+      "published": "Fri, 04 Dec 2026 22:01:24 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Rex is now available to everyone",
-      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-      "summary": "<p>Article URL: <a href=\"https://www.superlogical.com/updates/rex-available-to-everyone\">https://www.superlogical.com/updates/rex-available-to-everyone</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50749139\">https://news.ycombinator.com/item?id=50749139</a></p>\n<p>Points: 60",
-      "published": "Thu, 03 Dec 2026 17:20:53 +0000",
+      "title": "I just heard from a reliable source that ECC P-256 was broken",
+      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+      "summary": "<p>Article URL: <a href=\"https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html\">https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?",
+      "published": "Fri, 04 Dec 2026 21:25:29 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "How Far Behind Are Open-Weight Models?",
-      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-      "summary": "<p>Article URL: <a href=\"https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html\">https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50748168\">https://news.ycombinator.com/",
-      "published": "Thu, 03 Dec 2026 16:22:57 +0000",
+      "title": "Measuring model capabilities for pacing the frontier",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "summary": "<p>Article URL: <a href=\"https://www.anthropic.com/research/measuring-capabilities-pacing-frontier\">https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50765700\">https://news.ycombinator.com/item?id=50765700",
+      "published": "Fri, 04 Dec 2026 19:32:35 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "summary": "<p>Article URL: <a href=\"https://github.com/MiniMax-AI/MiniMax-M4\">https://github.com/MiniMax-AI/MiniMax-M4</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50747624\">https://news.ycombinator.com/item?id=50747624</a></p>\n<p>Points: 394</p>\n<p># Comments: 144</p>",
-      "published": "Thu, 03 Dec 2026 15:52:34 +0000",
+      "title": "Rust (game) is being rewritten in C#",
+      "url": "https://rust.facepunch.com/news/skin-deep#RustEngine",
+      "summary": "<p>Article URL: <a href=\"https://rust.facepunch.com/news/skin-deep#RustEngine\">https://rust.facepunch.com/news/skin-deep#RustEngine</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50765213\">https://news.ycombinator.com/item?id=50765213</a></p>\n<p>Points: 111</p>\n<p># Comments:",
+      "published": "Fri, 04 Dec 2026 18:57:46 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Show HN: Nixorium \u2013 NixOS fleet management, in daily use in my school's labs",
-      "url": "https://github.com/giovantenne/nixorium",
-      "summary": "<p>Article URL: <a href=\"https://github.com/giovantenne/nixorium\">https://github.com/giovantenne/nixorium</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50746009\">https://news.ycombinator.com/item?id=50746009</a></p>\n<p>Points: 123</p>\n<p># Comments: 46</p>",
-      "published": "Thu, 03 Dec 2026 14:15:12 +0000",
+      "title": "Claude still falls for old jailbreak exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "summary": "<p>Article URL: <a href=\"https://spectrum.ieee.org/anthropic-ipo-security\">https://spectrum.ieee.org/anthropic-ipo-security</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50764475\">https://news.ycombinator.com/item?id=50764475</a></p>\n<p>Points: 345</p>\n<p># Comments: 195</p>",
+      "published": "Fri, 04 Dec 2026 18:03:19 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Mistral Crash Dynamics, aka Crashtral",
-      "url": "https://mistral.ai/news/mistral-crash-dynamics/",
-      "summary": "<p>Article URL: <a href=\"https://mistral.ai/news/mistral-crash-dynamics/\">https://mistral.ai/news/mistral-crash-dynamics/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50745806\">https://news.ycombinator.com/item?id=50745806</a></p>\n<p>Points: 141</p>\n<p># Comments: 12</p>",
-      "published": "Thu, 03 Dec 2026 14:02:25 +0000",
+      "title": "Open Source Volumetric Capture",
+      "url": "https://ritmps.github.io/chumps/",
+      "summary": "<p>Article URL: <a href=\"https://ritmps.github.io/chumps/\">https://ritmps.github.io/chumps/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50764457\">https://news.ycombinator.com/item?id=50764457</a></p>\n<p>Points: 153</p>\n<p># Comments: 1</p>",
+      "published": "Fri, 04 Dec 2026 18:01:59 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Transferring Human Thoughts into Qwen",
-      "url": "https://ruxytrace.com/research/thought-transfer/",
-      "summary": "<p>Article URL: <a href=\"https://ruxytrace.com/research/thought-transfer/\">https://ruxytrace.com/research/thought-transfer/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50745210\">https://news.ycombinator.com/item?id=50745210</a></p>\n<p>Points: 208</p>\n<p># Comments: 110</p>",
-      "published": "Thu, 03 Dec 2026 13:20:42 +0000",
+      "title": "The spectrum between coding and vibe coding",
+      "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+      "summary": "<p>Article URL: <a href=\"https://dmitryfrank.com/articles/ai_for_coding_in_2026\">https://dmitryfrank.com/articles/ai_for_coding_in_2026</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50763084\">https://news.ycombinator.com/item?id=50763084</a></p>\n<p>Points: 183</p>\n<p># Comme",
+      "published": "Fri, 04 Dec 2026 16:33:53 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Show HN: misa77 \u2013 Up to 3x faster decompression than zstd, with better ratios",
-      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
-      "summary": "<p>Article URL: <a href=\"https://github.com/welcome-to-the-sunny-side/misa77/tree/main\">https://github.com/welcome-to-the-sunny-side/misa77/tree/main</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50742379\">https://news.ycombinator.com/item?id=50742379</a></p>\n<p>Points: 259<",
-      "published": "Thu, 03 Dec 2026 08:07:51 +0000",
+      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "url": "https://github.com/weavon/weavon",
+      "summary": "<p>Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust.<p>Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live. Weavon is a single 9.3 MB stripped binary on macOS ARM64 with no runtime dependencies beyond libSystem. It suppor",
+      "published": "Fri, 04 Dec 2026 16:03:19 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Launching S3 Wormhole",
-      "url": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
-      "summary": "<p>Article URL: <a href=\"https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html\">https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50736311\">https://news.ycombinator.com/item?id=50736311</a></",
-      "published": "Wed, 02 Dec 2026 21:15:08 +0000",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "summary": "<p>Article URL: <a href=\"https://an.dywa.ng/ecc.html\">https://an.dywa.ng/ecc.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50762585\">https://news.ycombinator.com/item?id=50762585</a></p>\n<p>Points: 857</p>\n<p># Comments: 596</p>",
+      "published": "Fri, 04 Dec 2026 16:00:11 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Steller's sea cow: First historical extinction of a marine mammal at human hands",
-      "url": "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html",
-      "summary": "<p>Article URL: <a href=\"https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html\">https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html</a></p>\n<p>Comments URL: <a href=\"https://news.y",
-      "published": "Tue, 01 Dec 2026 10:17:41 +0000",
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "summary": "<p>Article URL: <a href=\"https://www.noemamag.com/intellectual-debt-after-generative-ai/\">https://www.noemamag.com/intellectual-debt-after-generative-ai/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50757517\">https://news.ycombinator.com/item?id=50757517</a></p>\n<p>Points: ",
+      "published": "Fri, 04 Dec 2026 07:24:44 +0000",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Boris and Tibo: Silicon Valley Embraces the Franchise Player",
+      "url": "https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html",
+      "summary": "<p>Article URL: <a href=\"https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html\">https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50739109\">https://news.ycombina",
+      "published": "Thu, 03 Dec 2026 00:58:03 +0000",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Termite Mounds as Colimits",
+      "url": "https://presheaf.blogspot.com/2026/12/termite-mounds-as-colimits.html",
+      "summary": "<p>Article URL: <a href=\"https://presheaf.blogspot.com/2026/12/termite-mounds-as-colimits.html\">https://presheaf.blogspot.com/2026/12/termite-mounds-as-colimits.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50719049\">https://news.ycombinator.com/item?id=50719049</a></p>",
+      "published": "Tue, 01 Dec 2026 18:35:55 +0000",
       "source": "Hacker News"
     }
   ]
