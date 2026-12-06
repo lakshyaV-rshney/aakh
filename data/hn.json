@@ -1,123 +1,95 @@
 {
-  "fetched_at": "2026-12-05T07:33:44.917277+00:00",
+  "fetched_at": "2026-12-06T07:21:18.310048+00:00",
   "stories": [
     {
-      "title": "Pipedream Cybersecurity Incident",
-      "url": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
-      "summary": "<p>Article URL: <a href=\"https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE\">https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50770684\">https://news.ycombinator.com/item?id=50770684</a></p>\n<p>Po",
-      "published": "Sat, 05 Dec 2026 05:43:42 +0000",
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "summary": "<p>Article URL: <a href=\"https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94\">https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50781297\">https://n",
+      "published": "Sun, 06 Dec 2026 05:37:18 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-      "summary": "<p><a href=\"https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026\" rel=\"nofollow\">https://github.com/openai/math/tree/main/preprints/Exotic-fo...</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50769342\">htt",
-      "published": "Sat, 05 Dec 2026 01:56:13 +0000",
+      "title": "Show HN: A2a-gateway \u2013 Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)",
+      "url": "https://github.com/csa7mdm/a2a-gateway",
+      "summary": "<p>Article URL: <a href=\"https://github.com/csa7mdm/a2a-gateway\">https://github.com/csa7mdm/a2a-gateway</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50781207\">https://news.ycombinator.com/item?id=50781207</a></p>\n<p>Points: 5</p>\n<p># Comments: 0</p>",
+      "published": "Sun, 06 Dec 2026 05:17:00 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-      "url": "https://andonlabs.com/evals/mmm-bench",
-      "summary": "<p>Article URL: <a href=\"https://andonlabs.com/evals/mmm-bench\">https://andonlabs.com/evals/mmm-bench</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50769052\">https://news.ycombinator.com/item?id=50769052</a></p>\n<p>Points: 64</p>\n<p># Comments: 48</p>",
-      "published": "Sat, 05 Dec 2026 01:02:50 +0000",
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "summary": "<p>Article URL: <a href=\"https://microsoft.ai/news/mai-transcribe-2-5/\">https://microsoft.ai/news/mai-transcribe-2-5/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50780836\">https://news.ycombinator.com/item?id=50780836</a></p>\n<p>Points: 148</p>\n<p># Comments: 35</p>",
+      "published": "Sun, 06 Dec 2026 04:03:56 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "url": "https://echo.ls/dots-cwc/",
-      "summary": "<p>Article URL: <a href=\"https://echo.ls/dots-cwc/\">https://echo.ls/dots-cwc/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50768834\">https://news.ycombinator.com/item?id=50768834</a></p>\n<p>Points: 476</p>\n<p># Comments: 199</p>",
-      "published": "Sat, 05 Dec 2026 00:32:42 +0000",
+      "title": "Time to Replace the Managers with AI?",
+      "url": "https://openexecutive.ai",
+      "summary": "<p>Article URL: <a href=\"https://openexecutive.ai\">https://openexecutive.ai</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50780803\">https://news.ycombinator.com/item?id=50780803</a></p>\n<p>Points: 12</p>\n<p># Comments: 17</p>",
+      "published": "Sun, 06 Dec 2026 03:58:28 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "How to find and upgrade SSH and PGP keys using P\u2011256, ED25519, and Curve25519",
-      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-      "summary": "<p>Article URL: <a href=\"https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys\">https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50767789\">https://news.ycombinator.com/item?id=50767789</a></p>\n<p>Po",
-      "published": "Fri, 04 Dec 2026 22:28:51 +0000",
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "summary": "<p>Article URL: <a href=\"https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key\">https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50780294\">https://news.ycombinator.com/item?id=50780294</a></p>\n<p>Points: 51</p>",
+      "published": "Sun, 06 Dec 2026 02:30:00 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-      "summary": "<p><a href=\"https://archive.ph/vNsW4\" rel=\"nofollow\">https://archive.ph/vNsW4</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50767519\">https://news.ycombinator.com/item?id=50767519</a></p>\n<p>Points: 162</p>\n<p># Comments: 25</p>",
-      "published": "Fri, 04 Dec 2026 22:01:24 +0000",
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "summary": "<p>Article URL: <a href=\"https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond\">https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond</a></p>\n<p>Comments URL: <a ",
+      "published": "Sun, 06 Dec 2026 02:14:12 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "I just heard from a reliable source that ECC P-256 was broken",
-      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
-      "summary": "<p>Article URL: <a href=\"https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html\">https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?",
-      "published": "Fri, 04 Dec 2026 21:25:29 +0000",
+      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "url": "https://github.com/ActionRetro/nugget-linux",
+      "summary": "<p>Article URL: <a href=\"https://github.com/ActionRetro/nugget-linux\">https://github.com/ActionRetro/nugget-linux</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50779630\">https://news.ycombinator.com/item?id=50779630</a></p>\n<p>Points: 106</p>\n<p># Comments: 31</p>",
+      "published": "Sun, 06 Dec 2026 00:37:45 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Measuring model capabilities for pacing the frontier",
-      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-      "summary": "<p>Article URL: <a href=\"https://www.anthropic.com/research/measuring-capabilities-pacing-frontier\">https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50765700\">https://news.ycombinator.com/item?id=50765700",
-      "published": "Fri, 04 Dec 2026 19:32:35 +0000",
+      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "url": "https://ghollbeck.github.io/claude-coke-blog/",
+      "summary": "<p>Article URL: <a href=\"https://ghollbeck.github.io/claude-coke-blog/\">https://ghollbeck.github.io/claude-coke-blog/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50779417\">https://news.ycombinator.com/item?id=50779417</a></p>\n<p>Points: 55</p>\n<p># Comments: 28</p>",
+      "published": "Sun, 06 Dec 2026 00:06:27 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Rust (game) is being rewritten in C#",
-      "url": "https://rust.facepunch.com/news/skin-deep#RustEngine",
-      "summary": "<p>Article URL: <a href=\"https://rust.facepunch.com/news/skin-deep#RustEngine\">https://rust.facepunch.com/news/skin-deep#RustEngine</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50765213\">https://news.ycombinator.com/item?id=50765213</a></p>\n<p>Points: 111</p>\n<p># Comments:",
-      "published": "Fri, 04 Dec 2026 18:57:46 +0000",
+      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "url": "https://dreamstation.systems/personal/dkimdebian.html",
+      "summary": "<p>Article URL: <a href=\"https://dreamstation.systems/personal/dkimdebian.html\">https://dreamstation.systems/personal/dkimdebian.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50776787\">https://news.ycombinator.com/item?id=50776787</a></p>\n<p>Points: 204</p>\n<p># Comment",
+      "published": "Sat, 05 Dec 2026 19:12:56 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Claude still falls for old jailbreak exploits",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "summary": "<p>Article URL: <a href=\"https://spectrum.ieee.org/anthropic-ipo-security\">https://spectrum.ieee.org/anthropic-ipo-security</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50764475\">https://news.ycombinator.com/item?id=50764475</a></p>\n<p>Points: 345</p>\n<p># Comments: 195</p>",
-      "published": "Fri, 04 Dec 2026 18:03:19 +0000",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "summary": "<p><a href=\"https://openai.com/index/joint-statement-recent-advances-cryptography/\" rel=\"nofollow\">https://openai.com/index/joint-statement-recent-advances-cry...</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50775641\">https://news.ycombinator.com/item?id=50775641</a>",
+      "published": "Sat, 05 Dec 2026 17:22:31 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Open Source Volumetric Capture",
-      "url": "https://ritmps.github.io/chumps/",
-      "summary": "<p>Article URL: <a href=\"https://ritmps.github.io/chumps/\">https://ritmps.github.io/chumps/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50764457\">https://news.ycombinator.com/item?id=50764457</a></p>\n<p>Points: 153</p>\n<p># Comments: 1</p>",
-      "published": "Fri, 04 Dec 2026 18:01:59 +0000",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "summary": "<p>Article URL: <a href=\"https://mistral.ai/products/vibe/\">https://mistral.ai/products/vibe/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50774578\">https://news.ycombinator.com/item?id=50774578</a></p>\n<p>Points: 378</p>\n<p># Comments: 131</p>",
+      "published": "Sat, 05 Dec 2026 15:38:36 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "The spectrum between coding and vibe coding",
-      "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
-      "summary": "<p>Article URL: <a href=\"https://dmitryfrank.com/articles/ai_for_coding_in_2026\">https://dmitryfrank.com/articles/ai_for_coding_in_2026</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50763084\">https://news.ycombinator.com/item?id=50763084</a></p>\n<p>Points: 183</p>\n<p># Comme",
-      "published": "Fri, 04 Dec 2026 16:33:53 +0000",
+      "title": "Does a worm have thoughts? A conversation with biologist Michael Levin",
+      "url": "https://new.life.com/stories-details/michael-levin-consciousness",
+      "summary": "<p>Article URL: <a href=\"https://new.life.com/stories-details/michael-levin-consciousness\">https://new.life.com/stories-details/michael-levin-consciousness</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50744404\">https://news.ycombinator.com/item?id=50744404</a></p>\n<p>Points",
+      "published": "Thu, 03 Dec 2026 12:02:53 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-      "url": "https://github.com/weavon/weavon",
-      "summary": "<p>Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust.<p>Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live. Weavon is a single 9.3 MB stripped binary on macOS ARM64 with no runtime dependencies beyond libSystem. It suppor",
-      "published": "Fri, 04 Dec 2026 16:03:19 +0000",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "url": "https://an.dywa.ng/ecc.html",
-      "summary": "<p>Article URL: <a href=\"https://an.dywa.ng/ecc.html\">https://an.dywa.ng/ecc.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50762585\">https://news.ycombinator.com/item?id=50762585</a></p>\n<p>Points: 857</p>\n<p># Comments: 596</p>",
-      "published": "Fri, 04 Dec 2026 16:00:11 +0000",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Intellectual Debt After Generative AI",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "summary": "<p>Article URL: <a href=\"https://www.noemamag.com/intellectual-debt-after-generative-ai/\">https://www.noemamag.com/intellectual-debt-after-generative-ai/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50757517\">https://news.ycombinator.com/item?id=50757517</a></p>\n<p>Points: ",
-      "published": "Fri, 04 Dec 2026 07:24:44 +0000",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Boris and Tibo: Silicon Valley Embraces the Franchise Player",
-      "url": "https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html",
-      "summary": "<p>Article URL: <a href=\"https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html\">https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50739109\">https://news.ycombina",
-      "published": "Thu, 03 Dec 2026 00:58:03 +0000",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Termite Mounds as Colimits",
-      "url": "https://presheaf.blogspot.com/2026/12/termite-mounds-as-colimits.html",
-      "summary": "<p>Article URL: <a href=\"https://presheaf.blogspot.com/2026/12/termite-mounds-as-colimits.html\">https://presheaf.blogspot.com/2026/12/termite-mounds-as-colimits.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50719049\">https://news.ycombinator.com/item?id=50719049</a></p>",
-      "published": "Tue, 01 Dec 2026 18:35:55 +0000",
+      "title": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
+      "url": "https://github.com/baidu/Unlimited-SVG/",
+      "summary": "<p>Article URL: <a href=\"https://github.com/baidu/Unlimited-SVG/\">https://github.com/baidu/Unlimited-SVG/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50717499\">https://news.ycombinator.com/item?id=50717499</a></p>\n<p>Points: 53</p>\n<p># Comments: 1</p>",
+      "published": "Tue, 01 Dec 2026 16:59:41 +0000",
       "source": "Hacker News"
     }
   ]

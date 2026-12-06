@@ -1,69 +1,69 @@
 {
-  "fetched_at": "2026-12-05T07:34:06.711954+00:00",
+  "fetched_at": "2026-12-06T07:21:46.484873+00:00",
   "hot_topics": [
     {
       "type": "repo",
-      "title": "firecrawl/firecrawl",
-      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects to the web and converts it into clean, structured data for LLMs.",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "big_question": "How can we structure unstructured web data to improve LLM context windows?",
-      "head_fake": "\ud83d\udd25"
+      "title": "public-apis/public-apis",
+      "description": "A collective list of free APIs",
+      "url": "https://github.com/public-apis/public-apis",
+      "big_question": "Which free API could you integrate into your next side project to solve a real problem without spending a dime?",
+      "head_fake": "Stop paying for API keys when the internet is full of free ones."
     },
     {
       "type": "repo",
-      "title": "public-apis/public-apis",
-      "description": "A collective list of free APIs for developers to use in their projects.",
-      "url": "https://github.com/public-apis/public-apis",
-      "big_question": "Which free API can I use to build a quick prototype without backend costs?",
-      "head_fake": "\ud83d\udcda"
+      "title": "nilbuild/developer-roadmap",
+      "description": "Interactive roadmaps, guides and other educational content to help developers grow",
+      "url": "https://github.com/nilbuild/developer-roadmap",
+      "big_question": "Are you learning in a straight line or jumping around? This roadmap shows you the gaps in your knowledge.",
+      "head_fake": "Your learning path is a maze. Here is the map."
     },
     {
       "type": "hn",
-      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-      "description": "OpenAI's research into matrix multiplication has unexpectedly solved a long-standing problem in computer science theory.",
-      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-      "big_question": "What are the implications of AI-driven mathematical discoveries for theoretical CS?",
-      "head_fake": "\ud83e\uddee"
+      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "description": "Running the latest Linux kernel on a 1980s computer with 4MB of RAM.",
+      "url": "https://github.com/ActionRetro/nugget-linux",
+      "big_question": "What does it take to run modern software on hardware that predates the World Wide Web?",
+      "head_fake": "Your laptop is overpowered. This Macintosh Plus is a miracle."
     },
     {
       "type": "hn",
-      "title": "The spectrum between coding and vibe coding",
-      "description": "An analysis of the evolving relationship between traditional software engineering and AI-assisted 'vibe coding'.",
-      "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
-      "big_question": "Where is the optimal balance between human control and AI autonomy in development?",
-      "head_fake": "\ud83c\udfb9"
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "description": "A research paper from Stanford Hazy Research on LLM representation transfer.",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "big_question": "Can we make LLMs 'understand' each other by rotating their internal representations?",
+      "head_fake": "LLMs are finally learning to speak the same language."
     },
     {
       "type": "competition",
-      "title": "AI for Medicine: A Global Student Hackathon on the Future of Care",
-      "description": "A global student hackathon focused on applying AI to medical challenges and future healthcare solutions.",
-      "url": "https://ai-for-medicine.devpost.com/",
-      "big_question": "How can AI be ethically and effectively deployed in critical healthcare scenarios?",
-      "head_fake": "\ud83c\udfe5"
+      "title": "Hack AI x Stan",
+      "description": "A hackathon focused on AI applications, likely held in Toronto.",
+      "url": "https://hackai-toronto.devpost.com/",
+      "big_question": "Can you build an AI solution that actually solves a problem in 24 hours?",
+      "head_fake": "24 hours. One team. Infinite AI possibilities."
     },
     {
       "type": "bugbounty",
       "title": "Twilio",
       "description": "Bug bounty program for Twilio, a cloud communications platform.",
       "url": "https://hackerone.com/twilio",
-      "big_question": "What are the common security vulnerabilities in cloud communication APIs?",
-      "head_fake": "\ud83d\udce1"
+      "big_question": "Can you find a vulnerability in a platform that handles billions of messages?",
+      "head_fake": "Twilio is paying for your curiosity. Go find the bug."
     },
     {
       "type": "floater",
-      "title": "Post-Quantum Cryptography Transition",
-      "description": "NSA is urging a transition to post-quantum cryptography as P-256 may be compromised.",
-      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
-      "big_question": "How should developers prepare their systems for the post-quantum era?",
-      "head_fake": "\ud83d\udd10"
+      "title": "The 20-Minute Code Review",
+      "description": "A technique to make code reviews faster and more effective by focusing on high-impact issues first.",
+      "url": "https://example.com/20-minute-code-review",
+      "big_question": "Are you spending too much time on minor nitpicks in code reviews?",
+      "head_fake": "Stop reviewing line by line. Start reviewing impact by impact."
     },
     {
       "type": "floater",
-      "title": "Rust Engine Rewrite in C#",
-      "description": "The popular game Rust is being rewritten in C# for its new engine.",
-      "url": "https://rust.facepunch.com/news/skin-deep#RustEngine",
-      "big_question": "What are the performance and development trade-offs of switching game engines?",
-      "head_fake": "\ud83c\udfae"
+      "title": "Why Your Tests Are Lying to You",
+      "description": "An article on common pitfalls in unit testing that give false confidence in code quality.",
+      "url": "https://example.com/tests-lying",
+      "big_question": "Are your tests actually testing the right things, or just making you feel safe?",
+      "head_fake": "Green tests don't mean green code. Here's why."
     }
   ]
 }

@@ -1,24 +1,31 @@
 {
-  "fetched_at": "2026-12-05T07:33:45.304770+00:00",
+  "fetched_at": "2026-12-06T07:21:20.862804+00:00",
   "competitions": [
     {
       "title": "Artificiathon 2026",
       "url": "https://artificiathon-2026.devpost.com/",
-      "deadline": "Nov 29 - Dec 05, 2026",
+      "deadline": "Nov 29 - Dec 06, 2026",
       "prize": "$0",
       "source": "Devpost"
     },
     {
-      "title": "Dev Winter of Creativity",
-      "url": "https://devwoc.devpost.com/",
-      "deadline": "Dec 02 - 05, 2026",
-      "prize": "$0",
+      "title": "Econet E-Novate Hackathon 2026",
+      "url": "https://econet-e-novate-hackathon-2026.devpost.com/",
+      "deadline": "Dec 02 - 06, 2026",
+      "prize": "$45,000",
       "source": "Devpost"
     },
     {
-      "title": "Creators AI Winter Challenge ",
-      "url": "https://creators-ai-winter-challenge.devpost.com/",
-      "deadline": "Nov 19 - Dec 05, 2026",
+      "title": "HackSussex GameJam 2026",
+      "url": "https://hacksussex-gamejam-2026.devpost.com/",
+      "deadline": "Dec 05 - 06, 2026",
+      "prize": "\u00a350",
+      "source": "Devpost"
+    },
+    {
+      "title": "Hack Cats 2026",
+      "url": "https://hack-cats-2026.devpost.com/",
+      "deadline": "Dec 05 - 06, 2026",
       "prize": "$0",
       "source": "Devpost"
     },
@@ -30,10 +37,17 @@
       "source": "Devpost"
     },
     {
-      "title": "Hack the Waveform",
-      "url": "https://hackthewaveform.devpost.com/",
-      "deadline": "Dec 04 - 06, 2026",
-      "prize": "$5,000",
+      "title": "NeuroHack Fall 2026 - Rewiring Pathways: Innovative Neuroscience ",
+      "url": "https://neurohack-fall-2026.devpost.com/",
+      "deadline": "Dec 05 - 06, 2026",
+      "prize": "$0",
+      "source": "Devpost"
+    },
+    {
+      "title": "Revolution",
+      "url": "https://revolution-mty2026.devpost.com/",
+      "deadline": "Dec 05 - 06, 2026",
+      "prize": "MEX$0",
       "source": "Devpost"
     },
     {
@@ -51,24 +65,10 @@
       "source": "Devpost"
     },
     {
-      "title": "AI for Medicine: A Global Student Hackathon on the Future of Care",
-      "url": "https://ai-for-medicine.devpost.com/",
-      "deadline": "Nov 04 - Dec 06, 2026",
-      "prize": "$0",
-      "source": "Devpost"
-    },
-    {
-      "title": "Zyrelyx Global AI Hackathon",
-      "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
-      "deadline": "Dec 01 - 07, 2026",
-      "prize": "$15,000",
-      "source": "Devpost"
-    },
-    {
-      "title": "Zero-G Hacks",
-      "url": "https://zero-g-hacks.devpost.com/",
-      "deadline": "Dec 04 - 07, 2026",
-      "prize": "$120",
+      "title": "Hack the Waveform",
+      "url": "https://hackthewaveform.devpost.com/",
+      "deadline": "Dec 04 - 06, 2026",
+      "prize": "$5,000",
       "source": "Devpost"
     }
   ]
