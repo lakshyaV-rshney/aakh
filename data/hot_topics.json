@@ -1,69 +1,69 @@
 {
-  "fetched_at": "2026-12-06T07:21:46.484873+00:00",
+  "fetched_at": "2026-12-08T10:51:42.085439+00:00",
   "hot_topics": [
     {
       "type": "repo",
-      "title": "public-apis/public-apis",
-      "description": "A collective list of free APIs",
-      "url": "https://github.com/public-apis/public-apis",
-      "big_question": "Which free API could you integrate into your next side project to solve a real problem without spending a dime?",
-      "head_fake": "Stop paying for API keys when the internet is full of free ones."
+      "title": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "url": "https://github.com/obra/superpowers",
+      "big_question": "How can structured agentic methodologies reduce the cognitive load of complex software development tasks?",
+      "head_fake": "The lobster is sharpening its claws for the next sprint."
     },
     {
       "type": "repo",
-      "title": "nilbuild/developer-roadmap",
-      "description": "Interactive roadmaps, guides and other educational content to help developers grow",
-      "url": "https://github.com/nilbuild/developer-roadmap",
-      "big_question": "Are you learning in a straight line or jumping around? This roadmap shows you the gaps in your knowledge.",
-      "head_fake": "Your learning path is a maze. Here is the map."
+      "title": "EbookFoundation/free-programming-books",
+      "description": ":books: Freely available programming books",
+      "url": "https://github.com/EbookFoundation/free-programming-books",
+      "big_question": "What is the most efficient path to self-education in modern software engineering without a formal degree?",
+      "head_fake": "A library of infinite knowledge, zero cost."
     },
     {
       "type": "hn",
-      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-      "description": "Running the latest Linux kernel on a 1980s computer with 4MB of RAM.",
-      "url": "https://github.com/ActionRetro/nugget-linux",
-      "big_question": "What does it take to run modern software on hardware that predates the World Wide Web?",
-      "head_fake": "Your laptop is overpowered. This Macintosh Plus is a miracle."
+      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+      "description": "Article URL: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "big_question": "How do long-standing kernel vulnerabilities persist in critical infrastructure, and what does this imply for system security auditing?",
+      "head_fake": "The firewall has a hole in its armor."
     },
     {
       "type": "hn",
-      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-      "description": "A research paper from Stanford Hazy Research on LLM representation transfer.",
-      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-      "big_question": "Can we make LLMs 'understand' each other by rotating their internal representations?",
-      "head_fake": "LLMs are finally learning to speak the same language."
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "description": "Last month at work we had some sharing sessions where people talked about the https://news.ycombinator.com/item?id=50796504",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "big_question": "As AI tools become more capable, how should developers redefine their core competencies and value proposition?",
+      "head_fake": "The debate on human vs. machine expertise continues."
     },
     {
       "type": "competition",
-      "title": "Hack AI x Stan",
-      "description": "A hackathon focused on AI applications, likely held in Toronto.",
-      "url": "https://hackai-toronto.devpost.com/",
-      "big_question": "Can you build an AI solution that actually solves a problem in 24 hours?",
-      "head_fake": "24 hours. One team. Infinite AI possibilities."
+      "title": "Circuitbreak 2026: Software Hackathon",
+      "description": "Software Hackathon",
+      "url": "https://circuitbreak-2026.devpost.com/",
+      "big_question": "What innovative solutions can be built in a short timeframe to address real-world software challenges?",
+      "head_fake": "The clock is ticking, the code is flowing."
     },
     {
       "type": "bugbounty",
       "title": "Twilio",
-      "description": "Bug bounty program for Twilio, a cloud communications platform.",
+      "description": "Bug bounty program for Twilio",
       "url": "https://hackerone.com/twilio",
-      "big_question": "Can you find a vulnerability in a platform that handles billions of messages?",
-      "head_fake": "Twilio is paying for your curiosity. Go find the bug."
+      "big_question": "What are the most common security misconfigurations in communication APIs, and how can they be exploited?",
+      "head_fake": "The message channel is open for inspection."
     },
     {
       "type": "floater",
-      "title": "The 20-Minute Code Review",
-      "description": "A technique to make code reviews faster and more effective by focusing on high-impact issues first.",
-      "url": "https://example.com/20-minute-code-review",
-      "big_question": "Are you spending too much time on minor nitpicks in code reviews?",
-      "head_fake": "Stop reviewing line by line. Start reviewing impact by impact."
+      "title": "Morning Coffee & Code",
+      "description": "Start your day with a warm beverage and a fresh look at your codebase.",
+      "url": "https://example.com/coffee",
+      "big_question": "How does a consistent morning routine impact productivity and code quality?",
+      "head_fake": "Brewing up some fresh insights."
     },
     {
       "type": "floater",
-      "title": "Why Your Tests Are Lying to You",
-      "description": "An article on common pitfalls in unit testing that give false confidence in code quality.",
-      "url": "https://example.com/tests-lying",
-      "big_question": "Are your tests actually testing the right things, or just making you feel safe?",
-      "head_fake": "Green tests don't mean green code. Here's why."
+      "title": "Daily Stretch Break",
+      "description": "Take a 5-minute break to stretch and improve your posture.",
+      "url": "https://example.com/stretch",
+      "big_question": "What is the optimal balance between focused work and physical breaks for developer health?",
+      "head_fake": "Your body is your most important hardware."
     }
   ]
 }

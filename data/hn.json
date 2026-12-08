@@ -1,95 +1,95 @@
 {
-  "fetched_at": "2026-12-06T07:21:18.310048+00:00",
+  "fetched_at": "2026-12-08T10:51:14.135412+00:00",
   "stories": [
     {
-      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-      "summary": "<p>Article URL: <a href=\"https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94\">https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50781297\">https://n",
-      "published": "Sun, 06 Dec 2026 05:37:18 +0000",
+      "title": "Ten years ago I asked HN for help",
+      "url": "https://news.ycombinator.com/item?id=50805617",
+      "summary": "<p>2016: https://news.ycombinator.com/item?id=13134183<p>2018: https://news.ycombinator.com/item?id=17745688<p>10 years ago today, I posted on here because I didn't know what else to do. I graduated with a software engineering degree 3 months earlier and was back living with my parents. At first I m",
+      "published": "Tue, 08 Dec 2026 08:17:34 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Show HN: A2a-gateway \u2013 Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)",
-      "url": "https://github.com/csa7mdm/a2a-gateway",
-      "summary": "<p>Article URL: <a href=\"https://github.com/csa7mdm/a2a-gateway\">https://github.com/csa7mdm/a2a-gateway</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50781207\">https://news.ycombinator.com/item?id=50781207</a></p>\n<p>Points: 5</p>\n<p># Comments: 0</p>",
-      "published": "Sun, 06 Dec 2026 05:17:00 +0000",
+      "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
+      "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
+      "summary": "<p>Article URL: <a href=\"https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593\">https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50805124\">https://news.ycombinator.com/item?id=50805124</a></p>",
+      "published": "Tue, 08 Dec 2026 07:00:38 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-      "summary": "<p>Article URL: <a href=\"https://microsoft.ai/news/mai-transcribe-2-5/\">https://microsoft.ai/news/mai-transcribe-2-5/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50780836\">https://news.ycombinator.com/item?id=50780836</a></p>\n<p>Points: 148</p>\n<p># Comments: 35</p>",
-      "published": "Sun, 06 Dec 2026 04:03:56 +0000",
+      "title": "Beyond the Theorem Economy",
+      "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+      "summary": "<p>Previous writing by David Bessis includes his article \u201cThe fall of the theorem economy\u201d (https://davidbessis.substack.com/p/the-fall-of-the-theorem-economy) which was widely shared in mathematical circles.<p>In this time of upheaval in mathematics (speaking as a mathematician myself) I find Bessi",
+      "published": "Mon, 07 Dec 2026 23:56:19 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Time to Replace the Managers with AI?",
-      "url": "https://openexecutive.ai",
-      "summary": "<p>Article URL: <a href=\"https://openexecutive.ai\">https://openexecutive.ai</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50780803\">https://news.ycombinator.com/item?id=50780803</a></p>\n<p>Points: 12</p>\n<p># Comments: 17</p>",
-      "published": "Sun, 06 Dec 2026 03:58:28 +0000",
+      "title": "Alp\u00f6ge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+      "summary": "<p>Article URL: <a href=\"https://twitter.com/__alpoge__/status/2130080183470411888\">https://twitter.com/__alpoge__/status/2130080183470411888</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50802204\">https://news.ycombinator.com/item?id=50802204</a></p>\n<p>Points: 314</p>\n<p>#",
+      "published": "Mon, 07 Dec 2026 23:34:06 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-      "summary": "<p>Article URL: <a href=\"https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key\">https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50780294\">https://news.ycombinator.com/item?id=50780294</a></p>\n<p>Points: 51</p>",
-      "published": "Sun, 06 Dec 2026 02:30:00 +0000",
+      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "summary": "<p>Article URL: <a href=\"https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/\">https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/</a></p>\n<p>Comments URL: <a href=\"https:",
+      "published": "Mon, 07 Dec 2026 21:20:41 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-      "summary": "<p>Article URL: <a href=\"https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond\">https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond</a></p>\n<p>Comments URL: <a ",
-      "published": "Sun, 06 Dec 2026 02:14:12 +0000",
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "summary": "<p><a href=\"https://agus.red/writeups/tcp-port-hijack/\" rel=\"nofollow\">https://agus.red/writeups/tcp-port-hijack/</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50800677\">https://news.ycombinator.com/item?id=50800677</a></p>\n<p>Points: 632</p>\n<p># Comments: 145</p>",
+      "published": "Mon, 07 Dec 2026 21:06:26 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-      "url": "https://github.com/ActionRetro/nugget-linux",
-      "summary": "<p>Article URL: <a href=\"https://github.com/ActionRetro/nugget-linux\">https://github.com/ActionRetro/nugget-linux</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50779630\">https://news.ycombinator.com/item?id=50779630</a></p>\n<p>Points: 106</p>\n<p># Comments: 31</p>",
-      "published": "Sun, 06 Dec 2026 00:37:45 +0000",
+      "title": "Thank You HN: Six Years of Mathematics",
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "summary": "<p>Six years ago, the HN comment <a href=\"https://news.ycombinator.com/item?id=22407624\">https://news.ycombinator.com/item?id=22407624</a> inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom.  I had a full-time job and had been away from formal educa",
+      "published": "Mon, 07 Dec 2026 18:46:09 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-      "url": "https://ghollbeck.github.io/claude-coke-blog/",
-      "summary": "<p>Article URL: <a href=\"https://ghollbeck.github.io/claude-coke-blog/\">https://ghollbeck.github.io/claude-coke-blog/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50779417\">https://news.ycombinator.com/item?id=50779417</a></p>\n<p>Points: 55</p>\n<p># Comments: 28</p>",
-      "published": "Sun, 06 Dec 2026 00:06:27 +0000",
+      "title": "Ask HN: Is learning a waste of time?",
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "summary": "<p>I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed.<p>I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon after, even though I had only really asked for feedback on the timer design, someone came into ",
+      "published": "Mon, 07 Dec 2026 17:37:36 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-      "url": "https://dreamstation.systems/personal/dkimdebian.html",
-      "summary": "<p>Article URL: <a href=\"https://dreamstation.systems/personal/dkimdebian.html\">https://dreamstation.systems/personal/dkimdebian.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50776787\">https://news.ycombinator.com/item?id=50776787</a></p>\n<p>Points: 204</p>\n<p># Comment",
-      "published": "Sat, 05 Dec 2026 19:12:56 +0000",
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "summary": "<p>Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn't really even exist.<p>I think the user's domain knowledge and the model's ability almost fully determine",
+      "published": "Mon, 07 Dec 2026 15:39:06 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "summary": "<p><a href=\"https://openai.com/index/joint-statement-recent-advances-cryptography/\" rel=\"nofollow\">https://openai.com/index/joint-statement-recent-advances-cry...</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50775641\">https://news.ycombinator.com/item?id=50775641</a>",
-      "published": "Sat, 05 Dec 2026 17:22:31 +0000",
+      "title": "Critical Vulnerability Chain in TeamViewer Clients",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "summary": "<p>Article URL: <a href=\"https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/\">https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50793983\">https://news.ycombina",
+      "published": "Mon, 07 Dec 2026 11:35:17 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Mistral Vibe: The coding agent for chonky codebases",
-      "url": "https://mistral.ai/products/vibe/",
-      "summary": "<p>Article URL: <a href=\"https://mistral.ai/products/vibe/\">https://mistral.ai/products/vibe/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50774578\">https://news.ycombinator.com/item?id=50774578</a></p>\n<p>Points: 378</p>\n<p># Comments: 131</p>",
-      "published": "Sat, 05 Dec 2026 15:38:36 +0000",
+      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "summary": "<p>Article URL: <a href=\"https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/\">https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50793627\">https://news.ycombinator.com/item?id=50793627</a></p>\n<p>Points: 560</p>\n<p",
+      "published": "Mon, 07 Dec 2026 10:46:20 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Does a worm have thoughts? A conversation with biologist Michael Levin",
-      "url": "https://new.life.com/stories-details/michael-levin-consciousness",
-      "summary": "<p>Article URL: <a href=\"https://new.life.com/stories-details/michael-levin-consciousness\">https://new.life.com/stories-details/michael-levin-consciousness</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50744404\">https://news.ycombinator.com/item?id=50744404</a></p>\n<p>Points",
-      "published": "Thu, 03 Dec 2026 12:02:53 +0000",
+      "title": "Clx 0.6.0: Lua native compiler passes Lua 5.5.1 test suite",
+      "url": "https://news.ycombinator.com/item?id=50782864",
+      "summary": "<p>Hi all,<p>Clx 0.6.0 is out. It's an ahead-of-time Lua 5.5 native compiler that produce standalone native executables, object files, or static libraries.<p>The main highlight in 0.6.0 is that clx now pass the official Lua 5.5.1 test suite across Linux, macOS, and Windows.<p>Website : https://samye",
+      "published": "Sun, 06 Dec 2026 11:01:42 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
-      "url": "https://github.com/baidu/Unlimited-SVG/",
-      "summary": "<p>Article URL: <a href=\"https://github.com/baidu/Unlimited-SVG/\">https://github.com/baidu/Unlimited-SVG/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50717499\">https://news.ycombinator.com/item?id=50717499</a></p>\n<p>Points: 53</p>\n<p># Comments: 1</p>",
-      "published": "Tue, 01 Dec 2026 16:59:41 +0000",
+      "title": "Dehydrated tardigrades may be able to survive a millennium on Mars",
+      "url": "https://www.psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars",
+      "summary": "<p>Article URL: <a href=\"https://www.psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars\">https://www.psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50762",
+      "published": "Fri, 04 Dec 2026 15:33:24 +0000",
       "source": "Hacker News"
     }
   ]

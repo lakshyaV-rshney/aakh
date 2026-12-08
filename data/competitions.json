@@ -1,74 +1,74 @@
 {
-  "fetched_at": "2026-12-06T07:21:20.862804+00:00",
+  "fetched_at": "2026-12-08T10:51:17.717373+00:00",
   "competitions": [
     {
-      "title": "Artificiathon 2026",
-      "url": "https://artificiathon-2026.devpost.com/",
-      "deadline": "Nov 29 - Dec 06, 2026",
+      "title": "Circuitbreak 2026: Software Hackathon",
+      "url": "https://circuitbreak-2026.devpost.com/",
+      "deadline": "Dec 08, 2026",
       "prize": "$0",
       "source": "Devpost"
     },
     {
-      "title": "Econet E-Novate Hackathon 2026",
-      "url": "https://econet-e-novate-hackathon-2026.devpost.com/",
-      "deadline": "Dec 02 - 06, 2026",
-      "prize": "$45,000",
+      "title": "Reddit\u2019s Game of the Day Hackathon",
+      "url": "https://redditgameofday2026.devpost.com/",
+      "deadline": "Nov 11 - Dec 08, 2026",
+      "prize": "$35,000",
       "source": "Devpost"
     },
     {
-      "title": "HackSussex GameJam 2026",
-      "url": "https://hacksussex-gamejam-2026.devpost.com/",
-      "deadline": "Dec 05 - 06, 2026",
-      "prize": "\u00a350",
+      "title": "TechArenaX Vibe Coding Challenge \u2014 Season 01",
+      "url": "https://techarenax-vcc-s01.devpost.com/",
+      "deadline": "Dec 06 - 09, 2026",
+      "prize": "$50",
       "source": "Devpost"
     },
     {
-      "title": "Hack Cats 2026",
-      "url": "https://hack-cats-2026.devpost.com/",
-      "deadline": "Dec 05 - 06, 2026",
+      "title": "Creators AI Winter Challenge ",
+      "url": "https://creators-ai-winter-challenge.devpost.com/",
+      "deadline": "Nov 19 - Dec 09, 2026",
       "prize": "$0",
       "source": "Devpost"
     },
     {
-      "title": "The Dawn of Superintelligence | Kaya AI Grand Challenge ",
-      "url": "https://kaya-ai-grand-challenge.devpost.com/",
-      "deadline": "Nov 29 - Dec 06, 2026",
-      "prize": "$3,000",
-      "source": "Devpost"
-    },
-    {
-      "title": "NeuroHack Fall 2026 - Rewiring Pathways: Innovative Neuroscience ",
-      "url": "https://neurohack-fall-2026.devpost.com/",
-      "deadline": "Dec 05 - 06, 2026",
+      "title": "Dev Winter of Creativity",
+      "url": "https://devwoc.devpost.com/",
+      "deadline": "Dec 02 - 09, 2026",
       "prize": "$0",
       "source": "Devpost"
     },
     {
-      "title": "Revolution",
-      "url": "https://revolution-mty2026.devpost.com/",
-      "deadline": "Dec 05 - 06, 2026",
-      "prize": "MEX$0",
+      "title": "SafeSpace Hacks - Judges Needed",
+      "url": "https://safespace-hacks.devpost.com/",
+      "deadline": "Oct 17 - Dec 09, 2026",
+      "prize": "$280",
       "source": "Devpost"
     },
     {
-      "title": "Women's Health Research Acceleration Challenge",
-      "url": "https://whrac.devpost.com/",
-      "deadline": "Dec 04 - 06, 2026",
-      "prize": "$1,000",
+      "title": "Build Your First AI App",
+      "url": "https://build-your-first-ai-app.devpost.com/",
+      "deadline": "Oct 27 - Dec 09, 2026",
+      "prize": "$0",
       "source": "Devpost"
     },
     {
-      "title": "Hack AI x Stan",
-      "url": "https://hackai-toronto.devpost.com/",
-      "deadline": "Dec 05 - 06, 2026",
-      "prize": "$CAD 23,000",
+      "title": "Code of Law: The Legal Tech Hackathon",
+      "url": "https://ucl-legal-tech-hackathon.devpost.com/",
+      "deadline": "Dec 03 - 10, 2026",
+      "prize": "$0",
       "source": "Devpost"
     },
     {
-      "title": "Hack the Waveform",
-      "url": "https://hackthewaveform.devpost.com/",
-      "deadline": "Dec 04 - 06, 2026",
-      "prize": "$5,000",
+      "title": "Taskforge",
+      "url": "https://taskforge.devpost.com/",
+      "deadline": "Oct 17 - Dec 10, 2026",
+      "prize": "$0",
+      "source": "Devpost"
+    },
+    {
+      "title": "Peninsula Innovation Hackathon",
+      "url": "https://peninsula-innovation-hackathon.devpost.com/",
+      "deadline": "Nov 10 - Dec 10, 2026",
+      "prize": "$0",
       "source": "Devpost"
     }
   ]
