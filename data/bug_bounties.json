@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T10:51:14.043609+00:00",
+  "fetched_at": "2026-12-09T11:08:07.410373+00:00",
   "bug_bounties": [
     {
       "title": "Omarchy",
@@ -3070,7 +3070,7 @@
     {
       "title": "Aikido Security: Bug Bounty Program",
       "url": "https://www.intigriti.com/programs/aikido/aikido/detail",
-      "bounty": "\u20ac2,500",
+      "bounty": "\u20ac3,000",
       "source": "Intigriti"
     },
     {
@@ -3080,9 +3080,9 @@
       "source": "Intigriti"
     },
     {
-      "title": "Allegro",
-      "url": "https://www.intigriti.com/programs/allegro/allegrobugbounty/detail",
-      "bounty": "\u20ac4,000",
+      "title": "Altera",
+      "url": "https://www.intigriti.com/programs/altera/altera/detail",
+      "bounty": "$4,000",
       "source": "Intigriti"
     },
     {
@@ -3446,6 +3446,12 @@
       "source": "Intigriti"
     },
     {
+      "title": "Kinepolis Group",
+      "url": "https://www.intigriti.com/programs/kinepolis/website/detail",
+      "bounty": "\u20ac5,000",
+      "source": "Intigriti"
+    },
+    {
       "title": "Kiwa Vulnerability Disclosure Program",
       "url": "https://www.intigriti.com/programs/kiwa/kiwavdp/detail",
       "bounty": "Bounty offered",
@@ -3491,12 +3497,6 @@
       "title": "Mateco VDP",
       "url": "https://www.intigriti.com/programs/mateco/matecovdp/detail",
       "bounty": "Bounty offered",
-      "source": "Intigriti"
-    },
-    {
-      "title": "Mobile Vikings",
-      "url": "https://www.intigriti.com/programs/mv/mobilevikings/detail",
-      "bounty": "\u20ac5,000",
       "source": "Intigriti"
     },
     {
@@ -3803,6 +3803,12 @@
       "title": "Universit\u00e4tsspital Z\u00fcrich VDP",
       "url": "https://www.intigriti.com/programs/universitatsspitalzurich/usz-vdp/detail",
       "bounty": "Bounty offered",
+      "source": "Intigriti"
+    },
+    {
+      "title": "Uphold",
+      "url": "https://www.intigriti.com/programs/Uphold/upholdcom/detail",
+      "bounty": "\u20ac6,000",
       "source": "Intigriti"
     },
     {

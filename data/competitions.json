@@ -1,20 +1,6 @@
 {
-  "fetched_at": "2026-12-08T10:51:17.717373+00:00",
+  "fetched_at": "2026-12-09T11:08:10.648163+00:00",
   "competitions": [
-    {
-      "title": "Circuitbreak 2026: Software Hackathon",
-      "url": "https://circuitbreak-2026.devpost.com/",
-      "deadline": "Dec 08, 2026",
-      "prize": "$0",
-      "source": "Devpost"
-    },
-    {
-      "title": "Reddit\u2019s Game of the Day Hackathon",
-      "url": "https://redditgameofday2026.devpost.com/",
-      "deadline": "Nov 11 - Dec 08, 2026",
-      "prize": "$35,000",
-      "source": "Devpost"
-    },
     {
       "title": "TechArenaX Vibe Coding Challenge \u2014 Season 01",
       "url": "https://techarenax-vcc-s01.devpost.com/",
@@ -58,6 +44,13 @@
       "source": "Devpost"
     },
     {
+      "title": "Peninsula Innovation Hackathon",
+      "url": "https://peninsula-innovation-hackathon.devpost.com/",
+      "deadline": "Nov 10 - Dec 10, 2026",
+      "prize": "$0",
+      "source": "Devpost"
+    },
+    {
       "title": "Taskforge",
       "url": "https://taskforge.devpost.com/",
       "deadline": "Oct 17 - Dec 10, 2026",
@@ -65,10 +58,17 @@
       "source": "Devpost"
     },
     {
-      "title": "Peninsula Innovation Hackathon",
-      "url": "https://peninsula-innovation-hackathon.devpost.com/",
-      "deadline": "Nov 10 - Dec 10, 2026",
-      "prize": "$0",
+      "title": "Green Shift Hacks",
+      "url": "https://green-shift-hacks.devpost.com/",
+      "deadline": "Oct 18 - Dec 10, 2026",
+      "prize": "$125",
+      "source": "Devpost"
+    },
+    {
+      "title": "AI OpenBuild",
+      "url": "https://ai-openbuild.devpost.com/",
+      "deadline": "Nov 05 - Dec 10, 2026",
+      "prize": "$150",
       "source": "Devpost"
     }
   ]

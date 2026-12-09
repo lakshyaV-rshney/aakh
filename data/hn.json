@@ -1,95 +1,88 @@
 {
-  "fetched_at": "2026-12-08T10:51:14.135412+00:00",
+  "fetched_at": "2026-12-09T11:08:07.119890+00:00",
   "stories": [
     {
-      "title": "Ten years ago I asked HN for help",
-      "url": "https://news.ycombinator.com/item?id=50805617",
-      "summary": "<p>2016: https://news.ycombinator.com/item?id=13134183<p>2018: https://news.ycombinator.com/item?id=17745688<p>10 years ago today, I posted on here because I didn't know what else to do. I graduated with a software engineering degree 3 months earlier and was back living with my parents. At first I m",
-      "published": "Tue, 08 Dec 2026 08:17:34 +0000",
+      "title": "The Intel 8087 chip: logarithm algorithms",
+      "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+      "summary": "<p>Article URL: <a href=\"http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html\">http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50819142\">https://news.ycombinator.com/item?id=50819142</a></p>\n<p>Poin",
+      "published": "Wed, 09 Dec 2026 06:28:47 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
-      "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
-      "summary": "<p>Article URL: <a href=\"https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593\">https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50805124\">https://news.ycombinator.com/item?id=50805124</a></p>",
-      "published": "Tue, 08 Dec 2026 07:00:38 +0000",
+      "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
+      "url": "https://daemonless.io/",
+      "summary": "<p>Article URL: <a href=\"https://daemonless.io/\">https://daemonless.io/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50818260\">https://news.ycombinator.com/item?id=50818260</a></p>\n<p>Points: 61</p>\n<p># Comments: 5</p>",
+      "published": "Wed, 09 Dec 2026 04:05:02 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Beyond the Theorem Economy",
-      "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
-      "summary": "<p>Previous writing by David Bessis includes his article \u201cThe fall of the theorem economy\u201d (https://davidbessis.substack.com/p/the-fall-of-the-theorem-economy) which was widely shared in mathematical circles.<p>In this time of upheaval in mathematics (speaking as a mathematician myself) I find Bessi",
-      "published": "Mon, 07 Dec 2026 23:56:19 +0000",
+      "title": "Anneal \u2013 Formal verification for Rust programs in Lean 4",
+      "url": "https://github.com/google/anneal",
+      "summary": "<p>Article URL: <a href=\"https://github.com/google/anneal\">https://github.com/google/anneal</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50818064\">https://news.ycombinator.com/item?id=50818064</a></p>\n<p>Points: 365</p>\n<p># Comments: 113</p>",
+      "published": "Wed, 09 Dec 2026 03:30:24 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Alp\u00f6ge claims proofs for ABC, Vojta, and other major number theory conjectures",
-      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
-      "summary": "<p>Article URL: <a href=\"https://twitter.com/__alpoge__/status/2130080183470411888\">https://twitter.com/__alpoge__/status/2130080183470411888</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50802204\">https://news.ycombinator.com/item?id=50802204</a></p>\n<p>Points: 314</p>\n<p>#",
-      "published": "Mon, 07 Dec 2026 23:34:06 +0000",
+      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+      "summary": "<p>Article URL: <a href=\"https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/\">https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50814250\">https://news.ycombinator.com/",
+      "published": "Tue, 08 Dec 2026 20:39:37 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
-      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-      "summary": "<p>Article URL: <a href=\"https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/\">https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/</a></p>\n<p>Comments URL: <a href=\"https:",
-      "published": "Mon, 07 Dec 2026 21:20:41 +0000",
+      "title": "Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "summary": "<p>Article URL: <a href=\"https://web.eecs.umich.edu/~paulgrub/essay.html\">https://web.eecs.umich.edu/~paulgrub/essay.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50813672\">https://news.ycombinator.com/item?id=50813672</a></p>\n<p>Points: 360</p>\n<p># Comments: 144</p>",
+      "published": "Tue, 08 Dec 2026 19:57:30 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-      "summary": "<p><a href=\"https://agus.red/writeups/tcp-port-hijack/\" rel=\"nofollow\">https://agus.red/writeups/tcp-port-hijack/</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50800677\">https://news.ycombinator.com/item?id=50800677</a></p>\n<p>Points: 632</p>\n<p># Comments: 145</p>",
-      "published": "Mon, 07 Dec 2026 21:06:26 +0000",
+      "title": "I am curious about the anti-AI motivations",
+      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+      "summary": "<p>Article URL: <a href=\"https://twitter.com/ID_AA_Carmack/status/2130364067005251907\">https://twitter.com/ID_AA_Carmack/status/2130364067005251907</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50812260\">https://news.ycombinator.com/item?id=50812260</a></p>\n<p>Points: 177</p",
+      "published": "Tue, 08 Dec 2026 18:25:27 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Thank You HN: Six Years of Mathematics",
-      "url": "https://news.ycombinator.com/item?id=50798828",
-      "summary": "<p>Six years ago, the HN comment <a href=\"https://news.ycombinator.com/item?id=22407624\">https://news.ycombinator.com/item?id=22407624</a> inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom.  I had a full-time job and had been away from formal educa",
-      "published": "Mon, 07 Dec 2026 18:46:09 +0000",
+      "title": "Nano Banana 3",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "summary": "<p>Article URL: <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/\">https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50810966\">https://news.ycombi",
+      "published": "Tue, 08 Dec 2026 17:03:55 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Ask HN: Is learning a waste of time?",
-      "url": "https://news.ycombinator.com/item?id=50797973",
-      "summary": "<p>I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed.<p>I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon after, even though I had only really asked for feedback on the timer design, someone came into ",
-      "published": "Mon, 07 Dec 2026 17:37:36 +0000",
+      "title": "State of AI, 2026",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "summary": "<p>Article URL: <a href=\"https://openrouter.ai/state-of-ai/2026\">https://openrouter.ai/state-of-ai/2026</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50810899\">https://news.ycombinator.com/item?id=50810899</a></p>\n<p>Points: 481</p>\n<p># Comments: 164</p>",
+      "published": "Tue, 08 Dec 2026 17:00:16 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-      "url": "https://news.ycombinator.com/item?id=50796504",
-      "summary": "<p>Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn't really even exist.<p>I think the user's domain knowledge and the model's ability almost fully determine",
-      "published": "Mon, 07 Dec 2026 15:39:06 +0000",
+      "title": "Ask HN: I'm burned out",
+      "url": "https://news.ycombinator.com/item?id=50808749",
+      "summary": "<p>I don't think I'm alone, or at least I don't want to think that I am, when I say that I'm equally excited about all the things that AI, agentic coding, and frontier models are allowing us to do. Yet at the same time, I don't think I've been this burnt out in my entire career.<p>It feels that I ca",
+      "published": "Tue, 08 Dec 2026 14:25:02 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Critical Vulnerability Chain in TeamViewer Clients",
-      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
-      "summary": "<p>Article URL: <a href=\"https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/\">https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50793983\">https://news.ycombina",
-      "published": "Mon, 07 Dec 2026 11:35:17 +0000",
+      "title": "Security Update Regarding HashiCorp CI Systems",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "summary": "<p>Article URL: <a href=\"https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844\">https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50807",
+      "published": "Tue, 08 Dec 2026 12:57:15 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
-      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
-      "summary": "<p>Article URL: <a href=\"https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/\">https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50793627\">https://news.ycombinator.com/item?id=50793627</a></p>\n<p>Points: 560</p>\n<p",
-      "published": "Mon, 07 Dec 2026 10:46:20 +0000",
+      "title": "Local LLM development is here?",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "summary": "<p>Article URL: <a href=\"https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/\">https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50806994\">https://news.ycombinator.com/item?id=50806994</a></p>\n<p>Po",
+      "published": "Tue, 08 Dec 2026 11:43:29 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Clx 0.6.0: Lua native compiler passes Lua 5.5.1 test suite",
-      "url": "https://news.ycombinator.com/item?id=50782864",
-      "summary": "<p>Hi all,<p>Clx 0.6.0 is out. It's an ahead-of-time Lua 5.5 native compiler that produce standalone native executables, object files, or static libraries.<p>The main highlight in 0.6.0 is that clx now pass the official Lua 5.5.1 test suite across Linux, macOS, and Windows.<p>Website : https://samye",
-      "published": "Sun, 06 Dec 2026 11:01:42 +0000",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Dehydrated tardigrades may be able to survive a millennium on Mars",
-      "url": "https://www.psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars",
-      "summary": "<p>Article URL: <a href=\"https://www.psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars\">https://www.psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50762",
-      "published": "Fri, 04 Dec 2026 15:33:24 +0000",
+      "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+      "url": "https://twitter.com/paulmillr/status/2129049156719427881",
+      "summary": "<p>Article URL: <a href=\"https://twitter.com/paulmillr/status/2129049156719427881\">https://twitter.com/paulmillr/status/2129049156719427881</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50771154\">https://news.ycombinator.com/item?id=50771154</a></p>\n<p>Points: 149</p>\n<p># C",
+      "published": "Sat, 05 Dec 2026 07:26:42 +0000",
       "source": "Hacker News"
     }
   ]

@@ -1,69 +1,69 @@
 {
-  "fetched_at": "2026-12-08T10:51:42.085439+00:00",
+  "fetched_at": "2026-12-09T11:08:36.265711+00:00",
   "hot_topics": [
     {
       "type": "repo",
-      "title": "obra/superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "url": "https://github.com/obra/superpowers",
-      "big_question": "How can structured agentic methodologies reduce the cognitive load of complex software development tasks?",
-      "head_fake": "The lobster is sharpening its claws for the next sprint."
+      "title": "torvalds/linux",
+      "description": "Linux kernel source tree",
+      "url": "https://github.com/torvalds/linux",
+      "big_question": "How does the latest kernel patch series optimize context switching for multi-core student workstations?",
+      "head_fake": "Kernel panic avoided: Your morning coffee is now compiled with -O2 optimization."
     },
     {
       "type": "repo",
-      "title": "EbookFoundation/free-programming-books",
-      "description": ":books: Freely available programming books",
-      "url": "https://github.com/EbookFoundation/free-programming-books",
-      "big_question": "What is the most efficient path to self-education in modern software engineering without a formal degree?",
-      "head_fake": "A library of infinite knowledge, zero cost."
+      "title": "freeCodeCamp/freeCodeCamp",
+      "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and more.",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "big_question": "What new curriculum modules are being added to bridge the gap between CS theory and practical web development?",
+      "head_fake": "404 Error: Motivation not found. Redirecting to freeCodeCamp for a fresh start."
     },
     {
       "type": "hn",
-      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
-      "description": "Article URL: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-      "big_question": "How do long-standing kernel vulnerabilities persist in critical infrastructure, and what does this imply for system security auditing?",
-      "head_fake": "The firewall has a hole in its armor."
+      "title": "Anneal \u2013 Formal verification for Rust programs in Lean 4",
+      "description": "A tool for formal verification of Rust programs using Lean 4.",
+      "url": "https://github.com/google/anneal",
+      "big_question": "Can formal verification in Rust reduce the debugging time for critical systems code in student projects?",
+      "head_fake": "Proof of Work: Your code is now mathematically sound, but is it still fun to write?"
     },
     {
       "type": "hn",
-      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-      "description": "Last month at work we had some sharing sessions where people talked about the https://news.ycombinator.com/item?id=50796504",
-      "url": "https://news.ycombinator.com/item?id=50796504",
-      "big_question": "As AI tools become more capable, how should developers redefine their core competencies and value proposition?",
-      "head_fake": "The debate on human vs. machine expertise continues."
+      "title": "The Intel 8087 chip: logarithm algorithms",
+      "description": "An in-depth look at the microcode and algorithms used in the Intel 8087 FPU.",
+      "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+      "big_question": "How do legacy hardware algorithms like those in the 8087 inform modern floating-point optimization techniques?",
+      "head_fake": "Retro Computing: When logarithms were calculated by silicon, not just software."
     },
     {
       "type": "competition",
-      "title": "Circuitbreak 2026: Software Hackathon",
-      "description": "Software Hackathon",
-      "url": "https://circuitbreak-2026.devpost.com/",
-      "big_question": "What innovative solutions can be built in a short timeframe to address real-world software challenges?",
-      "head_fake": "The clock is ticking, the code is flowing."
+      "title": "TechArenaX Vibe Coding Challenge \u2014 Season 01",
+      "description": "A coding competition focused on creative and rapid development.",
+      "url": "https://techarenax-vcc-s01.devpost.com/",
+      "big_question": "How can 'vibe coding' techniques improve developer productivity and creativity in hackathon environments?",
+      "head_fake": "Vibe Check: Is your code as smooth as your morning playlist?"
     },
     {
       "type": "bugbounty",
       "title": "Twilio",
-      "description": "Bug bounty program for Twilio",
+      "description": "Bug bounty program for Twilio's communication platform.",
       "url": "https://hackerone.com/twilio",
-      "big_question": "What are the most common security misconfigurations in communication APIs, and how can they be exploited?",
-      "head_fake": "The message channel is open for inspection."
+      "big_question": "What are the most common security vulnerabilities in communication APIs, and how can students learn to identify them?",
+      "head_fake": "Bug Bounty: Find a bug, get paid, and learn security best practices along the way."
     },
     {
       "type": "floater",
       "title": "Morning Coffee & Code",
-      "description": "Start your day with a warm beverage and a fresh look at your codebase.",
+      "description": "A reminder to take a break and enjoy your morning coffee before diving into code.",
       "url": "https://example.com/coffee",
-      "big_question": "How does a consistent morning routine impact productivity and code quality?",
-      "head_fake": "Brewing up some fresh insights."
+      "big_question": "How does taking regular breaks impact coding productivity and creativity?",
+      "head_fake": "Coffee Break: Your brain needs a reboot, just like your IDE."
     },
     {
       "type": "floater",
-      "title": "Daily Stretch Break",
-      "description": "Take a 5-minute break to stretch and improve your posture.",
-      "url": "https://example.com/stretch",
-      "big_question": "What is the optimal balance between focused work and physical breaks for developer health?",
-      "head_fake": "Your body is your most important hardware."
+      "title": "Daily Coding Challenge",
+      "description": "A daily coding challenge to keep your skills sharp.",
+      "url": "https://example.com/coding-challenge",
+      "big_question": "What is the most effective way to practice coding regularly without burning out?",
+      "head_fake": "Code Daily: Small steps every day lead to big improvements over time."
     }
   ]
 }
