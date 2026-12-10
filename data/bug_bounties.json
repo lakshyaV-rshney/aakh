@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09T11:08:07.410373+00:00",
+  "fetched_at": "2026-12-10T14:19:54.054924+00:00",
   "bug_bounties": [
     {
       "title": "Omarchy",
@@ -2458,7 +2458,7 @@
     {
       "title": "Origin Energy",
       "url": "https://bugcrowd.com/engagements/originenergy-og1",
-      "bounty": "$2,500",
+      "bounty": "$5,000",
       "source": "Bugcrowd"
     },
     {
@@ -3446,12 +3446,6 @@
       "source": "Intigriti"
     },
     {
-      "title": "Kinepolis Group",
-      "url": "https://www.intigriti.com/programs/kinepolis/website/detail",
-      "bounty": "\u20ac5,000",
-      "source": "Intigriti"
-    },
-    {
       "title": "Kiwa Vulnerability Disclosure Program",
       "url": "https://www.intigriti.com/programs/kiwa/kiwavdp/detail",
       "bounty": "Bounty offered",
@@ -3497,6 +3491,12 @@
       "title": "Mateco VDP",
       "url": "https://www.intigriti.com/programs/mateco/matecovdp/detail",
       "bounty": "Bounty offered",
+      "source": "Intigriti"
+    },
+    {
+      "title": "Mobile Vikings",
+      "url": "https://www.intigriti.com/programs/mv/mobilevikings/detail",
+      "bounty": "\u20ac5,000",
       "source": "Intigriti"
     },
     {
@@ -3563,12 +3563,6 @@
       "title": "Orbia Responsible Disclosure",
       "url": "https://www.intigriti.com/programs/orbia/orbiavdp/detail",
       "bounty": "Bounty offered",
-      "source": "Intigriti"
-    },
-    {
-      "title": "PDQ bug bounty program",
-      "url": "https://www.intigriti.com/programs/pdq/pdqcomprivate/detail",
-      "bounty": "\u20ac3,500",
       "source": "Intigriti"
     },
     {
@@ -3659,6 +3653,12 @@
       "title": "SBB - Swiss Federal Railways",
       "url": "https://www.intigriti.com/programs/sbb/sbbglobal/detail",
       "bounty": "\u20ac6,666",
+      "source": "Intigriti"
+    },
+    {
+      "title": "Salto Home Solutions",
+      "url": "https://www.intigriti.com/programs/saltosystems/saltohomesolutions/detail",
+      "bounty": "\u20ac2,000",
       "source": "Intigriti"
     },
     {
@@ -3776,6 +3776,12 @@
       "source": "Intigriti"
     },
     {
+      "title": "TrueLayer",
+      "url": "https://www.intigriti.com/programs/truelayer/truelayer/detail",
+      "bounty": "\u20ac6,000",
+      "source": "Intigriti"
+    },
+    {
       "title": "TrueLayer VDP",
       "url": "https://www.intigriti.com/programs/truelayer/truelayervdp/detail",
       "bounty": "Bounty offered",
@@ -3887,12 +3893,6 @@
       "title": "e-tracker",
       "url": "https://www.intigriti.com/programs/bpost/e-tracker/detail",
       "bounty": "Bounty offered",
-      "source": "Intigriti"
-    },
-    {
-      "title": "eHealth Hub VZN KUL",
-      "url": "https://www.intigriti.com/programs/uz%20leuven/ehealthhub%26meta-hubvznkul/detail",
-      "bounty": "\u20ac2,000",
       "source": "Intigriti"
     },
     {

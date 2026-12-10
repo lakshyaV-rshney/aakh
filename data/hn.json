@@ -1,88 +1,81 @@
 {
-  "fetched_at": "2026-12-09T11:08:07.119890+00:00",
+  "fetched_at": "2026-12-10T14:19:53.464214+00:00",
   "stories": [
     {
-      "title": "The Intel 8087 chip: logarithm algorithms",
-      "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
-      "summary": "<p>Article URL: <a href=\"http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html\">http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50819142\">https://news.ycombinator.com/item?id=50819142</a></p>\n<p>Poin",
-      "published": "Wed, 09 Dec 2026 06:28:47 +0000",
+      "title": "Unpatched Critical Vulnerabilities in Orjson",
+      "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+      "summary": "<p>Article URL: <a href=\"https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/\">https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50837317\">https://news.ycombina",
+      "published": "Thu, 10 Dec 2026 12:32:16 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
-      "url": "https://daemonless.io/",
-      "summary": "<p>Article URL: <a href=\"https://daemonless.io/\">https://daemonless.io/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50818260\">https://news.ycombinator.com/item?id=50818260</a></p>\n<p>Points: 61</p>\n<p># Comments: 5</p>",
-      "published": "Wed, 09 Dec 2026 04:05:02 +0000",
+      "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+      "url": "https://github.com/apple-aiml-research/ml-simplefold",
+      "summary": "<p>Article URL: <a href=\"https://github.com/apple-aiml-research/ml-simplefold\">https://github.com/apple-aiml-research/ml-simplefold</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50834275\">https://news.ycombinator.com/item?id=50834275</a></p>\n<p>Points: 53</p>\n<p># Comments: ",
+      "published": "Thu, 10 Dec 2026 06:20:01 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Anneal \u2013 Formal verification for Rust programs in Lean 4",
-      "url": "https://github.com/google/anneal",
-      "summary": "<p>Article URL: <a href=\"https://github.com/google/anneal\">https://github.com/google/anneal</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50818064\">https://news.ycombinator.com/item?id=50818064</a></p>\n<p>Points: 365</p>\n<p># Comments: 113</p>",
-      "published": "Wed, 09 Dec 2026 03:30:24 +0000",
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "summary": "<p>Article URL: <a href=\"https://github.com/facebookresearch/universal-brain\">https://github.com/facebookresearch/universal-brain</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50832741\">https://news.ycombinator.com/item?id=50832741</a></p>\n<p>Points: 276</p>\n<p># Comments: 1",
+      "published": "Thu, 10 Dec 2026 02:39:35 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
-      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
-      "summary": "<p>Article URL: <a href=\"https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/\">https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50814250\">https://news.ycombinator.com/",
-      "published": "Tue, 08 Dec 2026 20:39:37 +0000",
+      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+      "summary": "<p>Article URL: <a href=\"https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW\">https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinat",
+      "published": "Thu, 10 Dec 2026 00:10:33 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad",
-      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-      "summary": "<p>Article URL: <a href=\"https://web.eecs.umich.edu/~paulgrub/essay.html\">https://web.eecs.umich.edu/~paulgrub/essay.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50813672\">https://news.ycombinator.com/item?id=50813672</a></p>\n<p>Points: 360</p>\n<p># Comments: 144</p>",
-      "published": "Tue, 08 Dec 2026 19:57:30 +0000",
+      "title": "Olo \u2013 A whole desktop for Linux, in the spirit of BeOS",
+      "url": "https://olo-desktop.com/",
+      "summary": "<p>Article URL: <a href=\"https://olo-desktop.com/\">https://olo-desktop.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50829167\">https://news.ycombinator.com/item?id=50829167</a></p>\n<p>Points: 499</p>\n<p># Comments: 236</p>",
+      "published": "Wed, 09 Dec 2026 21:29:44 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "I am curious about the anti-AI motivations",
-      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
-      "summary": "<p>Article URL: <a href=\"https://twitter.com/ID_AA_Carmack/status/2130364067005251907\">https://twitter.com/ID_AA_Carmack/status/2130364067005251907</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50812260\">https://news.ycombinator.com/item?id=50812260</a></p>\n<p>Points: 177</p",
-      "published": "Tue, 08 Dec 2026 18:25:27 +0000",
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+      "summary": "<p>Article URL: <a href=\"https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/\">https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator",
+      "published": "Wed, 09 Dec 2026 21:16:45 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Nano Banana 3",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "summary": "<p>Article URL: <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/\">https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50810966\">https://news.ycombi",
-      "published": "Tue, 08 Dec 2026 17:03:55 +0000",
+      "title": "Theta \u2013 A foundation model trained on neural network weights directly",
+      "url": "https://weightspacelabs.ai/theta/",
+      "summary": "<p>Article URL: <a href=\"https://weightspacelabs.ai/theta/\">https://weightspacelabs.ai/theta/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50823377\">https://news.ycombinator.com/item?id=50823377</a></p>\n<p>Points: 572</p>\n<p># Comments: 185</p>",
+      "published": "Wed, 09 Dec 2026 14:59:58 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "State of AI, 2026",
-      "url": "https://openrouter.ai/state-of-ai/2026",
-      "summary": "<p>Article URL: <a href=\"https://openrouter.ai/state-of-ai/2026\">https://openrouter.ai/state-of-ai/2026</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50810899\">https://news.ycombinator.com/item?id=50810899</a></p>\n<p>Points: 481</p>\n<p># Comments: 164</p>",
-      "published": "Tue, 08 Dec 2026 17:00:16 +0000",
+      "title": "Wonder where generic drug names come from? Two women in Chicago, that's where",
+      "url": "https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html",
+      "summary": "<p>Article URL: <a href=\"https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html\">https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50821619\">https://news.ycombina",
+      "published": "Wed, 09 Dec 2026 12:09:04 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Ask HN: I'm burned out",
-      "url": "https://news.ycombinator.com/item?id=50808749",
-      "summary": "<p>I don't think I'm alone, or at least I don't want to think that I am, when I say that I'm equally excited about all the things that AI, agentic coding, and frontier models are allowing us to do. Yet at the same time, I don't think I've been this burnt out in my entire career.<p>It feels that I ca",
-      "published": "Tue, 08 Dec 2026 14:25:02 +0000",
+      "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+      "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
+      "summary": "<p>Article URL: <a href=\"https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/\">https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50817238\">https",
+      "published": "Wed, 09 Dec 2026 01:34:33 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Security Update Regarding HashiCorp CI Systems",
-      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-      "summary": "<p>Article URL: <a href=\"https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844\">https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50807",
-      "published": "Tue, 08 Dec 2026 12:57:15 +0000",
+      "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+      "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
+      "summary": "<p>Article URL: <a href=\"https://blog.bosscher.ch/posts/linux_memory_hierarchy/\">https://blog.bosscher.ch/posts/linux_memory_hierarchy/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50807851\">https://news.ycombinator.com/item?id=50807851</a></p>\n<p>Points: 233</p>\n<p># Comme",
+      "published": "Tue, 08 Dec 2026 13:18:55 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Local LLM development is here?",
-      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-      "summary": "<p>Article URL: <a href=\"https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/\">https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50806994\">https://news.ycombinator.com/item?id=50806994</a></p>\n<p>Po",
-      "published": "Tue, 08 Dec 2026 11:43:29 +0000",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
-      "url": "https://twitter.com/paulmillr/status/2129049156719427881",
-      "summary": "<p>Article URL: <a href=\"https://twitter.com/paulmillr/status/2129049156719427881\">https://twitter.com/paulmillr/status/2129049156719427881</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50771154\">https://news.ycombinator.com/item?id=50771154</a></p>\n<p>Points: 149</p>\n<p># C",
-      "published": "Sat, 05 Dec 2026 07:26:42 +0000",
+      "title": "Learning differential equations from noisy time series on CPU in O(1) memory",
+      "url": "https://causisresearch.com/notes/odes-in-constant-memory/",
+      "summary": "<p>Article URL: <a href=\"https://causisresearch.com/notes/odes-in-constant-memory/\">https://causisresearch.com/notes/odes-in-constant-memory/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50793339\">https://news.ycombinator.com/item?id=50793339</a></p>\n<p>Points: 50</p>\n<p># ",
+      "published": "Mon, 07 Dec 2026 10:05:13 +0000",
       "source": "Hacker News"
     }
   ]

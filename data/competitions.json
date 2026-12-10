@@ -1,45 +1,31 @@
 {
-  "fetched_at": "2026-12-09T11:08:10.648163+00:00",
+  "fetched_at": "2026-12-10T14:19:57.478315+00:00",
   "competitions": [
     {
-      "title": "TechArenaX Vibe Coding Challenge \u2014 Season 01",
-      "url": "https://techarenax-vcc-s01.devpost.com/",
-      "deadline": "Dec 06 - 09, 2026",
-      "prize": "$50",
-      "source": "Devpost"
-    },
-    {
-      "title": "Creators AI Winter Challenge ",
-      "url": "https://creators-ai-winter-challenge.devpost.com/",
-      "deadline": "Nov 19 - Dec 09, 2026",
+      "title": "Hack City \u2013 GDGC BATNA",
+      "url": "https://hack-city-gdgc-batna.devpost.com/",
+      "deadline": "Dec 09 - 10, 2026",
       "prize": "$0",
       "source": "Devpost"
     },
     {
-      "title": "Dev Winter of Creativity",
-      "url": "https://devwoc.devpost.com/",
-      "deadline": "Dec 02 - 09, 2026",
+      "title": "Tether Caribe Hack 2026",
+      "url": "https://tether-caribe-hack-2026.devpost.com/",
+      "deadline": "Dec 09 - 10, 2026",
+      "prize": "$1,500",
+      "source": "Devpost"
+    },
+    {
+      "title": "Mel AI Demo Day & Vice City Game Night",
+      "url": "https://miami-ai-hackathon.devpost.com/",
+      "deadline": "Dec 10, 2026",
       "prize": "$0",
       "source": "Devpost"
     },
     {
-      "title": "SafeSpace Hacks - Judges Needed",
-      "url": "https://safespace-hacks.devpost.com/",
-      "deadline": "Oct 17 - Dec 09, 2026",
-      "prize": "$280",
-      "source": "Devpost"
-    },
-    {
-      "title": "Build Your First AI App",
-      "url": "https://build-your-first-ai-app.devpost.com/",
-      "deadline": "Oct 27 - Dec 09, 2026",
-      "prize": "$0",
-      "source": "Devpost"
-    },
-    {
-      "title": "Code of Law: The Legal Tech Hackathon",
-      "url": "https://ucl-legal-tech-hackathon.devpost.com/",
-      "deadline": "Dec 03 - 10, 2026",
+      "title": "Taskforge",
+      "url": "https://taskforge.devpost.com/",
+      "deadline": "Oct 17 - Dec 10, 2026",
       "prize": "$0",
       "source": "Devpost"
     },
@@ -51,9 +37,9 @@
       "source": "Devpost"
     },
     {
-      "title": "Taskforge",
-      "url": "https://taskforge.devpost.com/",
-      "deadline": "Oct 17 - Dec 10, 2026",
+      "title": "Dev Winter of Creativity",
+      "url": "https://devwoc.devpost.com/",
+      "deadline": "Dec 02 - 10, 2026",
       "prize": "$0",
       "source": "Devpost"
     },
@@ -69,6 +55,20 @@
       "url": "https://ai-openbuild.devpost.com/",
       "deadline": "Nov 05 - Dec 10, 2026",
       "prize": "$150",
+      "source": "Devpost"
+    },
+    {
+      "title": "Open Sourcery F26 Showcase",
+      "url": "https://open-sourcery-f26-showcase.devpost.com/",
+      "deadline": "Dec 04 - 11, 2026",
+      "prize": "$0",
+      "source": "Devpost"
+    },
+    {
+      "title": "AWS MSP AI Hackathon",
+      "url": "https://aws-agentic-msp.devpost.com/",
+      "deadline": "Nov 02 - Dec 11, 2026",
+      "prize": "$64,000",
       "source": "Devpost"
     }
   ]

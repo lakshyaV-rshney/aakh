@@ -1,69 +1,69 @@
 {
-  "fetched_at": "2026-12-09T11:08:36.265711+00:00",
+  "fetched_at": "2026-12-10T14:20:24.678130+00:00",
   "hot_topics": [
     {
       "type": "repo",
-      "title": "torvalds/linux",
-      "description": "Linux kernel source tree",
-      "url": "https://github.com/torvalds/linux",
-      "big_question": "How does the latest kernel patch series optimize context switching for multi-core student workstations?",
-      "head_fake": "Kernel panic avoided: Your morning coffee is now compiled with -O2 optimization."
+      "title": "freeCodeCamp/freeCodeCamp",
+      "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "big_question": "How can you contribute to the curriculum to help the next generation of developers?",
+      "head_fake": "The ultimate open-source classroom is waiting for your pull request."
     },
     {
       "type": "repo",
-      "title": "freeCodeCamp/freeCodeCamp",
-      "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and more.",
-      "url": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "big_question": "What new curriculum modules are being added to bridge the gap between CS theory and practical web development?",
-      "head_fake": "404 Error: Motivation not found. Redirecting to freeCodeCamp for a fresh start."
+      "title": "EbookFoundation/free-programming-books",
+      "description": "Freely available programming books covering a wide range of topics from beginner to advanced.",
+      "url": "https://github.com/EbookFoundation/free-programming-books",
+      "big_question": "Which free resource can accelerate your learning path this semester?",
+      "head_fake": "Your personal library of code knowledge, curated by the community."
     },
     {
       "type": "hn",
-      "title": "Anneal \u2013 Formal verification for Rust programs in Lean 4",
-      "description": "A tool for formal verification of Rust programs using Lean 4.",
-      "url": "https://github.com/google/anneal",
-      "big_question": "Can formal verification in Rust reduce the debugging time for critical systems code in student projects?",
-      "head_fake": "Proof of Work: Your code is now mathematically sound, but is it still fun to write?"
+      "title": "Unpatched Critical Vulnerabilities in Orjson",
+      "description": "Trail of Bits reveals critical security flaws in the popular Orjson library that remain unpatched.",
+      "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+      "big_question": "How do you audit your dependencies for known vulnerabilities before they become incidents?",
+      "head_fake": "The fast JSON library has a slow-moving security crisis."
     },
     {
       "type": "hn",
-      "title": "The Intel 8087 chip: logarithm algorithms",
-      "description": "An in-depth look at the microcode and algorithms used in the Intel 8087 FPU.",
-      "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
-      "big_question": "How do legacy hardware algorithms like those in the 8087 inform modern floating-point optimization techniques?",
-      "head_fake": "Retro Computing: When logarithms were calculated by silicon, not just software."
+      "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+      "description": "A deep dive into Linux memory management techniques to optimize performance on low-RAM systems.",
+      "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
+      "big_question": "Can you squeeze more performance out of your dev machine by tuning the memory hierarchy?",
+      "head_fake": "Stop letting your laptop swap to disk; master the art of memory compression."
     },
     {
       "type": "competition",
-      "title": "TechArenaX Vibe Coding Challenge \u2014 Season 01",
-      "description": "A coding competition focused on creative and rapid development.",
-      "url": "https://techarenax-vcc-s01.devpost.com/",
-      "big_question": "How can 'vibe coding' techniques improve developer productivity and creativity in hackathon environments?",
-      "head_fake": "Vibe Check: Is your code as smooth as your morning playlist?"
+      "title": "AI OpenBuild",
+      "description": "A hackathon focused on building open-source AI applications and tools.",
+      "url": "https://ai-openbuild.devpost.com/",
+      "big_question": "What open-source AI tool could solve a real problem in your daily workflow?",
+      "head_fake": "Build the future of AI, but keep it open and accessible."
     },
     {
       "type": "bugbounty",
       "title": "Twilio",
-      "description": "Bug bounty program for Twilio's communication platform.",
+      "description": "Twilio's public bug bounty program for reporting security vulnerabilities in their communication platform.",
       "url": "https://hackerone.com/twilio",
-      "big_question": "What are the most common security vulnerabilities in communication APIs, and how can students learn to identify them?",
-      "head_fake": "Bug Bounty: Find a bug, get paid, and learn security best practices along the way."
+      "big_question": "How can you find logic errors in complex API-based communication systems?",
+      "head_fake": "The backbone of modern messaging is hunting for its next white hat."
     },
     {
       "type": "floater",
-      "title": "Morning Coffee & Code",
-      "description": "A reminder to take a break and enjoy your morning coffee before diving into code.",
-      "url": "https://example.com/coffee",
-      "big_question": "How does taking regular breaks impact coding productivity and creativity?",
-      "head_fake": "Coffee Break: Your brain needs a reboot, just like your IDE."
+      "title": "The Art of Code Review",
+      "description": "Tips and best practices for giving and receiving constructive feedback in open-source projects.",
+      "url": "https://example.com/code-review-tips",
+      "big_question": "How can you make your code reviews more effective and less stressful?",
+      "head_fake": "Good code is written, great code is reviewed."
     },
     {
       "type": "floater",
-      "title": "Daily Coding Challenge",
-      "description": "A daily coding challenge to keep your skills sharp.",
-      "url": "https://example.com/coding-challenge",
-      "big_question": "What is the most effective way to practice coding regularly without burning out?",
-      "head_fake": "Code Daily: Small steps every day lead to big improvements over time."
+      "title": "Understanding Big O Notation",
+      "description": "A visual guide to understanding algorithm complexity and time/space analysis.",
+      "url": "https://example.com/big-o-visuals",
+      "big_question": "Can you explain the time complexity of your latest project to a non-technical person?",
+      "head_fake": "Stop guessing, start measuring your algorithm's efficiency."
     }
   ]
 }
