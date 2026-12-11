@@ -1,62 +1,6 @@
 {
-  "fetched_at": "2026-12-10T14:19:57.478315+00:00",
+  "fetched_at": "2026-12-11T14:55:50.630315+00:00",
   "competitions": [
-    {
-      "title": "Hack City \u2013 GDGC BATNA",
-      "url": "https://hack-city-gdgc-batna.devpost.com/",
-      "deadline": "Dec 09 - 10, 2026",
-      "prize": "$0",
-      "source": "Devpost"
-    },
-    {
-      "title": "Tether Caribe Hack 2026",
-      "url": "https://tether-caribe-hack-2026.devpost.com/",
-      "deadline": "Dec 09 - 10, 2026",
-      "prize": "$1,500",
-      "source": "Devpost"
-    },
-    {
-      "title": "Mel AI Demo Day & Vice City Game Night",
-      "url": "https://miami-ai-hackathon.devpost.com/",
-      "deadline": "Dec 10, 2026",
-      "prize": "$0",
-      "source": "Devpost"
-    },
-    {
-      "title": "Taskforge",
-      "url": "https://taskforge.devpost.com/",
-      "deadline": "Oct 17 - Dec 10, 2026",
-      "prize": "$0",
-      "source": "Devpost"
-    },
-    {
-      "title": "Peninsula Innovation Hackathon",
-      "url": "https://peninsula-innovation-hackathon.devpost.com/",
-      "deadline": "Nov 10 - Dec 10, 2026",
-      "prize": "$0",
-      "source": "Devpost"
-    },
-    {
-      "title": "Dev Winter of Creativity",
-      "url": "https://devwoc.devpost.com/",
-      "deadline": "Dec 02 - 10, 2026",
-      "prize": "$0",
-      "source": "Devpost"
-    },
-    {
-      "title": "Green Shift Hacks",
-      "url": "https://green-shift-hacks.devpost.com/",
-      "deadline": "Oct 18 - Dec 10, 2026",
-      "prize": "$125",
-      "source": "Devpost"
-    },
-    {
-      "title": "AI OpenBuild",
-      "url": "https://ai-openbuild.devpost.com/",
-      "deadline": "Nov 05 - Dec 10, 2026",
-      "prize": "$150",
-      "source": "Devpost"
-    },
     {
       "title": "Open Sourcery F26 Showcase",
       "url": "https://open-sourcery-f26-showcase.devpost.com/",
@@ -69,6 +13,62 @@
       "url": "https://aws-agentic-msp.devpost.com/",
       "deadline": "Nov 02 - Dec 11, 2026",
       "prize": "$64,000",
+      "source": "Devpost"
+    },
+    {
+      "title": "Creators AI Winter Challenge ",
+      "url": "https://creators-ai-winter-challenge.devpost.com/",
+      "deadline": "Nov 19 - Dec 11, 2026",
+      "prize": "$0",
+      "source": "Devpost"
+    },
+    {
+      "title": "Relate by Neo4j Hackathon",
+      "url": "https://relate.devpost.com/",
+      "deadline": "Nov 11 - Dec 11, 2026",
+      "prize": "$0",
+      "source": "Devpost"
+    },
+    {
+      "title": "Westlake_Chaparrals_Hack",
+      "url": "https://chaparrals.devpost.com/",
+      "deadline": "Dec 05 - 12, 2026",
+      "prize": "$0",
+      "source": "Devpost"
+    },
+    {
+      "title": "BUILD 4 ALL",
+      "url": "https://build4all.devpost.com/",
+      "deadline": "Dec 05 - 12, 2026",
+      "prize": "$0",
+      "source": "Devpost"
+    },
+    {
+      "title": "InnovateHER Hackathon: Girls Who Code",
+      "url": "https://hackathon-girls-who-code.devpost.com/",
+      "deadline": "Nov 10 - Dec 13, 2026",
+      "prize": "$0",
+      "source": "Devpost"
+    },
+    {
+      "title": "QNX Global Hackathon",
+      "url": "https://qnx.devpost.com/",
+      "deadline": "Nov 02 - Dec 15, 2026",
+      "prize": "$50,000",
+      "source": "Devpost"
+    },
+    {
+      "title": "Silicon Valley Buildathon",
+      "url": "https://silicon-valley-buildathon.devpost.com/",
+      "deadline": "Nov 08 - Dec 15, 2026",
+      "prize": "$500",
+      "source": "Devpost"
+    },
+    {
+      "title": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
+      "url": "https://ml-build-challenge-4.devpost.com/",
+      "deadline": "Nov 01 - Dec 16, 2026",
+      "prize": "$0",
       "source": "Devpost"
     }
   ]

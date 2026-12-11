@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10T14:19:54.054924+00:00",
+  "fetched_at": "2026-12-11T14:55:46.588936+00:00",
   "bug_bounties": [
     {
       "title": "Omarchy",
@@ -3080,6 +3080,12 @@
       "source": "Intigriti"
     },
     {
+      "title": "Allegro",
+      "url": "https://www.intigriti.com/programs/allegro/allegrobugbounty/detail",
+      "bounty": "\u20ac4,000",
+      "source": "Intigriti"
+    },
+    {
       "title": "Altera",
       "url": "https://www.intigriti.com/programs/altera/altera/detail",
       "bounty": "$4,000",
@@ -3239,6 +3245,12 @@
       "title": "Dashlane Vulnerability Disclosure Program",
       "url": "https://www.intigriti.com/programs/dashlane/dashlanevulnerabilitydisclosureprogram/detail",
       "bounty": "Bounty offered",
+      "source": "Intigriti"
+    },
+    {
+      "title": "DataCamp",
+      "url": "https://www.intigriti.com/programs/datacamp/datacamp/detail",
+      "bounty": "\u20ac1,500",
       "source": "Intigriti"
     },
     {
@@ -3590,6 +3602,12 @@
       "source": "Intigriti"
     },
     {
+      "title": "Posti Bug Bounty ",
+      "url": "https://www.intigriti.com/programs/posti/postibugbounty/detail",
+      "bounty": "\u20ac2,000",
+      "source": "Intigriti"
+    },
+    {
       "title": "Proof.com VDP",
       "url": "https://www.intigriti.com/programs/proof/proofvdp/detail",
       "bounty": "Bounty offered",
@@ -3680,12 +3698,6 @@
       "source": "Intigriti"
     },
     {
-      "title": "Skoda Auto Bug Bounty Program",
-      "url": "https://www.intigriti.com/programs/skodaauto/skodaautoprivatebugbountyprogram/detail",
-      "bounty": "\u20ac5,000",
-      "source": "Intigriti"
-    },
-    {
       "title": "Social Deal",
       "url": "https://www.intigriti.com/programs/socialdeal/socialdeal/detail",
       "bounty": "\u20ac1,000",
@@ -3707,6 +3719,12 @@
       "title": "Speakap Responsible Disclosure",
       "url": "https://www.intigriti.com/programs/speakap/speakapresponsibledisclosure/detail",
       "bounty": "Bounty offered",
+      "source": "Intigriti"
+    },
+    {
+      "title": "Sqills",
+      "url": "https://www.intigriti.com/programs/sqills/sqillscorporatewebsite/detail",
+      "bounty": "\u20ac2,500",
       "source": "Intigriti"
     },
     {
@@ -3776,12 +3794,6 @@
       "source": "Intigriti"
     },
     {
-      "title": "TrueLayer",
-      "url": "https://www.intigriti.com/programs/truelayer/truelayer/detail",
-      "bounty": "\u20ac6,000",
-      "source": "Intigriti"
-    },
-    {
       "title": "TrueLayer VDP",
       "url": "https://www.intigriti.com/programs/truelayer/truelayervdp/detail",
       "bounty": "Bounty offered",
@@ -3791,6 +3803,12 @@
       "title": "Tweakers",
       "url": "https://www.intigriti.com/programs/dpgm/tweakers/detail",
       "bounty": "\u20ac2,200",
+      "source": "Intigriti"
+    },
+    {
+      "title": "UZ Leuven",
+      "url": "https://www.intigriti.com/programs/uz%20leuven/uzleuven/detail",
+      "bounty": "\u20ac5,000",
       "source": "Intigriti"
     },
     {
@@ -3854,6 +3872,12 @@
       "source": "Intigriti"
     },
     {
+      "title": "WP Engine Bug Bounty",
+      "url": "https://www.intigriti.com/programs/wpengine/wpenginebugbounty/detail",
+      "bounty": "\u20ac2,500",
+      "source": "Intigriti"
+    },
+    {
       "title": "WP Engine VDP",
       "url": "https://www.intigriti.com/programs/wpengine/wpengine/detail",
       "bounty": "Bounty offered",
@@ -3893,6 +3917,12 @@
       "title": "e-tracker",
       "url": "https://www.intigriti.com/programs/bpost/e-tracker/detail",
       "bounty": "Bounty offered",
+      "source": "Intigriti"
+    },
+    {
+      "title": "eHealth Hub VZN KUL",
+      "url": "https://www.intigriti.com/programs/uz%20leuven/ehealthhub%26meta-hubvznkul/detail",
+      "bounty": "\u20ac2,000",
       "source": "Intigriti"
     },
     {

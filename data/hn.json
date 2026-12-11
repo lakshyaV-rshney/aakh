@@ -1,81 +1,123 @@
 {
-  "fetched_at": "2026-12-10T14:19:53.464214+00:00",
+  "fetched_at": "2026-12-11T14:55:47.368438+00:00",
   "stories": [
     {
-      "title": "Unpatched Critical Vulnerabilities in Orjson",
-      "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
-      "summary": "<p>Article URL: <a href=\"https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/\">https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50837317\">https://news.ycombina",
-      "published": "Thu, 10 Dec 2026 12:32:16 +0000",
+      "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "summary": "<p>Article URL: <a href=\"https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants\">https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50852005\">https://news.ycombinator.com/item?id=50852005</a></p>\n<p>Points: ",
+      "published": "Fri, 11 Dec 2026 12:28:05 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
-      "url": "https://github.com/apple-aiml-research/ml-simplefold",
-      "summary": "<p>Article URL: <a href=\"https://github.com/apple-aiml-research/ml-simplefold\">https://github.com/apple-aiml-research/ml-simplefold</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50834275\">https://news.ycombinator.com/item?id=50834275</a></p>\n<p>Points: 53</p>\n<p># Comments: ",
-      "published": "Thu, 10 Dec 2026 06:20:01 +0000",
+      "title": "Whoops We All Relied on Microsoft and Got Burned Again",
+      "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
+      "summary": "<p>Article URL: <a href=\"https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/\">https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50851912\">https://news.ycombinator.com/item?id=",
+      "published": "Fri, 11 Dec 2026 12:16:48 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
-      "url": "https://github.com/facebookresearch/universal-brain",
-      "summary": "<p>Article URL: <a href=\"https://github.com/facebookresearch/universal-brain\">https://github.com/facebookresearch/universal-brain</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50832741\">https://news.ycombinator.com/item?id=50832741</a></p>\n<p>Points: 276</p>\n<p># Comments: 1",
-      "published": "Thu, 10 Dec 2026 02:39:35 +0000",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "summary": "<p>Article URL: <a href=\"https://www.anthropic.com/news/risk-report-updates\">https://www.anthropic.com/news/risk-report-updates</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50850547\">https://news.ycombinator.com/item?id=50850547</a></p>\n<p>Points: 101</p>\n<p># Comments: 80<",
+      "published": "Fri, 11 Dec 2026 09:13:04 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
-      "summary": "<p>Article URL: <a href=\"https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW\">https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinat",
-      "published": "Thu, 10 Dec 2026 00:10:33 +0000",
+      "title": "OpenFace \u2013 a permanent archive for open-source AI models",
+      "url": "https://openface.co/",
+      "summary": "<p>Article URL: <a href=\"https://openface.co/\">https://openface.co/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50850418\">https://news.ycombinator.com/item?id=50850418</a></p>\n<p>Points: 175</p>\n<p># Comments: 46</p>",
+      "published": "Fri, 11 Dec 2026 08:57:01 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Olo \u2013 A whole desktop for Linux, in the spirit of BeOS",
-      "url": "https://olo-desktop.com/",
-      "summary": "<p>Article URL: <a href=\"https://olo-desktop.com/\">https://olo-desktop.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50829167\">https://news.ycombinator.com/item?id=50829167</a></p>\n<p>Points: 499</p>\n<p># Comments: 236</p>",
-      "published": "Wed, 09 Dec 2026 21:29:44 +0000",
+      "title": "How to Make Real Pixel Art Games with AI",
+      "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+      "summary": "<p>Article URL: <a href=\"https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai\">https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50849320\">https://news.ycombinator.com/item?id=50849320</a></p>\n<p>Points: 21",
+      "published": "Fri, 11 Dec 2026 06:19:26 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "After Oakland installed classroom air purifiers, kids missed less school",
-      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
-      "summary": "<p>Article URL: <a href=\"https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/\">https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator",
-      "published": "Wed, 09 Dec 2026 21:16:45 +0000",
+      "title": "Is your son an open source AI hacker?",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "summary": "<p><a href=\"https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbons-isyoursonacomputerhacker.html\" rel=\"nofollow\">https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon...</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50848787\">https://news.ycombinator.com",
+      "published": "Fri, 11 Dec 2026 05:00:21 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Theta \u2013 A foundation model trained on neural network weights directly",
-      "url": "https://weightspacelabs.ai/theta/",
-      "summary": "<p>Article URL: <a href=\"https://weightspacelabs.ai/theta/\">https://weightspacelabs.ai/theta/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50823377\">https://news.ycombinator.com/item?id=50823377</a></p>\n<p>Points: 572</p>\n<p># Comments: 185</p>",
-      "published": "Wed, 09 Dec 2026 14:59:58 +0000",
+      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "summary": "<p>Article URL: <a href=\"https://twitter.com/franzbruckhoff/status/2130839147124519241\">https://twitter.com/franzbruckhoff/status/2130839147124519241</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50847856\">https://news.ycombinator.com/item?id=50847856</a></p>\n<p>Points: 794<",
+      "published": "Fri, 11 Dec 2026 02:39:54 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Wonder where generic drug names come from? Two women in Chicago, that's where",
-      "url": "https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html",
-      "summary": "<p>Article URL: <a href=\"https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html\">https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50821619\">https://news.ycombina",
-      "published": "Wed, 09 Dec 2026 12:09:04 +0000",
+      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+      "summary": "<p><a href=\"https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained\" rel=\"nofollow\">https://applescoop.org/story/anthropic-model-4-gaberil-secre...</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50847550\">https://news.ycombinator",
+      "published": "Fri, 11 Dec 2026 01:58:35 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
-      "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
-      "summary": "<p>Article URL: <a href=\"https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/\">https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50817238\">https",
-      "published": "Wed, 09 Dec 2026 01:34:33 +0000",
+      "title": "Pretraining data can play a large role in misalignment",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "summary": "<p>Article URL: <a href=\"https://alignment.anthropic.com/2026/pretraining-misalignment/\">https://alignment.anthropic.com/2026/pretraining-misalignment/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50847451\">https://news.ycombinator.com/item?id=50847451</a></p>\n<p>Points: 21",
+      "published": "Fri, 11 Dec 2026 01:42:06 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
-      "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
-      "summary": "<p>Article URL: <a href=\"https://blog.bosscher.ch/posts/linux_memory_hierarchy/\">https://blog.bosscher.ch/posts/linux_memory_hierarchy/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50807851\">https://news.ycombinator.com/item?id=50807851</a></p>\n<p>Points: 233</p>\n<p># Comme",
-      "published": "Tue, 08 Dec 2026 13:18:55 +0000",
+      "title": "Breaking HDCP 2.x \u2013 Part 1: Keys in the Firmware",
+      "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+      "summary": "<p>Article URL: <a href=\"https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html\">https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50846306\">https://news.ycombinator.com/item?id=508463",
+      "published": "Thu, 10 Dec 2026 23:32:35 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Learning differential equations from noisy time series on CPU in O(1) memory",
-      "url": "https://causisresearch.com/notes/odes-in-constant-memory/",
-      "summary": "<p>Article URL: <a href=\"https://causisresearch.com/notes/odes-in-constant-memory/\">https://causisresearch.com/notes/odes-in-constant-memory/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50793339\">https://news.ycombinator.com/item?id=50793339</a></p>\n<p>Points: 50</p>\n<p># ",
-      "published": "Mon, 07 Dec 2026 10:05:13 +0000",
+      "title": "Attention really is all you need",
+      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+      "summary": "<p>Article URL: <a href=\"https://nickalexander.org/attention-really-is-all-you-need.html\">https://nickalexander.org/attention-really-is-all-you-need.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50843521\">https://news.ycombinator.com/item?id=50843521</a></p>\n<p>Points: ",
+      "published": "Thu, 10 Dec 2026 20:01:47 +0000",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Behind the Curtain: Unsafe AI Houses",
+      "url": "https://www.axios.com/2026/12/10/ai-nsa-safety-offices",
+      "summary": "<p>Article URL: <a href=\"https://www.axios.com/2026/12/10/ai-nsa-safety-offices\">https://www.axios.com/2026/12/10/ai-nsa-safety-offices</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50842713\">https://news.ycombinator.com/item?id=50842713</a></p>\n<p>Points: 18</p>\n<p># Commen",
+      "published": "Thu, 10 Dec 2026 19:12:12 +0000",
+      "source": "Hacker News"
+    },
+    {
+      "title": "IPLisp: A Lisp 1.5 written in IPL-V",
+      "url": "https://github.com/jeffshrager/ExecutableArchaeology/tree/main/IPLisp",
+      "summary": "<p>Article URL: <a href=\"https://github.com/jeffshrager/ExecutableArchaeology/tree/main/IPLisp\">https://github.com/jeffshrager/ExecutableArchaeology/tree/main/IPLisp</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50841857\">https://news.ycombinator.com/item?id=50841857</a></p>",
+      "published": "Thu, 10 Dec 2026 18:15:05 +0000",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "summary": "<p>Article URL: <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/\">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50841026\">https:/",
+      "published": "Thu, 10 Dec 2026 17:17:34 +0000",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Snail Box",
+      "url": "https://aegir.org/words/snail-box",
+      "summary": "<p>Article URL: <a href=\"https://aegir.org/words/snail-box\">https://aegir.org/words/snail-box</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50828233\">https://news.ycombinator.com/item?id=50828233</a></p>\n<p>Points: 23</p>\n<p># Comments: 4</p>",
+      "published": "Wed, 09 Dec 2026 20:19:51 +0000",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Tensordyne is making AI more efficient using logarithms",
+      "url": "https://www.zach.be/p/tensordyne-is-making-ai-compute-more",
+      "summary": "<p>Article URL: <a href=\"https://www.zach.be/p/tensordyne-is-making-ai-compute-more\">https://www.zach.be/p/tensordyne-is-making-ai-compute-more</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50819034\">https://news.ycombinator.com/item?id=50819034</a></p>\n<p>Points: 35</p>\n<p>",
+      "published": "Wed, 09 Dec 2026 06:11:44 +0000",
+      "source": "Hacker News"
+    },
+    {
+      "title": "I'm Back to Daily-Driving a BlackBerry Kind Of",
+      "url": "https://www.scd31.com/posts/daily-driving-a-blackberry-again",
+      "summary": "<p>Article URL: <a href=\"https://www.scd31.com/posts/daily-driving-a-blackberry-again\">https://www.scd31.com/posts/daily-driving-a-blackberry-again</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50799027\">https://news.ycombinator.com/item?id=50799027</a></p>\n<p>Points: 56</p>",
+      "published": "Mon, 07 Dec 2026 19:03:04 +0000",
       "source": "Hacker News"
     }
   ]
