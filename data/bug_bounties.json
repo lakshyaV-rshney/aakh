@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T14:55:46.588936+00:00",
+  "fetched_at": "2026-12-13T13:15:05.960883+00:00",
   "bug_bounties": [
     {
       "title": "Omarchy",
@@ -1048,12 +1048,6 @@
     {
       "title": "Quora",
       "url": "https://hackerone.com/quora",
-      "bounty": "Bounty offered",
-      "source": "HackerOne"
-    },
-    {
-      "title": "Brave Software",
-      "url": "https://hackerone.com/brave",
       "bounty": "Bounty offered",
       "source": "HackerOne"
     },
@@ -3080,12 +3074,6 @@
       "source": "Intigriti"
     },
     {
-      "title": "Allegro",
-      "url": "https://www.intigriti.com/programs/allegro/allegrobugbounty/detail",
-      "bounty": "\u20ac4,000",
-      "source": "Intigriti"
-    },
-    {
       "title": "Altera",
       "url": "https://www.intigriti.com/programs/altera/altera/detail",
       "bounty": "$4,000",
@@ -3130,12 +3118,6 @@
     {
       "title": "Axel Springer SE Vulnerability Disclosure Program",
       "url": "https://www.intigriti.com/programs/axelspringerse/axelspringersevulnerabilitydisclosureprogram/detail",
-      "bounty": "Bounty offered",
-      "source": "Intigriti"
-    },
-    {
-      "title": "BMC",
-      "url": "https://www.intigriti.com/programs/randstad/bmc/detail",
       "bounty": "Bounty offered",
       "source": "Intigriti"
     },
@@ -3248,12 +3230,6 @@
       "source": "Intigriti"
     },
     {
-      "title": "DataCamp",
-      "url": "https://www.intigriti.com/programs/datacamp/datacamp/detail",
-      "bounty": "\u20ac1,500",
-      "source": "Intigriti"
-    },
-    {
       "title": "De Morgen",
       "url": "https://www.intigriti.com/programs/dpgm/demorgen/detail",
       "bounty": "\u20ac2,200",
@@ -3352,12 +3328,6 @@
     {
       "title": "Flywire Vulnerability Disclose Program",
       "url": "https://www.intigriti.com/programs/flywire/flywirevulnerabilitydiscloseprogram/detail",
-      "bounty": "Bounty offered",
-      "source": "Intigriti"
-    },
-    {
-      "title": "GULP",
-      "url": "https://www.intigriti.com/programs/randstad/gulp/detail",
       "bounty": "Bounty offered",
       "source": "Intigriti"
     },
@@ -3584,12 +3554,6 @@
       "source": "Intigriti"
     },
     {
-      "title": "Personio",
-      "url": "https://www.intigriti.com/programs/personio/personio/detail",
-      "bounty": "\u20ac5,000",
-      "source": "Intigriti"
-    },
-    {
       "title": "Port of Antwerp-Bruges",
       "url": "https://www.intigriti.com/programs/portofantwerp/portofantwerp/detail",
       "bounty": "\u20ac4,500",
@@ -3638,12 +3602,6 @@
       "source": "Intigriti"
     },
     {
-      "title": "Randstad",
-      "url": "https://www.intigriti.com/programs/randstad/randstad/detail",
-      "bounty": "Bounty offered",
-      "source": "Intigriti"
-    },
-    {
       "title": "Red Bull",
       "url": "https://www.intigriti.com/programs/redbull/redbull/detail",
       "bounty": "Bounty offered",
@@ -3671,12 +3629,6 @@
       "title": "SBB - Swiss Federal Railways",
       "url": "https://www.intigriti.com/programs/sbb/sbbglobal/detail",
       "bounty": "\u20ac6,666",
-      "source": "Intigriti"
-    },
-    {
-      "title": "Salto Home Solutions",
-      "url": "https://www.intigriti.com/programs/saltosystems/saltohomesolutions/detail",
-      "bounty": "\u20ac2,000",
       "source": "Intigriti"
     },
     {
@@ -3742,12 +3694,6 @@
     {
       "title": "Tekion VDP",
       "url": "https://www.intigriti.com/programs/tekion/tekionvdp/detail",
-      "bounty": "Bounty offered",
-      "source": "Intigriti"
-    },
-    {
-      "title": "Tempo-Team ",
-      "url": "https://www.intigriti.com/programs/randstad/tempo-team/detail",
       "bounty": "Bounty offered",
       "source": "Intigriti"
     },
@@ -3872,12 +3818,6 @@
       "source": "Intigriti"
     },
     {
-      "title": "WP Engine Bug Bounty",
-      "url": "https://www.intigriti.com/programs/wpengine/wpenginebugbounty/detail",
-      "bounty": "\u20ac2,500",
-      "source": "Intigriti"
-    },
-    {
       "title": "WP Engine VDP",
       "url": "https://www.intigriti.com/programs/wpengine/wpengine/detail",
       "bounty": "Bounty offered",
@@ -3898,12 +3838,6 @@
     {
       "title": "W\u00e4rtsil\u00e4 Vulnerability Disclosure Program",
       "url": "https://www.intigriti.com/programs/wartsila/wartsila-vdp/detail",
-      "bounty": "Bounty offered",
-      "source": "Intigriti"
-    },
-    {
-      "title": "Yacht",
-      "url": "https://www.intigriti.com/programs/randstad/yacht/detail",
       "bounty": "Bounty offered",
       "source": "Intigriti"
     },

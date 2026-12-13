@@ -1,46 +1,11 @@
 {
-  "fetched_at": "2026-12-11T14:55:50.630315+00:00",
+  "fetched_at": "2026-12-13T13:15:09.404845+00:00",
   "competitions": [
     {
-      "title": "Open Sourcery F26 Showcase",
-      "url": "https://open-sourcery-f26-showcase.devpost.com/",
-      "deadline": "Dec 04 - 11, 2026",
-      "prize": "$0",
-      "source": "Devpost"
-    },
-    {
-      "title": "AWS MSP AI Hackathon",
-      "url": "https://aws-agentic-msp.devpost.com/",
-      "deadline": "Nov 02 - Dec 11, 2026",
-      "prize": "$64,000",
-      "source": "Devpost"
-    },
-    {
-      "title": "Creators AI Winter Challenge ",
-      "url": "https://creators-ai-winter-challenge.devpost.com/",
-      "deadline": "Nov 19 - Dec 11, 2026",
-      "prize": "$0",
-      "source": "Devpost"
-    },
-    {
-      "title": "Relate by Neo4j Hackathon",
-      "url": "https://relate.devpost.com/",
-      "deadline": "Nov 11 - Dec 11, 2026",
-      "prize": "$0",
-      "source": "Devpost"
-    },
-    {
-      "title": "Westlake_Chaparrals_Hack",
-      "url": "https://chaparrals.devpost.com/",
-      "deadline": "Dec 05 - 12, 2026",
-      "prize": "$0",
-      "source": "Devpost"
-    },
-    {
-      "title": "BUILD 4 ALL",
-      "url": "https://build4all.devpost.com/",
-      "deadline": "Dec 05 - 12, 2026",
-      "prize": "$0",
+      "title": "hack::peel 2026",
+      "url": "https://hack-peel.devpost.com/",
+      "deadline": "Dec 12 - 13, 2026",
+      "prize": "$CAD 0",
       "source": "Devpost"
     },
     {
@@ -48,6 +13,13 @@
       "url": "https://hackathon-girls-who-code.devpost.com/",
       "deadline": "Nov 10 - Dec 13, 2026",
       "prize": "$0",
+      "source": "Devpost"
+    },
+    {
+      "title": "AI Sprouts Winter Hackathon",
+      "url": "https://ai-sprouts-winter-hackathon.devpost.com/",
+      "deadline": "Dec 12 - 13, 2026",
+      "prize": "$100",
       "source": "Devpost"
     },
     {
@@ -68,6 +40,34 @@
       "title": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
       "url": "https://ml-build-challenge-4.devpost.com/",
       "deadline": "Nov 01 - Dec 16, 2026",
+      "prize": "$0",
+      "source": "Devpost"
+    },
+    {
+      "title": "Meltdown Hacks",
+      "url": "https://meltdown-hacks.devpost.com/",
+      "deadline": "Dec 10 - 16, 2026",
+      "prize": "$CAD 0",
+      "source": "Devpost"
+    },
+    {
+      "title": "Arioron Think 2026",
+      "url": "https://arioron-think-2026.devpost.com/",
+      "deadline": "Dec 10 - 17, 2026",
+      "prize": "$0",
+      "source": "Devpost"
+    },
+    {
+      "title": "Ryze Hacks 2026",
+      "url": "https://ryzehacks.devpost.com/",
+      "deadline": "Dec 10 - 18, 2026",
+      "prize": "$3,260",
+      "source": "Devpost"
+    },
+    {
+      "title": "Innovate for Impact",
+      "url": "https://innovate-for-impact-32265.devpost.com/",
+      "deadline": "Nov 29 - Dec 18, 2026",
       "prize": "$0",
       "source": "Devpost"
     }
