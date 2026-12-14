@@ -47,7 +47,7 @@ jobs:
           git config user.name "aakh-bot"
           git config user.email "aakh-bot@users.noreply.github.com"
           git add data/
-          git add -f docs/data/ docs/audio/
+          git add -f docs/data/ docs/audio/ docs/sitemap.xml
           git diff --cached --quiet || git commit -m "chore: nightly refresh $(date -u +'%Y-%m-%d')"
           git push
       - run: echo "::error::Nightly refresh failed"

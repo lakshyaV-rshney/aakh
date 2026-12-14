@@ -10,6 +10,7 @@ from pathlib import Path
 
 OUTPUT_PATH  = "docs/data/data.json"
 HISTORY_PATH = "data/data_history.json"
+SITEMAP_PATH = "docs/sitemap.xml"
 
 
 def load(path, key, default=None):
@@ -88,6 +89,20 @@ def main():
 
     with open(OUTPUT_PATH, "w") as f:
         json.dump(data, f, indent=2)
+
+    today_iso = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    sitemap_xml = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        '  <url>\n'
+        '    <loc>https://lakshyav-rshney.github.io/aakh/</loc>\n'
+        f'    <lastmod>{today_iso}</lastmod>\n'
+        '    <changefreq>daily</changefreq>\n'
+        '    <priority>1.0</priority>\n'
+        '  </url>\n'
+        '</urlset>\n'
+    )
+    Path(SITEMAP_PATH).write_text(sitemap_xml, encoding="utf-8")
 
     print(f"Done: repos={len(data['repos'])} comps={len(data['competitions'])} bounties={len(data['bug_bounties'])} hn={len(data['hn_stories'])}")
 

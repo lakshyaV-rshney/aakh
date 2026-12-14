@@ -1,0 +1,29 @@
+{
+  "name": "Aakh — Automated Morning Briefing & Tech Feed",
+  "short_name": "Aakh",
+  "description": "Self-updating developer morning dashboard featuring trending GitHub repositories, open hackathons, bug bounties, Hacker News, and -14 LUFS Gemini TTS audio briefings.",
+  "start_url": "/aakh/",
+  "scope": "/aakh/",
+  "display": "standalone",
+  "background_color": "#1E1E24",
+  "theme_color": "#1E1E24",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

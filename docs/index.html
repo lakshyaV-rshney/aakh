@@ -2,27 +2,45 @@
 <html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Aakh — Automated Morning Briefing & Tech Feed Pipeline</title>
-  <meta name="description" content="A self-updating morning dashboard. Daily rising repos, hackathons, bug bounties, Hacker News, and edge-tts audio briefings powered by GitHub Actions and Groq API." />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Aakh — Automated Morning Briefing &amp; Tech Feed Pipeline</title>
+  <meta name="description" content="Self-updating morning developer dashboard. Daily rising GitHub repos, open hackathons, 600+ bug bounty programs, Hacker News, and -14 LUFS Gemini TTS audio briefings automated via GitHub Actions and Groq." />
   <meta name="author" content="Lakshya Varshney" />
-  <meta name="keywords" content="Aakh, Lakshya Varshney, Tech Feed, Morning Dashboard, GitHub Trending, Bug Bounties, Hackathons, Groq API, Edge TTS" />
+  <meta name="keywords" content="Aakh, Lakshya Varshney, Developer Dashboard, Tech Feed, Morning Briefing, GitHub Trending, Bug Bounties, Hackathons, Groq API, Gemini TTS, Edge TTS" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="application-name" content="Aakh" />
+  <meta name="color-scheme" content="dark light" />
+  <meta name="theme-color" content="#1E1E24" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#E4E0D8" media="(prefers-color-scheme: light)" />
   <link rel="canonical" href="https://lakshyav-rshney.github.io/aakh/" />
   <meta name="google-site-verification" content="bkRhPT59HvuhUtm0L9mqoyiVIDPy_3eLtlvb8SorTu8" />
 
-  <!-- Open Graph / Facebook -->
+  <!-- Icons & PWA Manifest -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="icon" href="favicon.ico" sizes="32x32" />
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png" />
+  <link rel="manifest" href="site.webmanifest" />
+
+  <!-- Open Graph -->
+  <meta property="og:site_name" content="Aakh" />
+  <meta property="og:locale" content="en_US" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://lakshyav-rshney.github.io/aakh/" />
-  <meta property="og:title" content="Aakh — Automated Morning Briefing & Tech Feed Pipeline" />
-  <meta property="og:description" content="Daily rising repos, hackathons, bug bounties, Hacker News, and AI-curated audio briefings refreshed every morning." />
+  <meta property="og:title" content="Aakh — Automated Morning Briefing &amp; Tech Feed Pipeline" />
+  <meta property="og:description" content="Daily rising GitHub repositories, open hackathons, bug bounties, Hacker News, and AI-ranked -14 LUFS studio audio briefings refreshed every morning." />
   <meta property="og:image" content="https://lakshyav-rshney.github.io/aakh/screenshots/dashboard_hot_picks.png" />
+  <meta property="og:image:width" content="1847" />
+  <meta property="og:image:height" content="1016" />
+  <meta property="og:image:alt" content="Aakh automated morning developer briefing dashboard showing curated hot picks" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:url" content="https://lakshyav-rshney.github.io/aakh/" />
-  <meta name="twitter:title" content="Aakh — Automated Morning Briefing & Tech Feed Pipeline" />
-  <meta name="twitter:description" content="Daily rising repos, hackathons, bug bounties, Hacker News, and AI-curated audio briefings." />
+  <meta name="twitter:title" content="Aakh — Automated Morning Briefing &amp; Tech Feed Pipeline" />
+  <meta name="twitter:description" content="Daily rising repos, hackathons, bug bounties, Hacker News, and AI-curated -14 LUFS audio briefings." />
   <meta name="twitter:image" content="https://lakshyav-rshney.github.io/aakh/screenshots/dashboard_hot_picks.png" />
+  <meta name="twitter:image:alt" content="Aakh automated morning developer briefing dashboard" />
 
   <!-- Schema.org JSON-LD -->
   <script type="application/ld+json">
@@ -30,21 +48,34 @@
     "@context": "https://schema.org",
     "@type": "WebApplication",
     "name": "Aakh",
+    "alternateName": "Aakh Morning Briefing",
     "url": "https://lakshyav-rshney.github.io/aakh/",
-    "description": "A self-updating morning briefing pipeline aggregating trending repositories, competitions, bug bounties, and technical feeds with edge-tts audio synthesis.",
+    "image": "https://lakshyav-rshney.github.io/aakh/screenshots/dashboard_hot_picks.png",
+    "description": "Self-updating morning briefing pipeline aggregating trending GitHub repositories, hackathons, bug bounties, and Hacker News with Gemini TTS and Edge-TTS audio synthesis.",
     "applicationCategory": "DeveloperApplication",
     "operatingSystem": "All",
+    "softwareVersion": "1.4.0",
+    "isAccessibleForFree": true,
+    "featureList": [
+      "Daily LLM-ranked developer hot picks",
+      "Trending GitHub repositories across 11 languages",
+      "Open hackathons from Unstop, Devpost, and MLH",
+      "Active bug bounty programs feed",
+      "Broadcast -14 LUFS audio briefing with Gemini TTS and Edge-TTS fallback"
+    ],
     "author": {
       "@type": "Person",
       "name": "Lakshya Varshney",
       "url": "https://lakshyavarshney.vercel.app",
       "sameAs": [
         "https://github.com/lakshyaV-rshney",
-        "https://www.linkedin.com/in/-lakshya-varshney/"
+        "https://www.linkedin.com/in/-lakshya-varshney/",
+        "https://orcid.org/0009-0004-7688-1091"
       ]
     }
   }
   </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -53,17 +84,24 @@
 <body>
 
   <!-- TOP BAR -->
-  <div class="top-bar">
+  <nav class="top-bar" aria-label="Primary Header">
     <div class="top-bar-left">
-      <span class="top-bar-logo">Aakh</span>
+      <a href="./" class="top-bar-logo" aria-label="Aakh Home">
+        <svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z"/>
+          <circle cx="12" cy="12" r="3" stroke="#6A9FD8"/>
+          <circle cx="12" cy="12" r="1" fill="#8FBFE8" stroke="none"/>
+        </svg>
+        <span>Aakh</span>
+      </a>
       <span id="date-label" class="top-bar-date"></span>
     </div>
     <div class="top-bar-right">
       <span id="generated-at" class="top-bar-time"></span>
-      <button id="audio-trigger" class="icon-btn" hidden title="Listen"></button>
-      <button id="theme-toggle" class="icon-btn" title="Toggle theme"></button>
+      <button id="audio-trigger" class="icon-btn" hidden title="Listen to morning briefing" aria-label="Open morning audio briefing player"></button>
+      <button id="theme-toggle" class="icon-btn" title="Toggle theme" aria-label="Toggle dark or light theme"></button>
     </div>
-  </div>
+  </nav>
 
   <!-- PINNED ROW — hidden until user pins something -->
   <div id="pinned-section" class="pinned-section" hidden>
@@ -83,15 +121,22 @@
     <p id="wotd-example" class="wotd-example" hidden></p>
   </header>
 
+  <noscript>
+    <div class="noscript-banner">
+      JavaScript is required to load live daily JSON feeds and audio briefings. View the raw feed at <a href="data/data.json">data/data.json</a>.
+    </div>
+  </noscript>
+
   <main class="main-grid">
 
-    
-
     <!-- HOT TOPICS -->
-    <section class="section">
+    <section class="section" aria-labelledby="hot-picks-title">
       <div class="section-header">
-        <span class="section-tag">For you</span>
-        <h2 class="section-title">Hot picks today</h2>
+        <span class="section-tag">
+          <svg xmlns="http://www.w3.org/2000/svg" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          For you
+        </span>
+        <h2 class="section-title" id="hot-picks-title">Hot picks today</h2>
         <p class="section-sub">2 repos · 2 stories · 1 competition · 1 bug bounty · 2 wildcards</p>
       </div>
       <div id="hot-topics-list" class="hot-list"></div>
@@ -99,18 +144,24 @@
 
     <!-- REPOS + COMPETITIONS -->
     <div class="twin-cols">
-      <section class="section">
+      <section class="section" aria-labelledby="repos-title">
         <div class="section-header">
-          <span class="section-tag">GitHub</span>
+          <span class="section-tag">
+            <svg xmlns="http://www.w3.org/2000/svg" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            GitHub
+          </span>
           <h2 class="section-title" id="repos-title">Rising repos</h2>
         </div>
         <div id="repos-list" class="scroll-list"></div>
       </section>
 
-      <section class="section">
+      <section class="section" aria-labelledby="comps-title">
         <div class="section-header">
-          <span class="section-tag">Compete</span>
-          <h2 class="section-title">Open hackathons</h2>
+          <span class="section-tag">
+            <svg xmlns="http://www.w3.org/2000/svg" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="8 11 8 16 16 16 16 11"/><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><line x1="12" y1="16" x2="12" y2="21"/><line x1="8" y1="21" x2="16" y2="21"/><polyline points="6 4 6 14 18 14 18 4"/></svg>
+            Compete
+          </span>
+          <h2 class="section-title" id="comps-title">Open hackathons</h2>
         </div>
         <div id="comps-list" class="scroll-list"></div>
       </section>
@@ -118,18 +169,24 @@
 
     <!-- BUG BOUNTIES + HN -->
     <div class="twin-cols">
-      <section class="section">
+      <section class="section" aria-labelledby="bounties-title">
         <div class="section-header">
-          <span class="section-tag">Bug Bounty</span>
-          <h2 class="section-title">Open programs</h2>
+          <span class="section-tag">
+            <svg xmlns="http://www.w3.org/2000/svg" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            Bug Bounty
+          </span>
+          <h2 class="section-title" id="bounties-title">Open programs</h2>
         </div>
         <div id="bounties-list" class="scroll-list"></div>
       </section>
 
-      <section class="section">
+      <section class="section" aria-labelledby="hn-title">
         <div class="section-header">
-          <span class="section-tag">Hacker News</span>
-          <h2 class="section-title">Top stories</h2>
+          <span class="section-tag">
+            <svg xmlns="http://www.w3.org/2000/svg" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6z"/></svg>
+            Hacker News
+          </span>
+          <h2 class="section-title" id="hn-title">Top stories</h2>
         </div>
         <div id="hn-list" class="hn-list"></div>
       </section>
@@ -137,35 +194,43 @@
 
   </main>
 
-  <footer class="footer" style="display: flex; gap: 15px; align-items: center; justify-content: center; flex-wrap: wrap;">
-    <span>Aakh v1.3.3 - built for mornings, not scrolling</span>
-    <div style="display: flex; gap: 12px; align-items: center; opacity: 0.8;">
-      <a href="https://github.com/lakshyaV-rshney/aakh" target="_blank" style="color: inherit; transition: opacity 0.2s;" title="Create your own dashboard"><svg xmlns="http://www.w3.org/2000/svg" style="width: 18px; height: 18px; cursor: pointer;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="18" r="3" /><circle cx="6" cy="6" r="3" /><circle cx="18" cy="6" r="3" /><path d="M18 9v2c0 .6-.4 1-1 1H7c-.6 0-1-.4-1-1V9" /><path d="M12 12v3" /></svg></a>
-      <a href="https://github.com/lakshyaV-rshney" target="_blank" style="color: inherit; transition: opacity 0.2s;" title="GitHub Profile"><svg xmlns="http://www.w3.org/2000/svg" style="width: 18px; height: 18px; cursor: pointer;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg></a>
-      <a href="https://www.linkedin.com/in/-lakshya-varshney/" target="_blank" style="color: inherit; transition: opacity 0.2s;" title="LinkedIn Profile"><svg xmlns="http://www.w3.org/2000/svg" style="width: 18px; height: 18px; cursor: pointer;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
-      <a href="https://lakshyavarshney.vercel.app" target="_blank" style="color: inherit; transition: opacity 0.2s;" title="Lakshya Varshney Portfolio"><svg xmlns="http://www.w3.org/2000/svg" style="width: 18px; height: 18px; cursor: pointer;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg></a>
+  <footer class="footer">
+    <span>Aakh v1.4.0 — built for mornings, not scrolling</span>
+    <div class="footer-links">
+      <a href="https://github.com/lakshyaV-rshney/aakh" target="_blank" rel="noopener noreferrer" title="Source Repository" aria-label="Aakh source repository on GitHub">
+        <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><path d="M18 9v2c0 .6-.4 1-1 1H7c-.6 0-1-.4-1-1V9"/><path d="M12 12v3"/></svg>
+      </a>
+      <a href="https://github.com/lakshyaV-rshney" target="_blank" rel="noopener noreferrer" title="GitHub Profile" aria-label="Lakshya Varshney on GitHub">
+        <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+      </a>
+      <a href="https://www.linkedin.com/in/-lakshya-varshney/" target="_blank" rel="noopener noreferrer" title="LinkedIn Profile" aria-label="Lakshya Varshney on LinkedIn">
+        <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+      </a>
+      <a href="https://lakshyavarshney.vercel.app" target="_blank" rel="noopener noreferrer" title="Lakshya Varshney Portfolio" aria-label="Lakshya Varshney portfolio website">
+        <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+      </a>
     </div>
   </footer>
 
   <!-- AUDIO POPUP -->
   <div id="audio-overlay" class="audio-overlay" hidden></div>
-  <div id="audio-popup" class="audio-popup" hidden>
+  <div id="audio-popup" class="audio-popup" role="dialog" aria-modal="true" aria-labelledby="audio-popup-title" hidden>
     <div class="audio-popup-header">
-      <span class="audio-popup-title">Morning Briefing</span>
-      <button id="audio-close" class="icon-btn" title="Close"></button>
+      <span id="audio-popup-title" class="audio-popup-title">Morning Briefing</span>
+      <button id="audio-close" class="icon-btn" title="Close" aria-label="Close audio briefing player"></button>
     </div>
     <p id="audio-np-text" class="audio-np-text">Aakh morning briefing</p>
     <div class="audio-progress-wrap">
-      <input type="range" id="audio-seek" class="audio-seek" value="0" min="0" step="0.1" />
+      <input type="range" id="audio-seek" class="audio-seek" value="0" min="0" step="0.1" aria-label="Seek audio position" />
       <div class="audio-times">
         <span id="audio-current">0:00</span>
         <span id="audio-duration">—</span>
       </div>
     </div>
     <div class="audio-controls">
-      <button id="audio-restart" class="icon-btn audio-ctrl" title="Restart"></button>
-      <button id="audio-playpause" class="audio-play-btn" title="Play / Pause"></button>
-      <button id="audio-skip" class="icon-btn audio-ctrl" title="Skip 15s"></button>
+      <button id="audio-restart" class="icon-btn audio-ctrl" title="Restart" aria-label="Restart briefing"></button>
+      <button id="audio-playpause" class="audio-play-btn" title="Play / Pause" aria-label="Play or pause briefing"></button>
+      <button id="audio-skip" class="icon-btn audio-ctrl" title="Skip 15s" aria-label="Skip forward 15 seconds"></button>
     </div>
     <div class="audio-row">
       <span class="audio-row-label">Speed</span>
@@ -178,12 +243,12 @@
       </div>
     </div>
     <div class="audio-row">
-      <span class="audio-row-label">Voice</span>
+      <label for="voice-select" class="audio-row-label">Voice</label>
       <select id="voice-select" class="voice-select">
-        <option value="morning_neerja.mp3">Neerja — Indian English</option>
-        <option value="morning_prabhat.mp3">Prabhat — Indian English</option>
-        <option value="morning_guy.mp3">Guy — US English</option>
-        <option value="morning_ryan.mp3">Ryan — British English</option>
+        <option value="morning_neerja.mp3">Kore / Neerja — Warm Lead</option>
+        <option value="morning_prabhat.mp3">Charon / Prabhat — Calm Host</option>
+        <option value="morning_guy.mp3">Puck / Guy — Upbeat US</option>
+        <option value="morning_ryan.mp3">Fenrir / Ryan — Crisp UK</option>
       </select>
     </div>
     <p class="audio-hint">Tap play, pocket your phone, ride.</p>

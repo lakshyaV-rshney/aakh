@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#26262F"/>
+      <stop offset="100%" stop-color="#17171C"/>
+    </linearGradient>
+    <radialGradient id="irisGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6A9FD8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#6A9FD8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bgGrad)"/>
+  <rect x="12" y="12" width="488" height="488" rx="100" stroke="#DDD9D0" stroke-opacity="0.10" stroke-width="4"/>
+  <circle cx="256" cy="256" r="148" fill="url(#irisGlow)"/>
+  <path d="M84 256C136 168 194 134 256 134C318 134 376 168 428 256C376 344 318 378 256 378C194 378 136 344 84 256Z" stroke="#DDD9D0" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="256" cy="256" r="68" stroke="#6A9FD8" stroke-width="22"/>
+  <circle cx="256" cy="256" r="28" fill="#8FBFE8"/>
+  <circle cx="274" cy="238" r="9" fill="#FFFFFF" fill-opacity="0.9"/>
+</svg>
