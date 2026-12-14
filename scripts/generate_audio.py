@@ -230,8 +230,8 @@ def synthesize_gemini_to_wav(
     return False
 
 
-async def synthesize_edge_to_mp3(script: str, voice_id: str, out_mp3: Path) -> None:
-    """Synthesize briefing via Microsoft Edge neural TTS as fallback or direct engine."""
+async def synthesize_edge_to_mp3(script: str, voice_id: str, out_mp3: Path) -> bool:
+    """Synthesize briefing via Microsoft Edge neural TTS; returns False on persistent failure."""
     last_err = None
     for attempt in range(3):
         try:
@@ -240,11 +240,12 @@ async def synthesize_edge_to_mp3(script: str, voice_id: str, out_mp3: Path) -> N
             await communicate.save(str(tmp))
             if tmp.stat().st_size > 200:
                 tmp.replace(out_mp3)
-                return
+                return True
         except Exception as exc:
             last_err = exc
-            await asyncio.sleep(0.8 * (attempt + 1))
-    raise RuntimeError(f"Edge-TTS failed for voice={voice_id}: {last_err}")
+            await asyncio.sleep(1.5 * (attempt + 1))
+    print(f"  ! [edge-tts failed] voice={voice_id}: {last_err}")
+    return False
 
 
 def master_to_mp3(src_audio: Path, dst_mp3: Path, ffmpeg_bin: str) -> None:
@@ -323,10 +324,13 @@ async def generate_all(
             fallback_voices.append(v)
 
         if fallback_voices:
-            async def _run_edge(v_cfg: dict) -> None:
+            for idx, v_cfg in enumerate(fallback_voices):
                 out_mp3 = AUDIO_DIR / v_cfg["file"]
                 raw_mp3 = tmp_dir / f"{out_mp3.stem}.edge.mp3"
-                await synthesize_edge_to_mp3(script, v_cfg["voice"], raw_mp3)
+                ok = await synthesize_edge_to_mp3(script, v_cfg["voice"], raw_mp3)
+                if not ok:
+                    print(f"  ! [kept previous] {v_cfg['file']} skipped so nightly data commit proceeds.")
+                    continue
                 if ffmpeg_bin:
                     master_to_mp3(raw_mp3, out_mp3, ffmpeg_bin)
                     tag = "edge:-14LUFS"
@@ -334,8 +338,8 @@ async def generate_all(
                     shutil.copy2(raw_mp3, out_mp3)
                     tag = "edge:raw"
                 print(f"  ok [{tag}] {v_cfg['file']} ({v_cfg['voice']})")
-
-            await asyncio.gather(*[_run_edge(v) for v in fallback_voices])
+                if idx < len(fallback_voices) - 1:
+                    await asyncio.sleep(1.0)
 
 
 def parse_args() -> argparse.Namespace:
