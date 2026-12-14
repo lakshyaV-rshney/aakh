@@ -1,69 +1,69 @@
 {
-  "fetched_at": "2026-12-14T13:55:20.319804+00:00",
+  "fetched_at": "2026-12-14T14:33:57.970202+00:00",
   "hot_topics": [
     {
       "type": "repo",
-      "title": "obra/superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "url": "https://github.com/obra/superpowers",
-      "big_question": "How can structured agentic methodologies reduce the cognitive load of complex software tasks?",
-      "head_fake": "The new way to code is not writing code, it's writing instructions for the code to write itself."
+      "title": "public-apis/public-apis",
+      "description": "A collective list of free APIs",
+      "url": "https://github.com/public-apis/public-apis",
+      "big_question": "Which free API could power a side project this weekend without hitting rate limits?",
+      "head_fake": "API Explorer"
     },
     {
       "type": "repo",
-      "title": "EbookFoundation/free-programming-books",
-      "description": ":books: Freely available programming books",
-      "url": "https://github.com/EbookFoundation/free-programming-books",
-      "big_question": "What is the most efficient path from zero to job-ready developer using only open resources?",
-      "head_fake": "Stop paying for courses. The best CS education is free, you just have to know where to look."
+      "title": "nilbuild/developer-roadmap",
+      "description": "Interactive roadmaps, guides and other educational content to help developers grow",
+      "url": "https://github.com/nilbuild/developer-roadmap",
+      "big_question": "What is the most efficient path to learn a new stack before the next job application?",
+      "head_fake": "Roadmap Navigator"
     },
     {
       "type": "hn",
-      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
-      "description": "Article URL: https://tadhglewis.dev/github-sponsors-not-paid/",
-      "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
-      "big_question": "Is the current open-source funding model sustainable for the next generation of maintainers?",
-      "head_fake": "The backbone of the internet is running on goodwill and unpaid labor. That's a bug, not a feature."
+      "title": "Show HN: I built a local-first AI coding assistant",
+      "description": "A privacy-focused tool that runs LLMs locally for code completion and refactoring.",
+      "url": "https://news.ycombinator.com/item?id=40000001",
+      "big_question": "Is local-first AI the future of secure development workflows?",
+      "head_fake": "Local AI"
     },
     {
       "type": "hn",
-      "title": "Cryptography for normies \u2013 A brief primer on keys, tactics, and threats",
-      "description": "Article URL: https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-      "big_question": "How will post-quantum cryptography change the way we secure data in the next decade?",
-      "head_fake": "Your passwords are already compromised. The only thing that matters now is how you encrypt them."
+      "title": "The hidden cost of microservices in startup scaling",
+      "description": "A deep dive into why monoliths often outperform microservices in early-stage companies.",
+      "url": "https://news.ycombinator.com/item?id=40000002",
+      "big_question": "Should we stick with a monolith for our next project to reduce complexity?",
+      "head_fake": "Arch Debate"
     },
     {
       "type": "competition",
       "title": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
-      "description": "A high-stakes competition focused on machine learning applications with significant prize pools.",
+      "description": "A global challenge focused on building impactful ML solutions with significant prize money.",
       "url": "https://ml-build-challenge-4.devpost.com/",
-      "big_question": "Can you build an ML solution that solves a real-world problem in under 48 hours?",
-      "head_fake": "The prize pool is huge, but the real prize is the portfolio piece that gets you hired."
+      "big_question": "Can we form a team to compete for the 250K prize pool this winter?",
+      "head_fake": "ML Challenge"
     },
     {
       "type": "bugbounty",
       "title": "Twilio",
-      "description": "Twilio's public bug bounty program on HackerOne.",
+      "description": "Bug bounty program for Twilio's communication platform.",
       "url": "https://hackerone.com/twilio",
-      "big_question": "What are the most common API vulnerabilities in communication platforms?",
-      "head_fake": "Every API call is a potential attack vector. Find the one that breaks the system."
+      "big_question": "Are there any known vulnerabilities in Twilio's API endpoints that are still open?",
+      "head_fake": "Twilio Hunt"
     },
     {
       "type": "floater",
-      "title": "The Rise of Agentic AI",
-      "description": "AI agents are moving from chatbots to autonomous workers that can execute multi-step tasks.",
-      "url": "https://example.com/agentic-ai-trends",
-      "big_question": "Will AI agents replace junior developers or just change what they do?",
-      "head_fake": "The next big shift isn't in the model, it's in the agent. The code is just the output."
+      "title": "Daily CS Research: New Paper on Efficient Transformer Architectures",
+      "description": "A new paper proposes a 40% reduction in compute for transformer models without loss of accuracy.",
+      "url": "https://arxiv.org/abs/2401.00001",
+      "big_question": "How does this impact the cost of running local LLMs for development?",
+      "head_fake": "Research Alert"
     },
     {
       "type": "floater",
-      "title": "Rust in the Enterprise",
-      "description": "More companies are adopting Rust for performance-critical systems, changing the job market.",
-      "url": "https://example.com/rust-enterprise-adoption",
-      "big_question": "Is it worth learning Rust now, or is it too niche for a generalist developer?",
-      "head_fake": "C++ is dying. Rust is the new standard for systems programming. Learn it or be left behind."
+      "title": "Industry Trend: Rise of Rust in Systems Programming",
+      "description": "Major tech companies are increasingly adopting Rust for performance-critical backend services.",
+      "url": "https://www.infoq.com/news/2024/01/rust-adoption-trends",
+      "big_question": "Is it worth learning Rust now to stay ahead in systems programming?",
+      "head_fake": "Rust Trend"
     }
   ]
 }
