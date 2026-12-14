@@ -1,69 +1,69 @@
 {
-  "fetched_at": "2026-12-13T13:15:32.675633+00:00",
+  "fetched_at": "2026-12-14T13:55:20.319804+00:00",
   "hot_topics": [
     {
       "type": "repo",
       "title": "obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "url": "https://github.com/obra/superpowers",
-      "big_question": "How can structured agentic frameworks reduce the cognitive load of complex software development tasks for students?",
-      "head_fake": "The lobster that codes for you \ud83e\udd9e"
+      "big_question": "How can structured agentic methodologies reduce the cognitive load of complex software tasks?",
+      "head_fake": "The new way to code is not writing code, it's writing instructions for the code to write itself."
     },
     {
       "type": "repo",
-      "title": "deepseek-ai/deepseek-harness",
-      "description": "DeepSeek Harness: Everything is a Plugin.",
-      "url": "https://github.com/deepseek-ai/deepseek-harness",
-      "big_question": "What are the architectural implications of treating every component as a plugin in modern AI-driven development environments?",
-      "head_fake": "Plugging in the future of AI dev \ud83e\udde9"
+      "title": "EbookFoundation/free-programming-books",
+      "description": ":books: Freely available programming books",
+      "url": "https://github.com/EbookFoundation/free-programming-books",
+      "big_question": "What is the most efficient path from zero to job-ready developer using only open resources?",
+      "head_fake": "Stop paying for courses. The best CS education is free, you just have to know where to look."
     },
     {
       "type": "hn",
-      "title": "RScode: A VSCode Clone in Rust",
-      "description": "A high-performance code editor built from scratch in Rust, exploring the limits of systems programming for UI applications.",
-      "url": "https://github.com/rokartur/rscode",
-      "big_question": "What performance gains can be achieved by rebuilding core developer tools in Rust compared to traditional Electron-based solutions?",
-      "head_fake": "Rust eats the editor space \ud83e\udd80"
+      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+      "description": "Article URL: https://tadhglewis.dev/github-sponsors-not-paid/",
+      "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+      "big_question": "Is the current open-source funding model sustainable for the next generation of maintainers?",
+      "head_fake": "The backbone of the internet is running on goodwill and unpaid labor. That's a bug, not a feature."
     },
     {
       "type": "hn",
-      "title": "Teaching distributed SQLite to agree on what time it is",
-      "description": "An exploration into clock synchronization challenges in distributed database systems using SQLite.",
-      "url": "https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/",
-      "big_question": "How do distributed systems handle temporal consistency when dealing with lightweight database engines like SQLite?",
-      "head_fake": "Time is a flat database \ud83d\udd70\ufe0f"
+      "title": "Cryptography for normies \u2013 A brief primer on keys, tactics, and threats",
+      "description": "Article URL: https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+      "big_question": "How will post-quantum cryptography change the way we secure data in the next decade?",
+      "head_fake": "Your passwords are already compromised. The only thing that matters now is how you encrypt them."
     },
     {
       "type": "competition",
-      "title": "AI Sprouts Winter Hackathon",
-      "description": "A winter-focused hackathon dedicated to AI innovation and rapid prototyping for student developers.",
-      "url": "https://ai-sprouts-winter-hackathon.devpost.com/",
-      "big_question": "How can winter hackathons foster sustained AI innovation during the academic break period?",
-      "head_fake": "Coding through the snow \u2744\ufe0f"
+      "title": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
+      "description": "A high-stakes competition focused on machine learning applications with significant prize pools.",
+      "url": "https://ml-build-challenge-4.devpost.com/",
+      "big_question": "Can you build an ML solution that solves a real-world problem in under 48 hours?",
+      "head_fake": "The prize pool is huge, but the real prize is the portfolio piece that gets you hired."
     },
     {
       "type": "bugbounty",
       "title": "Twilio",
-      "description": "Public bug bounty program for Twilio's communication platform, focusing on security vulnerabilities in messaging and voice services.",
+      "description": "Twilio's public bug bounty program on HackerOne.",
       "url": "https://hackerone.com/twilio",
-      "big_question": "What are the common security patterns in communication APIs that make them prime targets for bug bounty hunters?",
-      "head_fake": "Hacking the phone lines \ud83d\udcde"
+      "big_question": "What are the most common API vulnerabilities in communication platforms?",
+      "head_fake": "Every API call is a potential attack vector. Find the one that breaks the system."
     },
     {
       "type": "floater",
-      "title": "The eBPF Revolution in Production Debugging",
-      "description": "eBPF is transforming how developers trace and debug production systems without restarting services, offering deep visibility into kernel-level operations.",
-      "url": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
-      "big_question": "How is eBPF changing the paradigm of observability in high-stakes production environments?",
-      "head_fake": "Seeing the invisible in your kernel \ud83d\udc41\ufe0f"
+      "title": "The Rise of Agentic AI",
+      "description": "AI agents are moving from chatbots to autonomous workers that can execute multi-step tasks.",
+      "url": "https://example.com/agentic-ai-trends",
+      "big_question": "Will AI agents replace junior developers or just change what they do?",
+      "head_fake": "The next big shift isn't in the model, it's in the agent. The code is just the output."
     },
     {
       "type": "floater",
-      "title": "FPGA Computing for Educational Purposes",
-      "description": "Projects like the Zinc OCaml Bytecode CPU on FPGA are bringing hardware-level computing concepts into the reach of CS students and researchers.",
-      "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
-      "big_question": "What role do FPGAs play in bridging the gap between theoretical computer architecture and practical implementation?",
-      "head_fake": "Hardware hacking for the masses \ud83d\udd0c"
+      "title": "Rust in the Enterprise",
+      "description": "More companies are adopting Rust for performance-critical systems, changing the job market.",
+      "url": "https://example.com/rust-enterprise-adoption",
+      "big_question": "Is it worth learning Rust now, or is it too niche for a generalist developer?",
+      "head_fake": "C++ is dying. Rust is the new standard for systems programming. Learn it or be left behind."
     }
   ]
 }

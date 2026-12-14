@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T13:15:05.960883+00:00",
+  "fetched_at": "2026-12-14T13:54:52.890449+00:00",
   "bug_bounties": [
     {
       "title": "Omarchy",
@@ -722,12 +722,6 @@
       "source": "HackerOne"
     },
     {
-      "title": "GoCardless Bug Bounty Program",
-      "url": "https://hackerone.com/gocardless_bbp",
-      "bounty": "Bounty offered",
-      "source": "HackerOne"
-    },
-    {
       "title": "ForeScout Technologies",
       "url": "https://hackerone.com/forescout_technologies",
       "bounty": "Bounty offered",
@@ -1018,12 +1012,6 @@
     {
       "title": "Discourse",
       "url": "https://hackerone.com/discourse",
-      "bounty": "Bounty offered",
-      "source": "HackerOne"
-    },
-    {
-      "title": "Enjin",
-      "url": "https://hackerone.com/enjin",
       "bounty": "Bounty offered",
       "source": "HackerOne"
     },
@@ -3074,6 +3062,12 @@
       "source": "Intigriti"
     },
     {
+      "title": "Allegro",
+      "url": "https://www.intigriti.com/programs/allegro/allegrobugbounty/detail",
+      "bounty": "\u20ac4,000",
+      "source": "Intigriti"
+    },
+    {
       "title": "Altera",
       "url": "https://www.intigriti.com/programs/altera/altera/detail",
       "bounty": "$4,000",
@@ -3344,6 +3338,12 @@
       "source": "Intigriti"
     },
     {
+      "title": "Here Technologies",
+      "url": "https://www.intigriti.com/programs/heretechnologies/heretechnologies/detail",
+      "bounty": "\u20ac2,000",
+      "source": "Intigriti"
+    },
+    {
       "title": "Het Laatste Nieuws",
       "url": "https://www.intigriti.com/programs/dpgm/hetlaatstenieuws/detail",
       "bounty": "\u20ac2,200",
@@ -3548,9 +3548,21 @@
       "source": "Intigriti"
     },
     {
+      "title": "Partena Professional VDP",
+      "url": "https://www.intigriti.com/programs/partenaprofessional/partenaprofessionalvdp/detail",
+      "bounty": "Bounty offered",
+      "source": "Intigriti"
+    },
+    {
       "title": "PeopleCert VDP",
       "url": "https://www.intigriti.com/programs/peoplecert/peoplecert/detail",
       "bounty": "Bounty offered",
+      "source": "Intigriti"
+    },
+    {
+      "title": "Personio",
+      "url": "https://www.intigriti.com/programs/personio/personio/detail",
+      "bounty": "\u20ac5,000",
       "source": "Intigriti"
     },
     {
@@ -3629,6 +3641,12 @@
       "title": "SBB - Swiss Federal Railways",
       "url": "https://www.intigriti.com/programs/sbb/sbbglobal/detail",
       "bounty": "\u20ac6,666",
+      "source": "Intigriti"
+    },
+    {
+      "title": "Salto Home Solutions",
+      "url": "https://www.intigriti.com/programs/saltosystems/saltohomesolutions/detail",
+      "bounty": "\u20ac2,000",
       "source": "Intigriti"
     },
     {
@@ -3737,6 +3755,12 @@
       "title": "Trouw",
       "url": "https://www.intigriti.com/programs/dpgm/trouw/detail",
       "bounty": "\u20ac2,200",
+      "source": "Intigriti"
+    },
+    {
+      "title": "TrueLayer",
+      "url": "https://www.intigriti.com/programs/truelayer/truelayer/detail",
+      "bounty": "\u20ac6,000",
       "source": "Intigriti"
     },
     {

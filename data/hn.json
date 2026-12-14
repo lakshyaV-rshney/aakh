@@ -1,88 +1,74 @@
 {
-  "fetched_at": "2026-12-13T13:15:09.414606+00:00",
+  "fetched_at": "2026-12-14T13:54:57.112210+00:00",
   "stories": [
     {
-      "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
-      "url": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
-      "summary": "<p>Article URL: <a href=\"https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html\">https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50874099\">https",
-      "published": "Sun, 13 Dec 2026 08:54:24 +0000",
+      "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+      "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
+      "summary": "<p>Article URL: <a href=\"https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/\">https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com",
+      "published": "Mon, 14 Dec 2026 12:20:10 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "RScode: A VSCode Clone in Rust",
-      "url": "https://github.com/rokartur/rscode",
-      "summary": "<p>Article URL: <a href=\"https://github.com/rokartur/rscode\">https://github.com/rokartur/rscode</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50872936\">https://news.ycombinator.com/item?id=50872936</a></p>\n<p>Points: 98</p>\n<p># Comments: 64</p>",
-      "published": "Sun, 13 Dec 2026 04:45:00 +0000",
+      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+      "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+      "summary": "<p>Article URL: <a href=\"https://tadhglewis.dev/github-sponsors-not-paid/\">https://tadhglewis.dev/github-sponsors-not-paid/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50888574\">https://news.ycombinator.com/item?id=50888574</a></p>\n<p>Points: 568</p>\n<p># Comments: 77</p>",
+      "published": "Mon, 14 Dec 2026 11:52:31 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
-      "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
-      "summary": "<p>Article URL: <a href=\"https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md\">https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50872883\">https://news.ycombinator.com/item?id=50872883</",
-      "published": "Sun, 13 Dec 2026 04:34:55 +0000",
+      "title": "Advent of NT4",
+      "url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
+      "summary": "<p>Article URL: <a href=\"https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html\">https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50888384\">https://news.ycombinator.com/item?id=50888384</a></p>\n<p>Points: 55</p>\n<p>",
+      "published": "Mon, 14 Dec 2026 11:23:15 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Zinc: An OCaml Bytecode CPU on FPGA",
-      "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
-      "summary": "<p>Article URL: <a href=\"https://www.tunbury.org/2026/12/02/zinc-fpga/\">https://www.tunbury.org/2026/12/02/zinc-fpga/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50869674\">https://news.ycombinator.com/item?id=50869674</a></p>\n<p>Points: 135</p>\n<p># Comments: 5</p>",
-      "published": "Sat, 12 Dec 2026 21:13:04 +0000",
+      "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+      "url": "https://colo.to/vtv.html",
+      "summary": "<p>Article URL: <a href=\"https://colo.to/vtv.html\">https://colo.to/vtv.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50883499\">https://news.ycombinator.com/item?id=50883499</a></p>\n<p>Points: 102</p>\n<p># Comments: 14</p>",
+      "published": "Mon, 14 Dec 2026 00:45:48 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
-      "url": "https://github.com/Pauli1Go/a12z-linux",
-      "summary": "<p>Article URL: <a href=\"https://github.com/Pauli1Go/a12z-linux\">https://github.com/Pauli1Go/a12z-linux</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50869295\">https://news.ycombinator.com/item?id=50869295</a></p>\n<p>Points: 126</p>\n<p># Comments: 26</p>",
-      "published": "Sat, 12 Dec 2026 20:33:39 +0000",
+      "title": "I\u2019m leaving Canonical and planning to support open source software in Namibia",
+      "url": "https://vurt.org/articles/leaving-canonical/",
+      "summary": "<p>Article URL: <a href=\"https://vurt.org/articles/leaving-canonical/\">https://vurt.org/articles/leaving-canonical/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50882876\">https://news.ycombinator.com/item?id=50882876</a></p>\n<p>Points: 534</p>\n<p># Comments: 140</p>",
+      "published": "Sun, 13 Dec 2026 23:31:19 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "The abc conjecture [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-      "summary": "<p>Article URL: <a href=\"https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf\">https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50867875\"",
-      "published": "Sat, 12 Dec 2026 18:11:14 +0000",
+      "title": "Native macOS on OnePlus Pad 2 Pro",
+      "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+      "summary": "<p>Article URL: <a href=\"https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md\">https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50881180\">https://news.ycombinator.com/item?id=50881180</a>",
+      "published": "Sun, 13 Dec 2026 21:00:41 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
-      "summary": "<p>Article URL: <a href=\"https://www.openwall.com/lists/oss-security/2026/12/12/5\">https://www.openwall.com/lists/oss-security/2026/12/12/5</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50867581\">https://news.ycombinator.com/item?id=50867581</a></p>\n<p>Points: 360</p>\n<p># C",
-      "published": "Sat, 12 Dec 2026 17:42:47 +0000",
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "url": "https://gravitylinux.org/blog/m4-release/",
+      "summary": "<p>Article URL: <a href=\"https://gravitylinux.org/blog/m4-release/\">https://gravitylinux.org/blog/m4-release/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50880229\">https://news.ycombinator.com/item?id=50880229</a></p>\n<p>Points: 620</p>\n<p># Comments: 295</p>",
+      "published": "Sun, 13 Dec 2026 19:39:58 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Critical security update in Home Assistant 2026.12.2",
-      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
-      "summary": "<p><a href=\"https://lwn.net/Articles/1113166/\" rel=\"nofollow\">https://lwn.net/Articles/1113166/</a><p><a href=\"https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/\" rel=\"nofollow\">https://blog.trailofbits.com/2026/12/10/unpatched-critical-v...</a></p>\n<hr />\n<p>Comme",
-      "published": "Sat, 12 Dec 2026 17:04:55 +0000",
+      "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
+      "url": "https://lasergrid.app/?from=rd-hn2",
+      "summary": "<p>The concept of the game is figuring out how to guide lasers to their objectives using mirrors and later other mechanics like beam splitters, portals, linked grids and more.<p>The game has an added element of finding the solution that gets every star, which requires using all pieces on the board, ",
+      "published": "Fri, 11 Dec 2026 15:41:03 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Periodic Table of Endangered Elements",
-      "url": "https://www.acs.org/green-chemistry-sustainability/research-innovation/endangered-elements.html",
-      "summary": "<p>Article URL: <a href=\"https://www.acs.org/green-chemistry-sustainability/research-innovation/endangered-elements.html\">https://www.acs.org/green-chemistry-sustainability/research-innovation/endangered-elements.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50859485\">h",
-      "published": "Fri, 11 Dec 2026 21:26:20 +0000",
+      "title": "Loading the Dice in SQLite",
+      "url": "https://philipotoole.com/loading-the-dice-in-sqlite/",
+      "summary": "<p>Article URL: <a href=\"https://philipotoole.com/loading-the-dice-in-sqlite/\">https://philipotoole.com/loading-the-dice-in-sqlite/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50853562\">https://news.ycombinator.com/item?id=50853562</a></p>\n<p>Points: 44</p>\n<p># Comments: ",
+      "published": "Fri, 11 Dec 2026 14:27:57 +0000",
       "source": "Hacker News"
     },
     {
-      "title": "Teaching distributed SQLite to agree on what time it is",
-      "url": "https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/",
-      "summary": "<p>Article URL: <a href=\"https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/\">https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50825662\">https://news.ycombinator.com/",
-      "published": "Wed, 09 Dec 2026 17:32:46 +0000",
-      "source": "Hacker News"
-    },
-    {
-      "title": "A patching playbook built from 500 merged fixes",
-      "url": "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/",
-      "summary": "<p>Article URL: <a href=\"https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/\">https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50814615\">https://news.yc",
-      "published": "Tue, 08 Dec 2026 21:08:35 +0000",
-      "source": "Hacker News"
-    },
-    {
-      "title": "The CertiRocq Verified Compiler",
-      "url": "https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/",
-      "summary": "<p>Article URL: <a href=\"https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/\">https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50805616\">https://news.ycombinator.com/item?id=50805616</a></p>\n<p>",
-      "published": "Tue, 08 Dec 2026 08:16:49 +0000",
+      "title": "Cryptography for normies \u2013 A brief primer on keys, tactics, and threats",
+      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+      "summary": "<p>Article URL: <a href=\"https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai\">https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=5084304",
+      "published": "Thu, 10 Dec 2026 19:32:50 +0000",
       "source": "Hacker News"
     }
   ]
