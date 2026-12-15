@@ -125,7 +125,8 @@ Edit `config/sources.yaml` — no code changes needed.
 competitions:
   sources:
     - name: MLH
-      mlh_year: 2026   # update every January
+      mlh_year: auto       # resolves active season from current UTC month & year
+      rollover_month: 7
 
 audio:
   voices:
@@ -180,9 +181,10 @@ python -m http.server 8000
 
 | Boundary Item | Source Location | Handling / Action | Status |
 |---|---|---|---|
-| MLH Season Year | `config/sources.yaml` -> `mlh_year` | Manual bump every January | Scheduled config update |
-| Groq LLM Endpoint | `scripts/rank_hot_topics.py` | Runtime query of active model list; automatic fallback | **Fully automated (v1.3.3)** |
-| Edge-TTS Neural Voices | `config/sources.yaml` -> `audio.voices` | Configurable fallback if Microsoft deprecates a voice token | Config-driven |
+| MLH Season Year & Quarter | `scripts/fetch_competitions.py` | Derived dynamically from current UTC month and year (`rollover_month: 7`) | **Fully automated** |
+| Hacker News Feed | `scripts/fetch_hackernews_rss.py` | Algolia HN API + Official Firebase API + RSS fallback | **Fully automated** |
+| Groq LLM & Gemini TTS | `rank_hot_topics.py`, `generate_audio.py` | Runtime REST model discovery + quota rotation fallback | **Fully automated** |
+| Edge-TTS Neural Voices | `config/sources.yaml` -> `audio.voices` | Non-fatal sequential fallback if primary TTS or WebSockets fail | Config-driven |
 
 ---
 

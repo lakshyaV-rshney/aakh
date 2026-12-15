@@ -3,7 +3,7 @@ build_dashboard_data.py — merges all data into docs/data/data.json for the fro
 Maintains 7-day rolling history for weekly digest.
 """
 
-import json, os
+import json, os, re
 from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
@@ -44,20 +44,43 @@ def update_history(repos):
     return {n for n, c in counts.items() if c >= 2}
 
 
+def _parse_deadline(raw: str, fallback_year: int):
+    """Extract closing date from single dates or ranges like 'Dec 02 - 14, 2026'."""
+    from dateutil import parser as dp
+
+    text = (raw or "").strip()
+    if not text or text.lower() == "see link":
+        return None
+    # Normalize same-month day ranges ('Dec 02 - 14, 2026' -> 'Dec 14, 2026')
+    text = re.sub(
+        r"\b([A-Za-z]{3,9})\s+\d{1,2}\s*[-–]\s*(\d{1,2})(?:,\s*(\d{4}))?",
+        lambda m: f"{m.group(1)} {m.group(2)}, {m.group(3) or fallback_year}",
+        text,
+    )
+    # For cross-month ranges ('Nov 19 - Dec 14, 2026'), take the closing right side
+    if " - " in text or " – " in text:
+        text = re.split(r"\s[-–]\s", text)[-1].strip()
+    dt = dp.parse(text, default=datetime(fallback_year, 1, 1, tzinfo=timezone.utc))
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=timezone.utc)
+    return dt
+
+
 def tag_competitions(competitions):
     today = datetime.now(timezone.utc)
     for comp in competitions:
         comp["closing_soon"] = False
         try:
-            from dateutil import parser as dp
-            dt = dp.parse(comp.get("deadline", ""))
-            if dt.tzinfo is None:
-                dt = dt.replace(tzinfo=timezone.utc)
-            days = (dt - today).days
+            dt = _parse_deadline(comp.get("deadline", ""), today.year)
+            if dt is None:
+                continue
+            days = (dt.date() - today.date()).days
             comp["closing_soon"] = 0 <= days <= 7
             comp["days_left"]    = days
         except Exception:
             pass
+    # Keep upcoming/undated competitions ahead of already-closed ones
+    competitions.sort(key=lambda c: (c.get("days_left", 9999) < 0, c.get("days_left", 9999)))
 
 
 def main():
@@ -76,9 +99,19 @@ def main():
 
     tag_competitions(competitions)
 
+    now = datetime.now(timezone.utc)
+    quarter = (now.month - 1) // 3 + 1
+    mlh_season_year = now.year + 1 if now.month >= 7 else now.year
+
     data = {
-        "generated_at": datetime.now(timezone.utc).isoformat(),
-        "date_label":   datetime.now(timezone.utc).strftime("%A, %d %B %Y"),
+        "generated_at": now.isoformat(),
+        "date_label":   now.strftime("%A, %d %B %Y"),
+        "calendar": {
+            "year": now.year,
+            "month": now.month,
+            "quarter": f"Q{quarter}",
+            "mlh_season_year": mlh_season_year,
+        },
         "word_of_day":  word_of_day,
         "hot_topics":   hot_topics,
         "repos":        repos[:20],

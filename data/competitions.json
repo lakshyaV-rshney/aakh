@@ -1,25 +1,27 @@
 {
-  "fetched_at": "2026-12-14T14:33:34.365801+00:00",
+  "fetched_at": "2026-12-15T04:38:55.934071+00:00",
+  "mlh_season_year": 2027,
+  "season_quarter": "Q4 2026",
   "competitions": [
+    {
+      "title": "QNX Global Hackathon",
+      "url": "https://qnx.devpost.com/",
+      "deadline": "Nov 02 - Dec 15, 2026",
+      "prize": "$50,000",
+      "source": "Devpost"
+    },
     {
       "title": "Creators AI Winter Challenge ",
       "url": "https://creators-ai-winter-challenge.devpost.com/",
-      "deadline": "Nov 19 - Dec 14, 2026",
+      "deadline": "Nov 19 - Dec 15, 2026",
       "prize": "$0",
       "source": "Devpost"
     },
     {
       "title": "Dev Winter of Creativity",
       "url": "https://devwoc.devpost.com/",
-      "deadline": "Dec 02 - 14, 2026",
+      "deadline": "Dec 02 - 15, 2026",
       "prize": "$0",
-      "source": "Devpost"
-    },
-    {
-      "title": "QNX Global Hackathon",
-      "url": "https://qnx.devpost.com/",
-      "deadline": "Nov 02 - Dec 15, 2026",
-      "prize": "$50,000",
       "source": "Devpost"
     },
     {
@@ -70,6 +72,66 @@
       "deadline": "Dec 07 - 18, 2026",
       "prize": "$35",
       "source": "Devpost"
+    },
+    {
+      "title": "Hack Canada 2027",
+      "url": "https://hackcanada.org",
+      "deadline": "Jan 10, 2027",
+      "source": "MLH"
+    },
+    {
+      "title": "SheHacks+ 11",
+      "url": "https://www.shehacks.ca/",
+      "deadline": "Jan 10, 2027",
+      "source": "MLH"
+    },
+    {
+      "title": "DeltaHacks",
+      "url": "https://www.deltahacks.com/",
+      "deadline": "Jan 10, 2027",
+      "source": "MLH"
+    },
+    {
+      "title": "SB Hacks XIII",
+      "url": "https://sbhacks.com/",
+      "deadline": "Jan 10, 2027",
+      "source": "MLH"
+    },
+    {
+      "title": "Techacks 5.0",
+      "url": "https://techacks.tech",
+      "deadline": "Jan 16, 2027",
+      "source": "MLH"
+    },
+    {
+      "title": "UofTHacks",
+      "url": "https://uofthacks.com/",
+      "deadline": "Jan 17, 2027",
+      "source": "MLH"
+    },
+    {
+      "title": "uOttaHack 9",
+      "url": "https://2027.uottahack.ca/",
+      "deadline": "Jan 17, 2027",
+      "source": "MLH"
+    },
+    {
+      "title": "DataHacks",
+      "url": "https://datahacks.ds3ucsd.com",
+      "deadline": "Jan 17, 2027",
+      "source": "MLH"
+    },
+    {
+      "title": "McHacks 14",
+      "url": "https://mchacks.ca/",
+      "deadline": "Jan 17, 2027",
+      "source": "MLH"
+    },
+    {
+      "title": "nwHacks",
+      "url": "https://nwhacks.io/",
+      "deadline": "Jan 17, 2027",
+      "source": "MLH"
     }
   ]
 }

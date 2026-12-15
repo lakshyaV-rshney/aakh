@@ -1,69 +1,69 @@
 {
-  "fetched_at": "2026-12-14T14:33:57.970202+00:00",
+  "fetched_at": "2026-12-15T04:39:07.354488+00:00",
   "hot_topics": [
     {
       "type": "repo",
       "title": "public-apis/public-apis",
       "description": "A collective list of free APIs",
       "url": "https://github.com/public-apis/public-apis",
-      "big_question": "Which free API could power a side project this weekend without hitting rate limits?",
-      "head_fake": "API Explorer"
+      "big_question": "How can I prototype a full-stack app in 48 hours using only free API tiers?",
+      "head_fake": "Stop paying for API keys when you can just build the thing."
     },
     {
       "type": "repo",
-      "title": "nilbuild/developer-roadmap",
-      "description": "Interactive roadmaps, guides and other educational content to help developers grow",
-      "url": "https://github.com/nilbuild/developer-roadmap",
-      "big_question": "What is the most efficient path to learn a new stack before the next job application?",
-      "head_fake": "Roadmap Navigator"
+      "title": "EbookFoundation/free-programming-books",
+      "description": ":books: Freely available programming books",
+      "url": "https://github.com/EbookFoundation/free-programming-books",
+      "big_question": "Which specific CS theory topics should I self-study to stand out in research interviews?",
+      "head_fake": "Your degree is just the entry ticket; this is the cheat code."
     },
     {
       "type": "hn",
-      "title": "Show HN: I built a local-first AI coding assistant",
-      "description": "A privacy-focused tool that runs LLMs locally for code completion and refactoring.",
-      "url": "https://news.ycombinator.com/item?id=40000001",
-      "big_question": "Is local-first AI the future of secure development workflows?",
-      "head_fake": "Local AI"
+      "title": "Ask HN: How do you deal with AI anxiety?",
+      "description": "The last couple of years have been exhausting for me as I've been split between...",
+      "url": "https://news.ycombinator.com/item?id=50890747",
+      "big_question": "Is my fear of obsolescence actually a signal to learn deeper systems concepts?",
+      "head_fake": "Panic is just a notification that your learning curve is flat."
     },
     {
       "type": "hn",
-      "title": "The hidden cost of microservices in startup scaling",
-      "description": "A deep dive into why monoliths often outperform microservices in early-stage companies.",
-      "url": "https://news.ycombinator.com/item?id=40000002",
-      "big_question": "Should we stick with a monolith for our next project to reduce complexity?",
-      "head_fake": "Arch Debate"
+      "title": "LLM Memory Calculator",
+      "description": "Interactive tool to calculate memory requirements for LLM architectures",
+      "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+      "big_question": "Can I actually run a fine-tuned 7B model on my local GPU for my capstone?",
+      "head_fake": "Math before magic: know your VRAM limits before you break them."
     },
     {
       "type": "competition",
       "title": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
-      "description": "A global challenge focused on building impactful ML solutions with significant prize money.",
+      "description": "A major hackathon focused on machine learning applications with significant prize pools",
       "url": "https://ml-build-challenge-4.devpost.com/",
-      "big_question": "Can we form a team to compete for the 250K prize pool this winter?",
-      "head_fake": "ML Challenge"
+      "big_question": "Can I turn my recent research paper into a deployable ML product for this prize?",
+      "head_fake": "250K is not just money; it's validation that your code works."
     },
     {
       "type": "bugbounty",
       "title": "Twilio",
-      "description": "Bug bounty program for Twilio's communication platform.",
+      "description": "Bug bounty program for Twilio's communication platform",
       "url": "https://hackerone.com/twilio",
-      "big_question": "Are there any known vulnerabilities in Twilio's API endpoints that are still open?",
-      "head_fake": "Twilio Hunt"
+      "big_question": "What are the common auth bypass patterns in communication APIs I can test?",
+      "head_fake": "Break the phone system to learn how it's really built."
     },
     {
       "type": "floater",
-      "title": "Daily CS Research: New Paper on Efficient Transformer Architectures",
-      "description": "A new paper proposes a 40% reduction in compute for transformer models without loss of accuracy.",
-      "url": "https://arxiv.org/abs/2401.00001",
-      "big_question": "How does this impact the cost of running local LLMs for development?",
-      "head_fake": "Research Alert"
+      "title": "The 20% Rule for Code Review",
+      "description": "Spend 80% of your review time on the last 20% of the diff where logic errors hide",
+      "url": "https://example.com/20-percent-rule",
+      "big_question": "Am I rubber-stamping code or actually hunting for edge cases?",
+      "head_fake": "The bug is always in the part you skimmed."
     },
     {
       "type": "floater",
-      "title": "Industry Trend: Rise of Rust in Systems Programming",
-      "description": "Major tech companies are increasingly adopting Rust for performance-critical backend services.",
-      "url": "https://www.infoq.com/news/2024/01/rust-adoption-trends",
-      "big_question": "Is it worth learning Rust now to stay ahead in systems programming?",
-      "head_fake": "Rust Trend"
+      "title": "Read the Docs, Not the Blog",
+      "description": "Official documentation is the source of truth; blogs are often outdated or wrong",
+      "url": "https://example.com/read-the-docs",
+      "big_question": "Am I solving a problem that was already solved in the v2.0 release notes?",
+      "head_fake": "Stack Overflow is a hint, not the answer."
     }
   ]
 }

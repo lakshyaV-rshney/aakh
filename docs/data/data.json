@@ -1,12 +1,20 @@
 {
-  "generated_at": "2026-12-14T14:34:23.506136+00:00",
-  "date_label": "Monday, 14 December 2026",
+  "generated_at": "2026-12-15T04:39:07.906562+00:00",
+  "date_label": "Tuesday, 15 December 2026",
+  "calendar": {
+    "year": 2026,
+    "month": 12,
+    "quarter": "Q4",
+    "mlh_season_year": 2027
+  },
   "word_of_day": {
-    "word": "sonder",
-    "part_of_speech": "noun",
-    "definition": "The realization that each passerby has a life as vivid and complex as your own.",
+    "word": "kinetic",
+    "phonetic": "/k\u026a\u02c8n\u025bt\u026ak/",
+    "part_of_speech": "adjective",
+    "definition": "Relating to motion",
     "example": "",
-    "date": "December 14, 2026"
+    "date": "December 15, 2026",
+    "source_url": "https://www.merriam-webster.com/dictionary/kinetic"
   },
   "hot_topics": [
     {
@@ -14,64 +22,64 @@
       "title": "public-apis/public-apis",
       "description": "A collective list of free APIs",
       "url": "https://github.com/public-apis/public-apis",
-      "big_question": "Which free API could power a side project this weekend without hitting rate limits?",
-      "head_fake": "API Explorer"
+      "big_question": "How can I prototype a full-stack app in 48 hours using only free API tiers?",
+      "head_fake": "Stop paying for API keys when you can just build the thing."
     },
     {
       "type": "repo",
-      "title": "nilbuild/developer-roadmap",
-      "description": "Interactive roadmaps, guides and other educational content to help developers grow",
-      "url": "https://github.com/nilbuild/developer-roadmap",
-      "big_question": "What is the most efficient path to learn a new stack before the next job application?",
-      "head_fake": "Roadmap Navigator"
+      "title": "EbookFoundation/free-programming-books",
+      "description": ":books: Freely available programming books",
+      "url": "https://github.com/EbookFoundation/free-programming-books",
+      "big_question": "Which specific CS theory topics should I self-study to stand out in research interviews?",
+      "head_fake": "Your degree is just the entry ticket; this is the cheat code."
     },
     {
       "type": "hn",
-      "title": "Show HN: I built a local-first AI coding assistant",
-      "description": "A privacy-focused tool that runs LLMs locally for code completion and refactoring.",
-      "url": "https://news.ycombinator.com/item?id=40000001",
-      "big_question": "Is local-first AI the future of secure development workflows?",
-      "head_fake": "Local AI"
+      "title": "Ask HN: How do you deal with AI anxiety?",
+      "description": "The last couple of years have been exhausting for me as I've been split between...",
+      "url": "https://news.ycombinator.com/item?id=50890747",
+      "big_question": "Is my fear of obsolescence actually a signal to learn deeper systems concepts?",
+      "head_fake": "Panic is just a notification that your learning curve is flat."
     },
     {
       "type": "hn",
-      "title": "The hidden cost of microservices in startup scaling",
-      "description": "A deep dive into why monoliths often outperform microservices in early-stage companies.",
-      "url": "https://news.ycombinator.com/item?id=40000002",
-      "big_question": "Should we stick with a monolith for our next project to reduce complexity?",
-      "head_fake": "Arch Debate"
+      "title": "LLM Memory Calculator",
+      "description": "Interactive tool to calculate memory requirements for LLM architectures",
+      "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+      "big_question": "Can I actually run a fine-tuned 7B model on my local GPU for my capstone?",
+      "head_fake": "Math before magic: know your VRAM limits before you break them."
     },
     {
       "type": "competition",
       "title": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
-      "description": "A global challenge focused on building impactful ML solutions with significant prize money.",
+      "description": "A major hackathon focused on machine learning applications with significant prize pools",
       "url": "https://ml-build-challenge-4.devpost.com/",
-      "big_question": "Can we form a team to compete for the 250K prize pool this winter?",
-      "head_fake": "ML Challenge"
+      "big_question": "Can I turn my recent research paper into a deployable ML product for this prize?",
+      "head_fake": "250K is not just money; it's validation that your code works."
     },
     {
       "type": "bugbounty",
       "title": "Twilio",
-      "description": "Bug bounty program for Twilio's communication platform.",
+      "description": "Bug bounty program for Twilio's communication platform",
       "url": "https://hackerone.com/twilio",
-      "big_question": "Are there any known vulnerabilities in Twilio's API endpoints that are still open?",
-      "head_fake": "Twilio Hunt"
+      "big_question": "What are the common auth bypass patterns in communication APIs I can test?",
+      "head_fake": "Break the phone system to learn how it's really built."
     },
     {
       "type": "floater",
-      "title": "Daily CS Research: New Paper on Efficient Transformer Architectures",
-      "description": "A new paper proposes a 40% reduction in compute for transformer models without loss of accuracy.",
-      "url": "https://arxiv.org/abs/2401.00001",
-      "big_question": "How does this impact the cost of running local LLMs for development?",
-      "head_fake": "Research Alert"
+      "title": "The 20% Rule for Code Review",
+      "description": "Spend 80% of your review time on the last 20% of the diff where logic errors hide",
+      "url": "https://example.com/20-percent-rule",
+      "big_question": "Am I rubber-stamping code or actually hunting for edge cases?",
+      "head_fake": "The bug is always in the part you skimmed."
     },
     {
       "type": "floater",
-      "title": "Industry Trend: Rise of Rust in Systems Programming",
-      "description": "Major tech companies are increasingly adopting Rust for performance-critical backend services.",
-      "url": "https://www.infoq.com/news/2024/01/rust-adoption-trends",
-      "big_question": "Is it worth learning Rust now to stay ahead in systems programming?",
-      "head_fake": "Rust Trend"
+      "title": "Read the Docs, Not the Blog",
+      "description": "Official documentation is the source of truth; blogs are often outdated or wrong",
+      "url": "https://example.com/read-the-docs",
+      "big_question": "Am I solving a problem that was already solved in the v2.0 release notes?",
+      "head_fake": "Stack Overflow is a hint, not the answer."
     }
   ],
   "repos": [
@@ -498,34 +506,36 @@
         "openai",
         "pdf"
       ],
-      "trending_multiday": false
+      "trending_multiday": true
     }
   ],
   "competitions": [
-    {
-      "title": "Creators AI Winter Challenge ",
-      "url": "https://creators-ai-winter-challenge.devpost.com/",
-      "deadline": "Nov 19 - Dec 14, 2026",
-      "prize": "$0",
-      "source": "Devpost",
-      "closing_soon": false
-    },
-    {
-      "title": "Dev Winter of Creativity",
-      "url": "https://devwoc.devpost.com/",
-      "deadline": "Dec 02 - 14, 2026",
-      "prize": "$0",
-      "source": "Devpost",
-      "closing_soon": false,
-      "days_left": -4395
-    },
     {
       "title": "QNX Global Hackathon",
       "url": "https://qnx.devpost.com/",
       "deadline": "Nov 02 - Dec 15, 2026",
       "prize": "$50,000",
       "source": "Devpost",
-      "closing_soon": false
+      "closing_soon": true,
+      "days_left": 0
+    },
+    {
+      "title": "Creators AI Winter Challenge ",
+      "url": "https://creators-ai-winter-challenge.devpost.com/",
+      "deadline": "Nov 19 - Dec 15, 2026",
+      "prize": "$0",
+      "source": "Devpost",
+      "closing_soon": true,
+      "days_left": 0
+    },
+    {
+      "title": "Dev Winter of Creativity",
+      "url": "https://devwoc.devpost.com/",
+      "deadline": "Dec 02 - 15, 2026",
+      "prize": "$0",
+      "source": "Devpost",
+      "closing_soon": true,
+      "days_left": 0
     },
     {
       "title": "Silicon Valley Buildathon",
@@ -533,7 +543,8 @@
       "deadline": "Nov 08 - Dec 15, 2026",
       "prize": "$500",
       "source": "Devpost",
-      "closing_soon": false
+      "closing_soon": true,
+      "days_left": 0
     },
     {
       "title": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
@@ -541,7 +552,8 @@
       "deadline": "Nov 01 - Dec 16, 2026",
       "prize": "$0",
       "source": "Devpost",
-      "closing_soon": false
+      "closing_soon": true,
+      "days_left": 1
     },
     {
       "title": "Meltdown Hacks",
@@ -549,8 +561,8 @@
       "deadline": "Dec 10 - 16, 2026",
       "prize": "$CAD 0",
       "source": "Devpost",
-      "closing_soon": false,
-      "days_left": -3656
+      "closing_soon": true,
+      "days_left": 1
     },
     {
       "title": "Arioron Think 2026",
@@ -558,8 +570,8 @@
       "deadline": "Dec 10 - 17, 2026",
       "prize": "$0",
       "source": "Devpost",
-      "closing_soon": false,
-      "days_left": -3291
+      "closing_soon": true,
+      "days_left": 2
     },
     {
       "title": "Ryze Hacks 2026",
@@ -567,8 +579,8 @@
       "deadline": "Dec 10 - 18, 2026",
       "prize": "$3,260",
       "source": "Devpost",
-      "closing_soon": false,
-      "days_left": -2926
+      "closing_soon": true,
+      "days_left": 3
     }
   ],
   "bug_bounties": [
@@ -633,5 +645,62 @@
       "source": "HackerOne"
     }
   ],
-  "hn_stories": []
+  "hn_stories": [
+    {
+      "title": "Ask HN: How do you deal with AI anxiety?",
+      "url": "https://news.ycombinator.com/item?id=50890747",
+      "summary": "The last couple of years have been exhausting for me as I&#x27;ve been split between trying to convince myself that a big part of the AI hype is partly manufactured (a lot of astroturfing, lying by omission etc), since the investments are too big to fail and there&#x27;s a lot of incentive to farm i",
+      "published": "2026-12-14T14:50:12Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+      "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+      "summary": "",
+      "published": "2026-12-14T17:30:31Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "I got hacked and now treat local security with more care",
+      "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+      "summary": "",
+      "published": "2026-12-14T19:14:50Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: Grad \u2013 open-source post-training stack for developers",
+      "url": "https://github.com/gradiated/grad",
+      "summary": "for the last six months we&#x27;ve been training small open-weight models on anonymized llm traces from production environments, and they&#x27;ve been beating astra and fable on most narrowly scoped tasks we worked with.<p>we&#x27;d already been reviewing traces every week for the last 2 years to im",
+      "published": "2026-12-14T17:25:06Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+      "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+      "summary": "<a href=\"https:&#x2F;&#x2F;www.politico.com&#x2F;news&#x2F;2026&#x2F;12&#x2F;09&#x2F;nih-bhattacharya-havana-syndrome-cia-intelligence-01203176\" rel=\"nofollow\">https:&#x2F;&#x2F;www.politico.com&#x2F;news&#x2F;2026&#x2F;12&#x2F;09&#x2F;nih-bhattacharya-ha...</a><p><a href=\"https:&#x2F;&#x2F;www.thec",
+      "published": "2026-12-14T16:41:25Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "url": "https://twitter.com/paulg/status/2132515722815316160",
+      "summary": "",
+      "published": "2026-12-14T18:25:33Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "LLM Memory Calculator",
+      "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+      "summary": "",
+      "published": "2026-12-14T16:01:18Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Haiku Activity and Contract Report, November 2026",
+      "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+      "summary": "",
+      "published": "2026-12-15T01:41:33Z",
+      "source": "Hacker News"
+    }
+  ]
 }

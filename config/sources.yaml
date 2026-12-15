@@ -21,9 +21,12 @@ competitions:
   - name: Devpost
     url: https://devpost.com/hackathons?open_to=public&order_by=deadline
   - name: MLH
-    mlh_year: 2026
+    mlh_year: auto
+    rollover_month: 7
   min_days_remaining: 3
 hackernews:
+  api_url: https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=100
+  firebase_url: https://hacker-news.firebaseio.com/v0/topstories.json
   rss_url: https://hnrss.org/frontpage?count=100
   limit: 100
   keywords:
