@@ -39,7 +39,7 @@ self.addEventListener("fetch", (event) => {
     event.respondWith(
       fetch(event.request)
         .then((res) => {
-          if (res.ok) {
+          if (res.status === 200) {
             const copy = res.clone();
             caches.open(CACHE_NAME).then((c) => c.put(cacheKey, copy));
           }
@@ -55,7 +55,7 @@ self.addEventListener("fetch", (event) => {
     caches.match(event.request).then((cached) => {
       const network = fetch(event.request)
         .then((res) => {
-          if (res.ok) {
+          if (res.status === 200) {
             const copy = res.clone();
             caches.open(CACHE_NAME).then((c) => c.put(event.request, copy));
           }

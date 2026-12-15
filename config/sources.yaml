@@ -16,10 +16,10 @@ github:
   per_language: 10
 competitions:
   sources:
-  - name: Unstop
-    url: https://unstop.com/hackathons
   - name: Devpost
     url: https://devpost.com/hackathons?open_to=public&order_by=deadline
+  - name: Devfolio
+    url: https://api.devfolio.co/api/hackathons
   - name: MLH
     mlh_year: auto
     rollover_month: 7
