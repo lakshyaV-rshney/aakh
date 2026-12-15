@@ -60,7 +60,7 @@ A self-updating morning developer dashboard and installable PWA / Android WebAPK
 ## Architecture & Workflow
 
 ```text
-GitHub Actions (cron: 22:37 UTC / 04:07 IST) + Pip Caching
+GitHub Actions (cron: 00:22 UTC / 05:52 IST) + Pip Caching
 |
 |- fetch_github_trending.py     & \
 |- fetch_competitions.py        & | (Concurrent
@@ -83,7 +83,7 @@ Each script isolates failures and corrupt JSON independently so one degraded ups
 ```text
 aakh/
 ├── .github/workflows/
-│   └── nightly-refresh.yml           # Scheduled 22:37 UTC automation pipeline
+│   └── nightly-refresh.yml           # Scheduled 00:22 UTC automation pipeline
 ├── config/
 │   └── sources.yaml                  # Feed filters, voice presets, and rollover rules
 ├── data/                             # Raw JSON caches and 7-day rolling repo history
@@ -133,7 +133,7 @@ aakh/
 
 | Layer        | Tool |
 |--------------|------|
-| Scheduling   | GitHub Actions (`cron: 37 22 * * *`) |
+| Scheduling   | GitHub Actions (`cron: 22 0 * * *`) |
 | Hosting      | GitHub Pages |
 | Mobile App   | Chrome WebAPK ([docs/downloads/Aakh.apk](docs/downloads/Aakh.apk)) + PWA Manifest |
 | Repo Data    | GitHub REST API (threaded language search) |
