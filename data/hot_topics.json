@@ -1,69 +1,69 @@
 {
-  "fetched_at": "2026-12-15T04:39:07.354488+00:00",
+  "fetched_at": "2026-12-15T11:24:02.376221+00:00",
   "hot_topics": [
     {
       "type": "repo",
       "title": "public-apis/public-apis",
       "description": "A collective list of free APIs",
       "url": "https://github.com/public-apis/public-apis",
-      "big_question": "How can I prototype a full-stack app in 48 hours using only free API tiers?",
-      "head_fake": "Stop paying for API keys when you can just build the thing."
+      "big_question": "Which free API in this list could power a unique side project this weekend?",
+      "head_fake": "Stop paying for API keys when free ones exist."
     },
     {
       "type": "repo",
-      "title": "EbookFoundation/free-programming-books",
-      "description": ":books: Freely available programming books",
-      "url": "https://github.com/EbookFoundation/free-programming-books",
-      "big_question": "Which specific CS theory topics should I self-study to stand out in research interviews?",
-      "head_fake": "Your degree is just the entry ticket; this is the cheat code."
-    },
-    {
-      "type": "hn",
-      "title": "Ask HN: How do you deal with AI anxiety?",
-      "description": "The last couple of years have been exhausting for me as I've been split between...",
-      "url": "https://news.ycombinator.com/item?id=50890747",
-      "big_question": "Is my fear of obsolescence actually a signal to learn deeper systems concepts?",
-      "head_fake": "Panic is just a notification that your learning curve is flat."
+      "title": "nilbuild/developer-roadmap",
+      "description": "Interactive roadmaps, guides and other educational content to help developers grow",
+      "url": "https://github.com/nilbuild/developer-roadmap",
+      "big_question": "Are you following the roadmap or just collecting stars?",
+      "head_fake": "The map is not the territory, but it helps."
     },
     {
       "type": "hn",
       "title": "LLM Memory Calculator",
-      "description": "Interactive tool to calculate memory requirements for LLM architectures",
+      "description": "A tool to calculate memory usage for LLM architectures",
       "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
-      "big_question": "Can I actually run a fine-tuned 7B model on my local GPU for my capstone?",
-      "head_fake": "Math before magic: know your VRAM limits before you break them."
+      "big_question": "Can you actually fit that model on your local GPU?",
+      "head_fake": "Math before magic."
+    },
+    {
+      "type": "hn",
+      "title": "Show HN: Grad \u2013 open-source post-training stack for developers",
+      "description": "Open-source post-training stack for developers",
+      "url": "https://github.com/gradiated/grad",
+      "big_question": "Is open-source post-training finally viable for students?",
+      "head_fake": "Train your own model, for free."
     },
     {
       "type": "competition",
       "title": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
-      "description": "A major hackathon focused on machine learning applications with significant prize pools",
+      "description": "A major ML build challenge with significant prize money",
       "url": "https://ml-build-challenge-4.devpost.com/",
-      "big_question": "Can I turn my recent research paper into a deployable ML product for this prize?",
-      "head_fake": "250K is not just money; it's validation that your code works."
+      "big_question": "Is the prize pool worth the time investment?",
+      "head_fake": "250K is a lot of ramen."
     },
     {
       "type": "bugbounty",
       "title": "Twilio",
-      "description": "Bug bounty program for Twilio's communication platform",
+      "description": "Bug bounty program for Twilio",
       "url": "https://hackerone.com/twilio",
-      "big_question": "What are the common auth bypass patterns in communication APIs I can test?",
-      "head_fake": "Break the phone system to learn how it's really built."
+      "big_question": "Can you find a vulnerability in a major comms platform?",
+      "head_fake": "Break the phone, get the cash."
     },
     {
       "type": "floater",
-      "title": "The 20% Rule for Code Review",
-      "description": "Spend 80% of your review time on the last 20% of the diff where logic errors hide",
-      "url": "https://example.com/20-percent-rule",
-      "big_question": "Am I rubber-stamping code or actually hunting for edge cases?",
-      "head_fake": "The bug is always in the part you skimmed."
+      "title": "Coffee Break",
+      "description": "Take 5 minutes to stretch and hydrate",
+      "url": "https://example.com/coffee",
+      "big_question": "Are you coding or just staring at the screen?",
+      "head_fake": "Your brain needs fuel."
     },
     {
       "type": "floater",
-      "title": "Read the Docs, Not the Blog",
-      "description": "Official documentation is the source of truth; blogs are often outdated or wrong",
-      "url": "https://example.com/read-the-docs",
-      "big_question": "Am I solving a problem that was already solved in the v2.0 release notes?",
-      "head_fake": "Stack Overflow is a hint, not the answer."
+      "title": "Code Review",
+      "description": "Review a pull request from a teammate",
+      "url": "https://github.com/pulls",
+      "big_question": "Is your code readable by others?",
+      "head_fake": "Write code for humans, not just compilers."
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T14:33:30.455703+00:00",
+  "fetched_at": "2026-12-15T11:23:34.937290+00:00",
   "bug_bounties": [
     {
       "title": "Omarchy",
@@ -22,12 +22,6 @@
     {
       "title": "Agoda Public",
       "url": "https://hackerone.com/agoda-public",
-      "bounty": "Bounty offered",
-      "source": "HackerOne"
-    },
-    {
-      "title": "Coupang Taiwan",
-      "url": "https://hackerone.com/coupang_tw",
       "bounty": "Bounty offered",
       "source": "HackerOne"
     },
@@ -596,12 +590,6 @@
       "source": "HackerOne"
     },
     {
-      "title": "Freshworks ",
-      "url": "https://hackerone.com/freshworks",
-      "bounty": "Bounty offered",
-      "source": "HackerOne"
-    },
-    {
       "title": "Judge.me ",
       "url": "https://hackerone.com/judgeme",
       "bounty": "Bounty offered",
@@ -1036,6 +1024,12 @@
     {
       "title": "Quora",
       "url": "https://hackerone.com/quora",
+      "bounty": "Bounty offered",
+      "source": "HackerOne"
+    },
+    {
+      "title": "Brave Software",
+      "url": "https://hackerone.com/brave",
       "bounty": "Bounty offered",
       "source": "HackerOne"
     },
@@ -3176,12 +3170,6 @@
       "source": "Intigriti"
     },
     {
-      "title": "Cloudways by DigitalOcean",
-      "url": "https://www.intigriti.com/programs/digitalocean/cloudways/detail",
-      "bounty": "$4,000",
-      "source": "Intigriti"
-    },
-    {
       "title": "Coke One North America",
       "url": "https://www.intigriti.com/programs/tccc/cokeonenorthamerica/detail",
       "bounty": "Bounty offered",
@@ -3242,12 +3230,6 @@
       "source": "Intigriti"
     },
     {
-      "title": "DigitalOcean",
-      "url": "https://www.intigriti.com/programs/digitalocean/digitalocean/detail",
-      "bounty": "$10,000",
-      "source": "Intigriti"
-    },
-    {
       "title": "Donorbox Vulnerability Disclosure Project",
       "url": "https://www.intigriti.com/programs/donorbox/donorboxvdp/detail",
       "bounty": "Bounty offered",
@@ -3305,12 +3287,6 @@
       "title": "Exoscale Bug Bounty",
       "url": "https://www.intigriti.com/programs/exoscale/excoscalebugbounty/detail",
       "bounty": "\u20ac5,000",
-      "source": "Intigriti"
-    },
-    {
-      "title": "Fing Bug Bounty Program",
-      "url": "https://www.intigriti.com/programs/lansweeper/fing/detail",
-      "bounty": "\u20ac3,500",
       "source": "Intigriti"
     },
     {
@@ -3425,6 +3401,12 @@
       "title": "KiloCode Vulnerability Disclosure Program",
       "url": "https://www.intigriti.com/programs/anacondainc/kilocodevulnerabilitydisclosureprogram/detail",
       "bounty": "Bounty offered",
+      "source": "Intigriti"
+    },
+    {
+      "title": "Kinepolis Group",
+      "url": "https://www.intigriti.com/programs/kinepolis/website/detail",
+      "bounty": "\u20ac5,000",
       "source": "Intigriti"
     },
     {
@@ -3644,12 +3626,6 @@
       "source": "Intigriti"
     },
     {
-      "title": "Salto Home Solutions",
-      "url": "https://www.intigriti.com/programs/saltosystems/saltohomesolutions/detail",
-      "bounty": "\u20ac2,000",
-      "source": "Intigriti"
-    },
-    {
       "title": "Salto Vulnerability Disclosure ",
       "url": "https://www.intigriti.com/programs/saltosystems/saltovulnerabilitydisclosure/detail",
       "bounty": "Bounty offered",
@@ -3755,12 +3731,6 @@
       "title": "Trouw",
       "url": "https://www.intigriti.com/programs/dpgm/trouw/detail",
       "bounty": "\u20ac2,200",
-      "source": "Intigriti"
-    },
-    {
-      "title": "TrueLayer",
-      "url": "https://www.intigriti.com/programs/truelayer/truelayer/detail",
-      "bounty": "\u20ac6,000",
       "source": "Intigriti"
     },
     {

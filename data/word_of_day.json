@@ -1,12 +1,10 @@
 {
-  "fetched_at": "2026-12-15T04:39:00.982033+00:00",
+  "fetched_at": "2026-12-15T11:23:34.768633+00:00",
   "word_of_day": {
-    "word": "kinetic",
-    "phonetic": "/k\u026a\u02c8n\u025bt\u026ak/",
+    "word": "perspicuous",
     "part_of_speech": "adjective",
-    "definition": "Relating to motion",
-    "example": "",
-    "date": "December 15, 2026",
-    "source_url": "https://www.merriam-webster.com/dictionary/kinetic"
+    "definition": "Clearly expressed and easily understood.",
+    "example": "Her perspicuous explanation made the complex topic accessible to everyone.",
+    "date": "December 15, 2026"
   }
 }

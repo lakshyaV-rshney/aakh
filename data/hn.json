@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-15T04:38:55.022178+00:00",
+  "fetched_at": "2026-12-15T11:23:35.551844+00:00",
   "stories": [
     {
-      "title": "Ask HN: How do you deal with AI anxiety?",
-      "url": "https://news.ycombinator.com/item?id=50890747",
-      "summary": "The last couple of years have been exhausting for me as I&#x27;ve been split between trying to convince myself that a big part of the AI hype is partly manufactured (a lot of astroturfing, lying by omission etc), since the investments are too big to fail and there&#x27;s a lot of incentive to farm i",
-      "published": "2026-12-14T14:50:12Z",
+      "title": "I got hacked and now treat local security with more care",
+      "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+      "summary": "",
+      "published": "2026-12-14T19:14:50Z",
       "source": "Hacker News"
     },
     {
@@ -16,17 +16,10 @@
       "source": "Hacker News"
     },
     {
-      "title": "I got hacked and now treat local security with more care",
-      "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "url": "https://twitter.com/paulg/status/2132515722815316160",
       "summary": "",
-      "published": "2026-12-14T19:14:50Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Show HN: Grad \u2013 open-source post-training stack for developers",
-      "url": "https://github.com/gradiated/grad",
-      "summary": "for the last six months we&#x27;ve been training small open-weight models on anonymized llm traces from production environments, and they&#x27;ve been beating astra and fable on most narrowly scoped tasks we worked with.<p>we&#x27;d already been reviewing traces every week for the last 2 years to im",
-      "published": "2026-12-14T17:25:06Z",
+      "published": "2026-12-14T18:25:33Z",
       "source": "Hacker News"
     },
     {
@@ -34,13 +27,6 @@
       "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
       "summary": "<a href=\"https:&#x2F;&#x2F;www.politico.com&#x2F;news&#x2F;2026&#x2F;12&#x2F;09&#x2F;nih-bhattacharya-havana-syndrome-cia-intelligence-01203176\" rel=\"nofollow\">https:&#x2F;&#x2F;www.politico.com&#x2F;news&#x2F;2026&#x2F;12&#x2F;09&#x2F;nih-bhattacharya-ha...</a><p><a href=\"https:&#x2F;&#x2F;www.thec",
       "published": "2026-12-14T16:41:25Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
-      "url": "https://twitter.com/paulg/status/2132515722815316160",
-      "summary": "",
-      "published": "2026-12-14T18:25:33Z",
       "source": "Hacker News"
     },
     {
@@ -62,6 +48,20 @@
       "url": "https://nu-mcp.nubank.com.br/?lang=en",
       "summary": "",
       "published": "2026-12-15T01:24:02Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: Grad \u2013 open-source post-training stack for developers",
+      "url": "https://github.com/gradiated/grad",
+      "summary": "for the last six months we&#x27;ve been training small open-weight models on anonymized llm traces from production environments, and they&#x27;ve been beating astra and fable on most narrowly scoped tasks we worked with.<p>we&#x27;d already been reviewing traces every week for the last 2 years to im",
+      "published": "2026-12-14T17:25:06Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: How do you deal with AI anxiety?",
+      "url": "https://news.ycombinator.com/item?id=50890747",
+      "summary": "The last couple of years have been exhausting for me as I&#x27;ve been split between trying to convince myself that a big part of the AI hype is partly manufactured (a lot of astroturfing, lying by omission etc), since the investments are too big to fail and there&#x27;s a lot of incentive to farm i",
+      "published": "2026-12-14T14:50:12Z",
       "source": "Hacker News"
     },
     {
@@ -153,13 +153,6 @@
       "url": "https://github.com/rokartur/rscode",
       "summary": "",
       "published": "2026-12-13T04:45:00Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
-      "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
-      "summary": "",
-      "published": "2026-12-13T01:05:38Z",
       "source": "Hacker News"
     }
   ]
