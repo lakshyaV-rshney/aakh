@@ -3,11 +3,17 @@ name: Nightly Refresh
 on:
   workflow_dispatch:
   schedule:
-    - cron: '10 0 * * *'
+    # 22:37 UTC = 04:07 AM IST — off-peak minute ahead of the 00:00 UTC runner spike
+    - cron: '37 22 * * *'
+
+concurrency:
+  group: nightly-refresh
+  cancel-in-progress: false
 
 jobs:
   refresh:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -15,7 +21,7 @@ jobs:
           python-version: "3.11"
           cache: 'pip'
       - name: Install dependencies
-        run: pip install -r requirements.txt
+        run: pip install --disable-pip-version-check -r requirements.txt
       - name: Fetch data concurrently
         env:
           GITHUB_TOKEN: ${{ secrets.GH_TOKEN }}
@@ -31,7 +37,7 @@ jobs:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
         run: python scripts/rank_hot_topics.py
       - name: Ensure ffmpeg is installed
-        run: command -v ffmpeg >/dev/null || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+        run: command -v ffmpeg >/dev/null || (sudo apt-get update && sudo apt-get install -y --no-install-recommends ffmpeg)
       - name: Build Dashboard & Audio
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -48,7 +54,6 @@ jobs:
           git config user.email "aakh-bot@users.noreply.github.com"
           git add data/
           git add -f docs/data/ docs/audio/ docs/sitemap.xml
-          git diff --cached --quiet || git commit -m "chore: nightly refresh $(date -u +'%Y-%m-%d')"
-          git push
+          git diff --cached --quiet || (git commit -m "chore: nightly refresh $(date -u +'%Y-%m-%d')" && git pull --rebase --autostash origin main && git push)
       - run: echo "::error::Nightly refresh failed"
         if: failure()

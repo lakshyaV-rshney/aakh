@@ -60,7 +60,7 @@ A self-updating morning developer dashboard and installable PWA / Android WebAPK
 ## Architecture & Workflow
 
 ```text
-GitHub Actions (cron: 00:10 UTC) + Pip Caching
+GitHub Actions (cron: 22:37 UTC / 04:07 IST) + Pip Caching
 |
 |- fetch_github_trending.py     & \
 |- fetch_competitions.py        & | (Concurrent
@@ -83,7 +83,7 @@ Each script isolates failures and corrupt JSON independently so one degraded ups
 ```text
 aakh/
 ├── .github/workflows/
-│   └── nightly-refresh.yml           # Scheduled 00:10 UTC automation pipeline
+│   └── nightly-refresh.yml           # Scheduled 22:37 UTC automation pipeline
 ├── config/
 │   └── sources.yaml                  # Feed filters, voice presets, and rollover rules
 ├── data/                             # Raw JSON caches and 7-day rolling repo history
@@ -133,16 +133,16 @@ aakh/
 
 | Layer        | Tool |
 |--------------|------|
-| Scheduling   | GitHub Actions (`cron: 10 0 * * *`) |
+| Scheduling   | GitHub Actions (`cron: 37 22 * * *`) |
 | Hosting      | GitHub Pages |
-| Mobile App   | Android Trusted Web Activity APK ([docs/downloads/Aakh.apk](docs/downloads/Aakh.apk)) + PWA Manifest |
-| Repo Data    | GitHub REST API |
+| Mobile App   | Chrome WebAPK ([docs/downloads/Aakh.apk](docs/downloads/Aakh.apk)) + PWA Manifest |
+| Repo Data    | GitHub REST API (threaded language search) |
 | Competitions | Devpost JSON API, Devfolio API, MLH (Inertia JSON + auto season year) |
 | Bug Bounties | `arkadiyt/bounty-targets-data` |
 | News         | Algolia HN API, Official HN Firebase API, HNRSS fallback |
 | Vocabulary   | Free Dictionary API |
 | LLM Ranking  | Groq API (runtime REST model discovery) |
-| TTS Audio    | Gemini TTS (`-14 LUFS` `ffmpeg`) + sequential `edge-tts` fallback |
+| TTS Audio    | Concurrent Gemini TTS (`-14 LUFS` `ffmpeg`) + `edge-tts` fallback |
 | Icons        | Custom inline SVG & multi-resolution PWA/favicon suite |
 | Frontend     | HTML, CSS, vanilla JS — zero framework dependencies |
 | Storage      | Flat JSON committed to repository |

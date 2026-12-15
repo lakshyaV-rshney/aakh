@@ -13,6 +13,7 @@ import os
 import shutil
 import subprocess
 import tempfile
+import threading
 import time
 import wave
 from pathlib import Path
@@ -154,24 +155,58 @@ def _discover_tts_model(client: Any, current_model: str) -> Optional[str]:
         return None
 
 
+class GeminiKeyPool:
+    """Thread-safe key & model pool so dead/exhausted keys are skipped across concurrent voices."""
+
+    def __init__(self, clients: List[Tuple[str, Any]], initial_model: str) -> None:
+        self.clients = clients
+        self._model = initial_model
+        self._bad_keys: set[str] = set()
+        self._lock = threading.Lock()
+
+    def get_model(self) -> str:
+        with self._lock:
+            return self._model
+
+    def set_model(self, model: str) -> None:
+        with self._lock:
+            self._model = model
+
+    def mark_bad(self, key_name: str) -> None:
+        with self._lock:
+            self._bad_keys.add(key_name)
+
+    def has_other_active_keys(self, key_name: str) -> bool:
+        with self._lock:
+            return any(k != key_name and k not in self._bad_keys for k, _ in self.clients)
+
+    def rotated_clients(self, start_idx: int) -> List[Tuple[str, Any]]:
+        with self._lock:
+            n = len(self.clients)
+            if n == 0:
+                return []
+            offset = start_idx % n
+            ordered = self.clients[offset:] + self.clients[:offset]
+            return [(k, c) for k, c in ordered if k not in self._bad_keys]
+
+
 def synthesize_gemini_to_wav(
     script: str,
     voice_cfg: dict,
     out_wav: Path,
-    clients: List[Tuple[str, Any]],
+    pool: GeminiKeyPool,
     types_mod: Any,
-    model_state: Dict[str, str],
+    voice_idx: int = 0,
 ) -> bool:
     """Synthesize briefing via Gemini TTS with quota/error rotation across project keys."""
     gemini_voice = voice_cfg.get("gemini_voice", "Kore")
     directive = voice_cfg.get("gemini_directive", DEFAULT_DIRECTIVE)
     prompt = f"{directive}\n\n{script}"
 
-    while clients:
-        key_name, client = clients[0]
+    for key_name, client in pool.rotated_clients(voice_idx):
         last_err = None
-        for attempt in range(3):
-            model = model_state["model"]
+        for attempt in range(2):
+            model = pool.get_model()
             try:
                 resp = client.models.generate_content(
                     model=model,
@@ -203,29 +238,32 @@ def synthesize_gemini_to_wav(
                 low = msg.lower()
                 if "api_key_invalid" in low or "permission_denied" in low or "403" in msg or "401" in msg:
                     print(f"    [Gemini Auth] {key_name} rejected ({type(exc).__name__}); dropping key.")
-                    clients.pop(0)
+                    pool.mark_bad(key_name)
                     break
                 if ("404" in msg or "not_found" in low) and "model" in low:
                     alt = _discover_tts_model(client, model)
                     if alt:
                         print(f"    [Gemini Model] '{model}' unavailable; migrating to '{alt}'.")
-                        model_state["model"] = alt
+                        pool.set_model(alt)
                         continue
                 if "429" in msg or "resource_exhausted" in low or "quota" in low:
-                    if "perday" in low or "per_day" in low or "generaterequestsperday" in low or attempt == 2:
-                        print(f"    [Gemini Quota] {key_name} exhausted; rotating key.")
-                        clients.pop(0)
+                    is_daily = "perday" in low or "per_day" in low or "generaterequestsperday" in low
+                    if is_daily:
+                        print(f"    [Gemini Quota] {key_name} daily quota exhausted; dropping key.")
+                        pool.mark_bad(key_name)
                         break
-                    wait_sec = 4.0 * (attempt + 1)
-                    print(f"    [Gemini RPM] Retry {attempt + 1}/3 on {key_name} in {wait_sec:.0f}s")
+                    if attempt == 1:
+                        print(f"    [Gemini Quota] {key_name} rate-limited; rotating key.")
+                        break
+                    wait_sec = 2.0 if pool.has_other_active_keys(key_name) else 4.0
+                    print(f"    [Gemini RPM] Retry {attempt + 1}/2 on {key_name} in {wait_sec:.0f}s")
                     time.sleep(wait_sec)
                 else:
-                    wait_sec = 2.5 * (attempt + 1)
-                    print(f"    [Gemini Retry] {attempt + 1}/3 on {key_name} ({type(exc).__name__})")
-                    time.sleep(wait_sec)
-        else:
-            print(f"    [Gemini] Dropping {key_name} after retries ({last_err}).")
-            clients.pop(0)
+                    if attempt == 1:
+                        print(f"    [Gemini] Skipping {key_name} after retries ({last_err}).")
+                        break
+                    print(f"    [Gemini Retry] {attempt + 1}/2 on {key_name} ({type(exc).__name__})")
+                    time.sleep(1.5)
 
     return False
 
@@ -243,7 +281,7 @@ async def synthesize_edge_to_mp3(script: str, voice_id: str, out_mp3: Path) -> b
                 return True
         except Exception as exc:
             last_err = exc
-            await asyncio.sleep(1.5 * (attempt + 1))
+            await asyncio.sleep(1.0 * (attempt + 1))
     print(f"  ! [edge-tts failed] voice={voice_id}: {last_err}")
     return False
 
@@ -275,11 +313,11 @@ async def generate_all(
     rpm_delay: float,
     ffmpeg_bin: Optional[str],
 ) -> None:
-    """Generate all configured voice tracks using Gemini first, then Edge-TTS fallback."""
+    """Generate all configured voice tracks concurrently using Gemini first, then Edge-TTS fallback."""
     AUDIO_DIR.mkdir(parents=True, exist_ok=True)
     clients: List[Tuple[str, Any]] = []
     types_mod = None
-    model_state = {"model": os.environ.get("GEMINI_TTS_MODEL") or gemini_model or DEFAULT_GEMINI_MODEL}
+    initial_model = os.environ.get("GEMINI_TTS_MODEL") or gemini_model or DEFAULT_GEMINI_MODEL
 
     if tts_engine in ("auto", "gemini"):
         key_entries = load_gemini_keys()
@@ -295,7 +333,7 @@ async def generate_all(
                 types_mod = types
                 print(
                     f"  -> Gemini TTS pool: {len(clients)} key(s) "
-                    f"({', '.join(k for k, _ in clients)}), model={model_state['model']}"
+                    f"({', '.join(k for k, _ in clients)}), model={initial_model}"
                 )
             except ImportError as exc:
                 print(f"  -> google-genai unavailable ({exc}); falling back to edge-tts.")
@@ -304,42 +342,52 @@ async def generate_all(
         else:
             print("  -> No GEMINI_API_KEY configured; falling back to edge-tts.")
 
-    fallback_voices: List[dict] = []
+    pool = GeminiKeyPool(clients, initial_model)
+    max_gemini_workers = min(len(voices), max(1, len(clients)))
+
+    async def _run_gemini_voice(idx: int, v: dict, tmp_dir: Path, sem: asyncio.Semaphore) -> Optional[dict]:
+        out_mp3 = AUDIO_DIR / v["file"]
+        raw_wav = tmp_dir / f"{out_mp3.stem}.raw.wav"
+        async with sem:
+            ok = await asyncio.to_thread(synthesize_gemini_to_wav, script, v, raw_wav, pool, types_mod, idx)
+            if ok and max_gemini_workers == 1 and idx < len(voices) - 1 and rpm_delay > 0:
+                await asyncio.sleep(rpm_delay)
+        if ok and ffmpeg_bin:
+            await asyncio.to_thread(master_to_mp3, raw_wav, out_mp3, ffmpeg_bin)
+            print(f"  ok [gemini:-14LUFS] {v['file']} ({v.get('gemini_voice', 'Kore')})")
+            return None
+        print(f"  ! [fallback->edge] Gemini unavailable for {v['file']}; queueing edge-tts.")
+        return v
+
+    async def _run_edge_voice(v_cfg: dict, tmp_dir: Path) -> None:
+        out_mp3 = AUDIO_DIR / v_cfg["file"]
+        raw_mp3 = tmp_dir / f"{out_mp3.stem}.edge.mp3"
+        ok = await synthesize_edge_to_mp3(script, v_cfg["voice"], raw_mp3)
+        if not ok:
+            print(f"  ! [kept previous] {v_cfg['file']} skipped so nightly data commit proceeds.")
+            return
+        if ffmpeg_bin:
+            await asyncio.to_thread(master_to_mp3, raw_mp3, out_mp3, ffmpeg_bin)
+            tag = "edge:-14LUFS"
+        else:
+            shutil.copy2(raw_mp3, out_mp3)
+            tag = "edge:raw"
+        print(f"  ok [{tag}] {v_cfg['file']} ({v_cfg['voice']})")
 
     with tempfile.TemporaryDirectory() as tmp_dir_str:
         tmp_dir = Path(tmp_dir_str)
 
-        for idx, v in enumerate(voices):
-            out_mp3 = AUDIO_DIR / v["file"]
-            if clients and tts_engine in ("auto", "gemini"):
-                raw_wav = tmp_dir / f"{out_mp3.stem}.raw.wav"
-                ok = synthesize_gemini_to_wav(script, v, raw_wav, clients, types_mod, model_state)
-                if ok and ffmpeg_bin:
-                    master_to_mp3(raw_wav, out_mp3, ffmpeg_bin)
-                    print(f"  ok [gemini:-14LUFS] {v['file']} ({v.get('gemini_voice', 'Kore')})")
-                    if idx < len(voices) - 1 and rpm_delay > 0:
-                        time.sleep(rpm_delay)
-                    continue
-                print(f"  ! [fallback->edge] Gemini unavailable for {v['file']}; queueing edge-tts.")
-            fallback_voices.append(v)
+        if clients and tts_engine in ("auto", "gemini"):
+            sem = asyncio.Semaphore(max_gemini_workers)
+            results = await asyncio.gather(
+                *(_run_gemini_voice(idx, v, tmp_dir, sem) for idx, v in enumerate(voices))
+            )
+            fallback_voices = [v for v in results if v is not None]
+        else:
+            fallback_voices = list(voices)
 
         if fallback_voices:
-            for idx, v_cfg in enumerate(fallback_voices):
-                out_mp3 = AUDIO_DIR / v_cfg["file"]
-                raw_mp3 = tmp_dir / f"{out_mp3.stem}.edge.mp3"
-                ok = await synthesize_edge_to_mp3(script, v_cfg["voice"], raw_mp3)
-                if not ok:
-                    print(f"  ! [kept previous] {v_cfg['file']} skipped so nightly data commit proceeds.")
-                    continue
-                if ffmpeg_bin:
-                    master_to_mp3(raw_mp3, out_mp3, ffmpeg_bin)
-                    tag = "edge:-14LUFS"
-                else:
-                    shutil.copy2(raw_mp3, out_mp3)
-                    tag = "edge:raw"
-                print(f"  ok [{tag}] {v_cfg['file']} ({v_cfg['voice']})")
-                if idx < len(fallback_voices) - 1:
-                    await asyncio.sleep(1.0)
+            await asyncio.gather(*(_run_edge_voice(v_cfg, tmp_dir) for v_cfg in fallback_voices))
 
 
 def parse_args() -> argparse.Namespace:

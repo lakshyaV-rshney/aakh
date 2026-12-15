@@ -4,9 +4,9 @@ Uses Devpost JSON API + Devfolio JSON API + MLH (Inertia JSON / HTML fallback).
 Automatically resolves MLH season year from the current UTC month and year.
 """
 
+from concurrent.futures import ThreadPoolExecutor
 import json
 import os
-import time
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -189,9 +189,14 @@ def main():
     print(f"  calendar: {quarter_label} -> MLH season {mlh_year}")
 
     all_comps = []
-    all_comps.extend(fetch_devpost());  time.sleep(1)
-    all_comps.extend(fetch_devfolio()); time.sleep(1)
-    all_comps.extend(fetch_mlh(mlh_year))
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        futures = [
+            pool.submit(fetch_devpost),
+            pool.submit(fetch_devfolio),
+            pool.submit(fetch_mlh, mlh_year),
+        ]
+        for fut in futures:
+            all_comps.extend(fut.result())
 
     seen, unique = set(), []
     for c in all_comps:

@@ -3,6 +3,7 @@ fetch_bug_bounties.py
 Scrapes bug bounty programs from arkadiyt/bounty-targets-data datasets.
 """
 
+from concurrent.futures import ThreadPoolExecutor
 import json, os
 from datetime import datetime, timezone
 import requests
@@ -67,9 +68,9 @@ def fetch_intigriti():
 
 def main():
     all_bounties = []
-    all_bounties.extend(fetch_hackerone())
-    all_bounties.extend(fetch_bugcrowd())
-    all_bounties.extend(fetch_intigriti())
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        for batch in pool.map(lambda fn: fn(), (fetch_hackerone, fetch_bugcrowd, fetch_intigriti)):
+            all_bounties.extend(batch)
 
     seen, unique = set(), []
     for b in all_bounties:

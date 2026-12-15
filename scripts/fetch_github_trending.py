@@ -12,6 +12,7 @@ that just shipped something big.
 Writes → data/repos.json
 """
 
+from concurrent.futures import ThreadPoolExecutor
 import os
 import json
 import time
@@ -88,32 +89,35 @@ def main():
         datetime.now(timezone.utc) - timedelta(days=3)
     ).strftime("%Y-%m-%d")
 
-    all_repos = []
-    seen = set()
-
-    for lang in languages:
+    def _fetch_lang(lang: str) -> list[dict]:
         print(f"  -> {lang}...")
+        found: list[dict] = []
+        delay = 0.0 if token else 0.5
         try:
-            # Pass 1: new repos gaining traction
             q1 = f"language:{lang} created:>{since_date} stars:>={min_stars}"
             for item in search(q1, per_language, token):
-                if item["full_name"] not in seen:
-                    seen.add(item["full_name"])
-                    all_repos.append(normalise(item, lang))
+                found.append(normalise(item, lang))
+            if delay:
+                time.sleep(delay)
 
-            time.sleep(0.5)
-
-            # Pass 2: active established repos (pushed recently, higher star floor)
             q2 = f"language:{lang} pushed:>{pushed_date} stars:>=500"
             for item in search(q2, per_language, token):
-                if item["full_name"] not in seen:
-                    seen.add(item["full_name"])
-                    all_repos.append(normalise(item, lang))
-
-            time.sleep(0.5)
-
+                found.append(normalise(item, lang))
+            if delay:
+                time.sleep(delay)
         except Exception as e:
             print(f"  x failed for {lang}: {e}")
+        return found
+
+    all_repos = []
+    seen = set()
+    max_workers = 4 if token else 1
+    with ThreadPoolExecutor(max_workers=max_workers) as pool:
+        for batch in pool.map(_fetch_lang, languages):
+            for repo in batch:
+                if repo["name"] not in seen:
+                    seen.add(repo["name"])
+                    all_repos.append(repo)
 
     # Sort by stars descending
     all_repos.sort(key=lambda r: r["stars"], reverse=True)
