@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T08:07:53.850243+00:00",
+  "fetched_at": "2026-12-16T11:49:10.293683+00:00",
   "stories": [
     {
       "title": "Researcher releases iOS zero-day after no response from Apple",
@@ -16,13 +16,6 @@
       "source": "Hacker News"
     },
     {
-      "title": "Go Contributions in the LLM Era",
-      "url": "https://go.dev/blog/llm-era",
-      "summary": "",
-      "published": "2026-12-15T14:53:47Z",
-      "source": "Hacker News"
-    },
-    {
       "title": "Gemini Decision 2",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
       "summary": "<a href=\"https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;evaluations&#x2F;artificial-analysis-decision-index\" rel=\"nofollow\">https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;evaluations&#x2F;artificial-analysi...</a>",
@@ -30,24 +23,17 @@
       "source": "Hacker News"
     },
     {
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "summary": "",
+      "published": "2026-12-15T14:53:47Z",
+      "source": "Hacker News"
+    },
+    {
       "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
       "url": "https://www.health100.com/phr_privacy_policy",
       "summary": "",
       "published": "2026-12-15T20:48:44Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Ask HN: Are you using your co-workers vibecoded tools?",
-      "url": "https://news.ycombinator.com/item?id=50908326",
-      "summary": "I&#x27;m probably not alone in sitting through lots of demos of vibecoded internal tools<p>Things to automate certain repetitive workflows, etc... and every demo ends like &quot;here&#x27;s where you can download it&quot;<p>But something I&#x27;ve noticed is that it seems like everyone is making too",
-      "published": "2026-12-15T18:02:09Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "url": "https://jo3-l.dev/posts/chonky-sdk/",
-      "summary": "",
-      "published": "2026-12-15T16:19:24Z",
       "source": "Hacker News"
     },
     {
@@ -65,10 +51,10 @@
       "source": "Hacker News"
     },
     {
-      "title": "Show HN: AMDA \u2013 Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
-      "url": "https://github.com/cleett/amda",
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
       "summary": "",
-      "published": "2026-12-15T15:21:50Z",
+      "published": "2026-12-15T16:19:24Z",
       "source": "Hacker News"
     },
     {
@@ -79,10 +65,45 @@
       "source": "Hacker News"
     },
     {
+      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "summary": "",
+      "published": "2026-12-16T11:02:32Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+      "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+      "summary": "",
+      "published": "2026-12-16T09:15:56Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: LocalGPT \u2013 a ChatGPT-style iOS/Android app for your own LLM server",
+      "url": "https://github.com/yazinsai/localgpt",
+      "summary": "",
+      "published": "2026-12-16T04:35:52Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: Is the mood tense?",
+      "url": "https://news.ycombinator.com/item?id=50914832",
+      "summary": "Hello Hackernews,<p>I know this is probably a very vague question but I just want to make sure I am not the only one who feels like this since the proliferation of AI, that software development in general has shifted from fairly relaxed to rather tense.<p>I have feel the change across many open sour",
+      "published": "2026-12-16T04:20:38Z",
+      "source": "Hacker News"
+    },
+    {
       "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
       "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
       "summary": "",
       "published": "2026-12-16T01:02:34Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+      "url": "https://news.ycombinator.com/item?id=50908326",
+      "summary": "I&#x27;m probably not alone in sitting through lots of demos of vibecoded internal tools<p>Things to automate certain repetitive workflows, etc... and every demo ends like &quot;here&#x27;s where you can download it&quot;<p>But something I&#x27;ve noticed is that it seems like everyone is making too",
+      "published": "2026-12-15T18:02:09Z",
       "source": "Hacker News"
     },
     {
@@ -118,6 +139,13 @@
       "url": "https://news.ycombinator.com/item?id=50906074",
       "summary": "I&#x27;m a junior dev, and my productivity has gone crazy with new AI developments, but it&#x27;s also just expected growth. How do I make sure I&#x27;m not just a human proxy for my agents and can actually learn and grow the correct skills I need to stay in this field or just become smarter in gene",
       "published": "2026-12-15T15:26:14Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: AMDA \u2013 Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+      "url": "https://github.com/cleett/amda",
+      "summary": "",
+      "published": "2026-12-15T15:21:50Z",
       "source": "Hacker News"
     },
     {
@@ -195,27 +223,6 @@
       "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
       "summary": "",
       "published": "2026-12-14T16:01:18Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Ask HN: How do you deal with AI anxiety?",
-      "url": "https://news.ycombinator.com/item?id=50890747",
-      "summary": "The last couple of years have been exhausting for me as I&#x27;ve been split between trying to convince myself that a big part of the AI hype is partly manufactured (a lot of astroturfing, lying by omission etc), since the investments are too big to fail and there&#x27;s a lot of incentive to farm i",
-      "published": "2026-12-14T14:50:12Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Show HN: TabRetake \u2013 Re-record app demos from JSON using Playwright and FFmpeg",
-      "url": "https://github.com/gnawbit/tabretake",
-      "summary": "TabRetake: edit a few lines of JSON, or tell Codex or Claude Code in one sentence, and it will automatically re-record a web app demo the way you asked. Whenever the web app I maintain gets an update, I have to re-record the demo materials all over again, and it often takes an afternoon to get it do",
-      "published": "2026-12-14T14:10:09Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Rails-formal: TLA+ models of concurrent designs in Ruby on Rails",
-      "url": "https://github.com/rafaelfranca/rails-formal",
-      "summary": "",
-      "published": "2026-12-14T14:00:42Z",
       "source": "Hacker News"
     }
   ]

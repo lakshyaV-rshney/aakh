@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T08:07:53.160606+00:00",
+  "fetched_at": "2026-12-16T11:49:09.610303+00:00",
   "mlh_season_year": 2027,
   "season_quarter": "Q4 2026",
   "competitions": [
@@ -18,16 +18,16 @@
       "source": "Devpost"
     },
     {
-      "title": "Dev Winter of Creativity",
-      "url": "https://devwoc.devpost.com/",
-      "deadline": "Dec 02 - 17, 2026",
+      "title": "Creators AI Winter Challenge ",
+      "url": "https://creators-ai-winter-challenge.devpost.com/",
+      "deadline": "Nov 19 - Dec 17, 2026",
       "prize": "$0",
       "source": "Devpost"
     },
     {
-      "title": "Creators AI Winter Challenge ",
-      "url": "https://creators-ai-winter-challenge.devpost.com/",
-      "deadline": "Nov 19 - Dec 17, 2026",
+      "title": "Dev Winter of Creativity",
+      "url": "https://devwoc.devpost.com/",
+      "deadline": "Dec 02 - 17, 2026",
       "prize": "$0",
       "source": "Devpost"
     },
@@ -46,17 +46,17 @@
       "source": "Devpost"
     },
     {
-      "title": "AI Agents for Founders Challenge \u2014 HETIC 2026",
-      "url": "https://ai-agents-founders-hetic-26.devpost.com/",
-      "deadline": "Nov 04 - Dec 18, 2026",
-      "prize": "\u20ac1,000",
-      "source": "Devpost"
-    },
-    {
       "title": "Hack4Service: AcessHack",
       "url": "https://hack4service-neurohack.devpost.com/",
       "deadline": "Dec 07 - 18, 2026",
       "prize": "$35",
+      "source": "Devpost"
+    },
+    {
+      "title": "AI Agents for Founders Challenge \u2014 HETIC 2026",
+      "url": "https://ai-agents-founders-hetic-26.devpost.com/",
+      "deadline": "Nov 04 - Dec 18, 2026",
+      "prize": "\u20ac1,000",
       "source": "Devpost"
     },
     {

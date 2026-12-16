@@ -1,69 +1,69 @@
 {
-  "fetched_at": "2026-12-16T08:08:02.644919+00:00",
+  "fetched_at": "2026-12-16T11:49:18.059557+00:00",
   "hot_topics": [
     {
       "type": "repo",
       "title": "freeCodeCamp/freeCodeCamp",
       "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
       "url": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "big_question": "How can you leverage this massive open-source curriculum to fill specific skill gaps before your next internship interview?",
-      "head_fake": "Stop scrolling, start building. The curriculum is free, your time is not."
+      "big_question": "How can contributing to this massive curriculum help you understand full-stack architecture and open-source contribution workflows?",
+      "head_fake": "The ultimate open-source classroom is waiting for your first PR."
     },
     {
       "type": "repo",
       "title": "EbookFoundation/free-programming-books",
       "description": ":books: Freely available programming books",
       "url": "https://github.com/EbookFoundation/free-programming-books",
-      "big_question": "Which of these 5,000+ free books covers the specific CS theory topic you're struggling with in class right now?",
-      "head_fake": "Your university library is great, but this repo is infinite."
+      "big_question": "Which specific niche in this vast library aligns with your current project goals to accelerate your learning curve?",
+      "head_fake": "Stop paying for textbooks when the best CS resources are free."
     },
     {
       "type": "hn",
       "title": "Go Contributions in the LLM Era",
       "description": "An analysis of how Large Language Models are changing the landscape of Go programming contributions.",
       "url": "https://go.dev/blog/llm-era",
-      "big_question": "Is the rise of LLM-assisted coding changing the fundamental value of learning systems programming languages like Go?",
-      "head_fake": "The language isn't changing, but the way we write it is."
+      "big_question": "Is the rise of LLM-assisted coding shifting the value of manual Go optimization skills for junior developers?",
+      "head_fake": "The Go community is debating if AI is writing the code or just the boilerplate."
     },
     {
       "type": "hn",
       "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "description": "A developer shares their experience with massive binary bloat when integrating AI SDKs into Go applications.",
+      "description": "A developer shares their experience with the significant increase in binary size when integrating major AI SDKs into Go applications.",
       "url": "https://jo3-l.dev/posts/chonky-sdk/",
-      "big_question": "How do you balance the convenience of high-level AI SDKs with the performance constraints of production systems?",
-      "head_fake": "75MB for a hello world? That's a heavy handshake."
+      "big_question": "How do you balance the convenience of high-level AI SDKs with the performance constraints of production Go applications?",
+      "head_fake": "Your Go binary just got 75MB heavier, and you need to know why."
     },
     {
       "type": "competition",
-      "title": "Hack Canada 2027",
-      "description": "One of North America's largest student hackathons, offering prizes, mentorship, and networking opportunities.",
-      "url": "https://hackcanada.org",
-      "big_question": "Are you ready to build a full-stack project in 48 hours, or do you need to start forming your team now?",
-      "head_fake": "The best time to find a team was yesterday. The second best time is right now."
+      "title": "Creators AI Winter Challenge",
+      "description": "A winter-themed hackathon focused on AI creation and innovation.",
+      "url": "https://creators-ai-winter-challenge.devpost.com/",
+      "big_question": "Can you build a novel AI-driven creative tool that stands out in a crowded field of winter-themed submissions?",
+      "head_fake": "Turn your winter break into a portfolio piece with this AI-focused challenge."
     },
     {
       "type": "bugbounty",
-      "title": "DoorDash",
-      "description": "HackerOne bug bounty program for DoorDash, focusing on web and mobile application security.",
-      "url": "https://hackerone.com/doordash",
-      "big_question": "Can you identify a logic flaw in a high-traffic delivery app that automated scanners would miss?",
-      "head_fake": "Order a burger, then try to order it for free. (Legally, of course.)"
+      "title": "Twilio",
+      "description": "Bug bounty program for Twilio, a cloud communications platform.",
+      "url": "https://hackerone.com/twilio",
+      "big_question": "What are the most common API authentication flaws in communication platforms that you can test against?",
+      "head_fake": "Test your security skills against one of the world's biggest communication APIs."
     },
     {
       "type": "floater",
-      "title": "The 20-Minute Rule",
-      "description": "A productivity technique where you commit to working on a task for just 20 minutes before allowing yourself to stop.",
-      "url": "https://en.wikipedia.org/wiki/20-minute_rule",
-      "big_question": "What is the one task you've been avoiding because it feels too big, and what would happen if you just started for 20 minutes?",
-      "head_fake": "You don't need motivation, you need a timer."
+      "title": "The Hidden Cost of AI Dependency",
+      "description": "Exploring the economic and technical risks of relying heavily on AI tools for development workflows.",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "big_question": "Are you building sustainable skills or just creating a dependency on tools that might change or disappear?",
+      "head_fake": "AI was cheap until we couldn't work without it."
     },
     {
       "type": "floater",
-      "title": "Rubber Duck Debugging",
-      "description": "A form of debugging where the programmer attempts to explain the code, line by line, to an inanimate object.",
-      "url": "https://en.wikipedia.org/wiki/Rubber_duck_debugging",
-      "big_question": "When did you last explain your code to a non-technical person (or a duck), and did it reveal a logical error?",
-      "head_fake": "If you can't explain it to a duck, you don't understand it yet."
+      "title": "AI Attack Tools and Tech Debt",
+      "description": "How new AI-powered attack tools are exposing and exploiting technical debt in modern software systems.",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "big_question": "Is your codebase's technical debt now a direct security liability in the age of AI-driven attacks?",
+      "head_fake": "Your tech debt is now a target for AI-powered attackers."
     }
   ]
 }
