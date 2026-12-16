@@ -1,39 +1,144 @@
 {
-  "fetched_at": "2026-12-15T11:23:35.551844+00:00",
+  "fetched_at": "2026-12-16T08:07:53.850243+00:00",
   "stories": [
     {
-      "title": "I got hacked and now treat local security with more care",
-      "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "url": "https://github.com/lostfnm/hotd0g",
       "summary": "",
-      "published": "2026-12-14T19:14:50Z",
+      "published": "2026-12-15T16:03:32Z",
       "source": "Hacker News"
     },
     {
-      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
-      "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
-      "summary": "",
-      "published": "2026-12-14T17:30:31Z",
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "summary": "<a href=\"https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261216004833&#x2F;https:&#x2F;&#x2F;openintelligence.foundation&#x2F;protect-open-models&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261216004833&#x2F;https:&#x2F;&#x2F;openintel...</a>",
+      "published": "2026-12-16T00:36:57Z",
       "source": "Hacker News"
     },
     {
-      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
-      "url": "https://twitter.com/paulg/status/2132515722815316160",
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
       "summary": "",
-      "published": "2026-12-14T18:25:33Z",
+      "published": "2026-12-15T14:53:47Z",
       "source": "Hacker News"
     },
     {
-      "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
-      "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
-      "summary": "<a href=\"https:&#x2F;&#x2F;www.politico.com&#x2F;news&#x2F;2026&#x2F;12&#x2F;09&#x2F;nih-bhattacharya-havana-syndrome-cia-intelligence-01203176\" rel=\"nofollow\">https:&#x2F;&#x2F;www.politico.com&#x2F;news&#x2F;2026&#x2F;12&#x2F;09&#x2F;nih-bhattacharya-ha...</a><p><a href=\"https:&#x2F;&#x2F;www.thec",
-      "published": "2026-12-14T16:41:25Z",
+      "title": "Gemini Decision 2",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "summary": "<a href=\"https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;evaluations&#x2F;artificial-analysis-decision-index\" rel=\"nofollow\">https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;evaluations&#x2F;artificial-analysi...</a>",
+      "published": "2026-12-15T22:07:20Z",
       "source": "Hacker News"
     },
     {
-      "title": "LLM Memory Calculator",
-      "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "url": "https://www.health100.com/phr_privacy_policy",
       "summary": "",
-      "published": "2026-12-14T16:01:18Z",
+      "published": "2026-12-15T20:48:44Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+      "url": "https://news.ycombinator.com/item?id=50908326",
+      "summary": "I&#x27;m probably not alone in sitting through lots of demos of vibecoded internal tools<p>Things to automate certain repetitive workflows, etc... and every demo ends like &quot;here&#x27;s where you can download it&quot;<p>But something I&#x27;ve noticed is that it seems like everyone is making too",
+      "published": "2026-12-15T18:02:09Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "summary": "",
+      "published": "2026-12-15T16:19:24Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "AI was cheap until we couldn't work without it",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "summary": "",
+      "published": "2026-12-15T21:57:34Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "summary": "",
+      "published": "2026-12-16T03:26:39Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: AMDA \u2013 Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+      "url": "https://github.com/cleett/amda",
+      "summary": "",
+      "published": "2026-12-15T15:21:50Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Way faster lossless compression with LLMs",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "summary": "",
+      "published": "2026-12-16T01:42:12Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
+      "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+      "summary": "",
+      "published": "2026-12-16T01:02:34Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Windows testing 2 new sub system NtBasic and TrustedApp",
+      "url": "https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/",
+      "summary": "",
+      "published": "2026-12-15T17:11:48Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Kyber \u2013 An OSS in-database reactivity engine for live queries in Postgres",
+      "url": "https://kybersql.com/whitepaper",
+      "summary": "",
+      "published": "2026-12-15T16:42:00Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Amazon\u2019s email campaign against NYC\u2019s Intro 518, the Delivery Protection Act",
+      "url": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/",
+      "summary": "",
+      "published": "2026-12-15T16:28:08Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+      "url": "https://arxiv.org/abs/2612.19018",
+      "summary": "",
+      "published": "2026-12-15T15:44:26Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: How do I stop getting dumber",
+      "url": "https://news.ycombinator.com/item?id=50906074",
+      "summary": "I&#x27;m a junior dev, and my productivity has gone crazy with new AI developments, but it&#x27;s also just expected growth. How do I make sure I&#x27;m not just a human proxy for my agents and can actually learn and grow the correct skills I need to stay in this field or just become smarter in gene",
+      "published": "2026-12-15T15:26:14Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Beal's Conjecture has been solved by OpenAI [pdf]",
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+      "summary": "",
+      "published": "2026-12-15T15:15:41Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "A Programmable Firewall for Linux",
+      "url": "https://pfw.sh/",
+      "summary": "",
+      "published": "2026-12-15T14:53:59Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "The Xserve Raid Battery Module Has an iBook G3 Battery Inside",
+      "url": "https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/",
+      "summary": "",
+      "published": "2026-12-15T11:12:29Z",
       "source": "Hacker News"
     },
     {
@@ -51,10 +156,45 @@
       "source": "Hacker News"
     },
     {
+      "title": "I got hacked and now treat local security with more care",
+      "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+      "summary": "",
+      "published": "2026-12-14T19:14:50Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "url": "https://twitter.com/paulg/status/2132515722815316160",
+      "summary": "",
+      "published": "2026-12-14T18:25:33Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+      "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+      "summary": "",
+      "published": "2026-12-14T17:30:31Z",
+      "source": "Hacker News"
+    },
+    {
       "title": "Show HN: Grad \u2013 open-source post-training stack for developers",
       "url": "https://github.com/gradiated/grad",
       "summary": "for the last six months we&#x27;ve been training small open-weight models on anonymized llm traces from production environments, and they&#x27;ve been beating astra and fable on most narrowly scoped tasks we worked with.<p>we&#x27;d already been reviewing traces every week for the last 2 years to im",
       "published": "2026-12-14T17:25:06Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+      "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+      "summary": "<a href=\"https:&#x2F;&#x2F;www.politico.com&#x2F;news&#x2F;2026&#x2F;12&#x2F;09&#x2F;nih-bhattacharya-havana-syndrome-cia-intelligence-01203176\" rel=\"nofollow\">https:&#x2F;&#x2F;www.politico.com&#x2F;news&#x2F;2026&#x2F;12&#x2F;09&#x2F;nih-bhattacharya-ha...</a><p><a href=\"https:&#x2F;&#x2F;www.thec",
+      "published": "2026-12-14T16:41:25Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "LLM Memory Calculator",
+      "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+      "summary": "",
+      "published": "2026-12-14T16:01:18Z",
       "source": "Hacker News"
     },
     {
@@ -65,94 +205,17 @@
       "source": "Hacker News"
     },
     {
+      "title": "Show HN: TabRetake \u2013 Re-record app demos from JSON using Playwright and FFmpeg",
+      "url": "https://github.com/gnawbit/tabretake",
+      "summary": "TabRetake: edit a few lines of JSON, or tell Codex or Claude Code in one sentence, and it will automatically re-record a web app demo the way you asked. Whenever the web app I maintain gets an update, I have to re-record the demo materials all over again, and it often takes an afternoon to get it do",
+      "published": "2026-12-14T14:10:09Z",
+      "source": "Hacker News"
+    },
+    {
       "title": "Rails-formal: TLA+ models of concurrent designs in Ruby on Rails",
       "url": "https://github.com/rafaelfranca/rails-formal",
       "summary": "",
       "published": "2026-12-14T14:00:42Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
-      "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
-      "summary": "",
-      "published": "2026-12-14T12:20:10Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
-      "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
-      "summary": "",
-      "published": "2026-12-14T11:52:31Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "How AI is impacting Math 55 at Harvard",
-      "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
-      "summary": "<a href=\"https:&#x2F;&#x2F;archive.is&#x2F;pTXxN\" rel=\"nofollow\">https:&#x2F;&#x2F;archive.is&#x2F;pTXxN</a>",
-      "published": "2026-12-14T06:52:28Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Young viewers are losing interest in AI-made content",
-      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-      "summary": "",
-      "published": "2026-12-14T01:37:28Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "I\u2019m leaving Canonical and planning to support open source software in Namibia",
-      "url": "https://vurt.org/articles/leaving-canonical/",
-      "summary": "",
-      "published": "2026-12-13T23:31:19Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Kaiser nurses set to strike over AI",
-      "url": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/",
-      "summary": "",
-      "published": "2026-12-13T22:58:35Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-      "url": "https://gravitylinux.org/blog/m4-release/",
-      "summary": "",
-      "published": "2026-12-13T19:39:58Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "AI is writing the equivalent of the public internet every 15 days",
-      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-      "summary": "",
-      "published": "2026-12-13T19:06:06Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-      "url": "https://www.air.security/blog-posts/ai-hulud",
-      "summary": "",
-      "published": "2026-12-13T18:47:49Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Rust Needs to Decentralize",
-      "url": "https://jyn.dev/rust-needs-to-decentralize/",
-      "summary": "",
-      "published": "2026-12-13T15:46:35Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "And now we are Rust",
-      "url": "https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089",
-      "summary": "",
-      "published": "2026-12-13T08:27:09Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "RScode: A VSCode Clone in Rust",
-      "url": "https://github.com/rokartur/rscode",
-      "summary": "",
-      "published": "2026-12-13T04:45:00Z",
       "source": "Hacker News"
     }
   ]

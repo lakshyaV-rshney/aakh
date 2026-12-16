@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15T11:23:34.937290+00:00",
+  "fetched_at": "2026-12-16T08:07:53.309142+00:00",
   "bug_bounties": [
     {
       "title": "Omarchy",
@@ -806,12 +806,6 @@
       "source": "HackerOne"
     },
     {
-      "title": "Matomo",
-      "url": "https://hackerone.com/matomo",
-      "bounty": "Bounty offered",
-      "source": "HackerOne"
-    },
-    {
       "title": "Logitech",
       "url": "https://hackerone.com/logitech",
       "bounty": "Bounty offered",
@@ -1589,6 +1583,12 @@
       "title": "Canva",
       "url": "https://bugcrowd.com/engagements/canva",
       "bounty": "$15,000",
+      "source": "Bugcrowd"
+    },
+    {
+      "title": "Capable for Confluence Managed Bug Bounty Engagement",
+      "url": "https://bugcrowd.com/engagements/capableforconfluence-market",
+      "bounty": "$1,500",
       "source": "Bugcrowd"
     },
     {
@@ -3668,12 +3668,6 @@
       "source": "Intigriti"
     },
     {
-      "title": "Sqills",
-      "url": "https://www.intigriti.com/programs/sqills/sqillscorporatewebsite/detail",
-      "bounty": "\u20ac2,500",
-      "source": "Intigriti"
-    },
-    {
       "title": "Storebrand Responsible Disclosure",
       "url": "https://www.intigriti.com/programs/spp-storebrand/storebrand-rd/detail",
       "bounty": "Bounty offered",
@@ -3767,12 +3761,6 @@
       "title": "Universit\u00e4tsspital Z\u00fcrich VDP",
       "url": "https://www.intigriti.com/programs/universitatsspitalzurich/usz-vdp/detail",
       "bounty": "Bounty offered",
-      "source": "Intigriti"
-    },
-    {
-      "title": "Uphold",
-      "url": "https://www.intigriti.com/programs/Uphold/upholdcom/detail",
-      "bounty": "\u20ac6,000",
       "source": "Intigriti"
     },
     {
