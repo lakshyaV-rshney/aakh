@@ -1,26 +1,12 @@
 {
-  "fetched_at": "2026-12-16T11:49:09.610303+00:00",
+  "fetched_at": "2026-12-17T06:06:43.883415+00:00",
   "mlh_season_year": 2027,
   "season_quarter": "Q4 2026",
   "competitions": [
     {
-      "title": "Meltdown Hacks",
-      "url": "https://meltdown-hacks.devpost.com/",
-      "deadline": "Dec 10 - 16, 2026",
-      "prize": "$CAD 0",
-      "source": "Devpost"
-    },
-    {
       "title": "Arioron Think 2026",
       "url": "https://arioron-think-2026.devpost.com/",
       "deadline": "Dec 10 - 17, 2026",
-      "prize": "$0",
-      "source": "Devpost"
-    },
-    {
-      "title": "Creators AI Winter Challenge ",
-      "url": "https://creators-ai-winter-challenge.devpost.com/",
-      "deadline": "Nov 19 - Dec 17, 2026",
       "prize": "$0",
       "source": "Devpost"
     },
@@ -32,10 +18,17 @@
       "source": "Devpost"
     },
     {
+      "title": "Creators AI Winter Challenge ",
+      "url": "https://creators-ai-winter-challenge.devpost.com/",
+      "deadline": "Nov 19 - Dec 17, 2026",
+      "prize": "$0",
+      "source": "Devpost"
+    },
+    {
       "title": "Ryze Hacks 2026",
       "url": "https://ryzehacks.devpost.com/",
       "deadline": "Dec 10 - 18, 2026",
-      "prize": "$3,260",
+      "prize": "$0",
       "source": "Devpost"
     },
     {
@@ -43,6 +36,13 @@
       "url": "https://innovate-for-impact-32265.devpost.com/",
       "deadline": "Nov 29 - Dec 18, 2026",
       "prize": "$0",
+      "source": "Devpost"
+    },
+    {
+      "title": "U-Tec Hackathon Gamma",
+      "url": "https://u-tec-hackathon-gamma.devpost.com/",
+      "deadline": "Dec 17 - 18, 2026",
+      "prize": "\u20b9 100,000",
       "source": "Devpost"
     },
     {
@@ -122,14 +122,14 @@
       "source": "MLH"
     },
     {
-      "title": "DataHacks",
-      "url": "https://datahacks.ds3ucsd.com",
+      "title": "Cruzhacks",
+      "url": "https://cruzhacks.com",
       "deadline": "Jan 17, 2027",
       "source": "MLH"
     },
     {
-      "title": "McHacks 14",
-      "url": "https://mchacks.ca/",
+      "title": "DataHacks",
+      "url": "https://datahacks.ds3ucsd.com",
       "deadline": "Jan 17, 2027",
       "source": "MLH"
     }

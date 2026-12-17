@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T11:49:09.904547+00:00",
+  "fetched_at": "2026-12-17T06:06:44.562980+00:00",
   "bug_bounties": [
     {
       "title": "Omarchy",
@@ -3062,12 +3062,6 @@
       "source": "Intigriti"
     },
     {
-      "title": "Altera",
-      "url": "https://www.intigriti.com/programs/altera/altera/detail",
-      "bounty": "$4,000",
-      "source": "Intigriti"
-    },
-    {
       "title": "Arbonia VDP program",
       "url": "https://www.intigriti.com/programs/arbonia/arboniavdpprogram/detail",
       "bounty": "Bounty offered",
@@ -3314,6 +3308,12 @@
       "source": "Intigriti"
     },
     {
+      "title": "Here Technologies",
+      "url": "https://www.intigriti.com/programs/heretechnologies/heretechnologies/detail",
+      "bounty": "\u20ac2,000",
+      "source": "Intigriti"
+    },
+    {
       "title": "Het Laatste Nieuws",
       "url": "https://www.intigriti.com/programs/dpgm/hetlaatstenieuws/detail",
       "bounty": "\u20ac2,200",
@@ -3329,6 +3329,12 @@
       "title": "Hex Vulnerability Disclosure Program",
       "url": "https://www.intigriti.com/programs/hex/hex/detail",
       "bounty": "Bounty offered",
+      "source": "Intigriti"
+    },
+    {
+      "title": "Hostinger Sprint Program (POV)",
+      "url": "https://www.intigriti.com/programs/hostinger/hostingersprintprogrampov/detail",
+      "bounty": "$25,000",
       "source": "Intigriti"
     },
     {
@@ -3395,12 +3401,6 @@
       "title": "KiloCode Vulnerability Disclosure Program",
       "url": "https://www.intigriti.com/programs/anacondainc/kilocodevulnerabilitydisclosureprogram/detail",
       "bounty": "Bounty offered",
-      "source": "Intigriti"
-    },
-    {
-      "title": "Kinepolis Group",
-      "url": "https://www.intigriti.com/programs/kinepolis/website/detail",
-      "bounty": "\u20ac5,000",
       "source": "Intigriti"
     },
     {
@@ -3521,6 +3521,12 @@
       "title": "Orbia Responsible Disclosure",
       "url": "https://www.intigriti.com/programs/orbia/orbiavdp/detail",
       "bounty": "Bounty offered",
+      "source": "Intigriti"
+    },
+    {
+      "title": "PDQ bug bounty program",
+      "url": "https://www.intigriti.com/programs/pdq/pdqcomprivate/detail",
+      "bounty": "\u20ac3,500",
       "source": "Intigriti"
     },
     {
@@ -3734,12 +3740,6 @@
       "source": "Intigriti"
     },
     {
-      "title": "TrueLayer",
-      "url": "https://www.intigriti.com/programs/truelayer/truelayer/detail",
-      "bounty": "\u20ac6,000",
-      "source": "Intigriti"
-    },
-    {
       "title": "TrueLayer VDP",
       "url": "https://www.intigriti.com/programs/truelayer/truelayervdp/detail",
       "bounty": "Bounty offered",
@@ -3749,12 +3749,6 @@
       "title": "Tweakers",
       "url": "https://www.intigriti.com/programs/dpgm/tweakers/detail",
       "bounty": "\u20ac2,200",
-      "source": "Intigriti"
-    },
-    {
-      "title": "UZ Leuven",
-      "url": "https://www.intigriti.com/programs/uz%20leuven/uzleuven/detail",
-      "bounty": "\u20ac5,000",
       "source": "Intigriti"
     },
     {
