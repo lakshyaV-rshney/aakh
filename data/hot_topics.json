@@ -1,69 +1,69 @@
 {
-  "fetched_at": "2026-12-17T06:06:50.632915+00:00",
+  "fetched_at": "2026-12-18T05:37:38.565283+00:00",
   "hot_topics": [
     {
       "type": "repo",
-      "title": "obra/superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "url": "https://github.com/obra/superpowers",
-      "big_question": "How can structured agentic methodologies improve the reliability of AI-assisted coding workflows?",
-      "head_fake": "Is your AI agent actually learning, or just guessing?"
+      "title": "public-apis/public-apis",
+      "description": "A collective list of free APIs",
+      "url": "https://github.com/public-apis/public-apis",
+      "big_question": "How can you build a full-stack project in 48 hours using only free API endpoints?",
+      "head_fake": "Stop paying for API keys. This list is your cheat sheet for instant data access."
     },
     {
       "type": "repo",
-      "title": "LoomNano: Three tiny transformers you can train from scratch",
-      "description": "A collection of minimal transformer models designed for educational purposes, allowing users to train them from scratch.",
-      "url": "https://github.com/kaicianflone/LoomNano",
-      "big_question": "What are the fundamental architectural constraints that define the minimum viable transformer for effective learning?",
-      "head_fake": "Stop using black boxes; build the engine yourself."
+      "title": "EbookFoundation/free-programming-books",
+      "description": ":books: Freely available programming books",
+      "url": "https://github.com/EbookFoundation/free-programming-books",
+      "big_question": "Which specific CS topic are you struggling with, and which free book solves it best?",
+      "head_fake": "Your university library is expensive. This repo is free and covers everything from C to Rust."
     },
     {
       "type": "hn",
-      "title": "AI undermines decades of research on effective problem solving",
-      "description": "A discussion on how reliance on AI tools may be eroding the cognitive skills developed through traditional problem-solving research.",
-      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-      "big_question": "Does AI assistance enhance or atrophy the critical thinking skills essential for senior engineering roles?",
-      "head_fake": "Your brain is a muscle; are you letting it atrophy?"
+      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "description": "https://arxiv.org/abs/2612.26424",
+      "url": "https://arxiv.org/abs/2612.26424",
+      "big_question": "What does formal verification at the machine-code level mean for the future of secure software engineering?",
+      "head_fake": "Security isn't just about encryption anymore; it's about proving the code does exactly what it says."
     },
     {
       "type": "hn",
-      "title": "Linux privilege escalation on every kernel from v4.20",
-      "description": "A security disclosure detailing a vulnerability allowing privilege escalation across a wide range of Linux kernel versions.",
-      "url": "https://seclists.org/oss-sec/2026/q4/1214",
-      "big_question": "How do long-standing kernel vulnerabilities persist despite rigorous open-source review processes?",
-      "head_fake": "The foundation is cracking; check your dependencies."
+      "title": "GCC, Clang and Rust string sorting is quadratically slow",
+      "description": "https://github.com/tczajka/slow-sort",
+      "url": "https://github.com/tczajka/slow-sort",
+      "big_question": "Why do standard library implementations of string sorting perform poorly, and how can you optimize them?",
+      "head_fake": "Your code is slow because the standard library is doing quadratic work. Here is the proof."
     },
     {
       "type": "competition",
-      "title": "AI Agents for Founders Challenge \u2014 HETIC 2026",
-      "description": "A competition focused on developing AI agent solutions for startup founders, emphasizing practical application and business value.",
-      "url": "https://ai-agents-founders-hetic-26.devpost.com/",
-      "big_question": "Can AI agents effectively bridge the gap between technical capability and business strategy for early-stage startups?",
-      "head_fake": "Build the agent that finds the market, not just the code."
+      "title": "Hack Canada 2027",
+      "description": "https://hackcanada.org",
+      "url": "https://hackcanada.org",
+      "big_question": "How can you leverage this major Canadian hackathon to network with top tech companies?",
+      "head_fake": "The biggest hackathon in Canada is coming. Start building your team and project idea now."
     },
     {
       "type": "bugbounty",
       "title": "Twilio",
-      "description": "Twilio's public bug bounty program, offering rewards for security vulnerabilities in their communication platform.",
+      "description": "https://hackerone.com/twilio",
       "url": "https://hackerone.com/twilio",
-      "big_question": "What are the common attack vectors in high-scale communication APIs that remain under-explored by security researchers?",
-      "head_fake": "The phone line is the new perimeter; find the leak."
+      "big_question": "What are the most common security vulnerabilities in communication platforms like Twilio?",
+      "head_fake": "Twilio is a high-value target for bug bounty hunters. Start exploring their API surface for weaknesses."
     },
     {
       "type": "floater",
-      "title": "The Rise of Agentic Skills Frameworks",
-      "description": "A trend analysis of how developers are moving from simple prompt engineering to structured skill frameworks for AI agents.",
+      "title": "The Rise of Agentic AI Frameworks",
+      "description": "Repos like obra/superpowers and affaan-m/ECC are redefining how developers interact with AI.",
       "url": "https://github.com/obra/superpowers",
-      "big_question": "Will standardized skill frameworks become the new 'package manager' for AI capabilities?",
-      "head_fake": "Skills are the new libraries; organize your agent's toolkit."
+      "big_question": "How will agentic AI frameworks change the way you write and debug code?",
+      "head_fake": "The future of coding isn't just autocomplete; it's agents that can plan, execute, and verify."
     },
     {
       "type": "floater",
-      "title": "Security Implications of AI-Driven Attacks",
-      "description": "An overview of how AI tools are being used to automate and scale cyberattacks, as seen in recent incidents like the Allstate breach.",
-      "url": "https://www.allstate.com/serviceupdate",
-      "big_question": "How should defensive security strategies evolve to counter AI-automated threat detection and exploitation?",
-      "head_fake": "The attacker has a supercomputer; do you?"
+      "title": "The Importance of Open Source in CS Education",
+      "description": "Projects like freeCodeCamp and public-apis are democratizing access to high-quality CS resources.",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "big_question": "How can you contribute to open source projects to gain practical experience and build your portfolio?",
+      "head_fake": "You don't need a paid internship to learn. Open source is your classroom, your portfolio, and your network."
     }
   ]
 }

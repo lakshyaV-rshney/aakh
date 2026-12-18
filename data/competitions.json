@@ -1,36 +1,8 @@
 {
-  "fetched_at": "2026-12-17T06:06:43.883415+00:00",
+  "fetched_at": "2026-12-18T05:37:32.740464+00:00",
   "mlh_season_year": 2027,
   "season_quarter": "Q4 2026",
   "competitions": [
-    {
-      "title": "Arioron Think 2026",
-      "url": "https://arioron-think-2026.devpost.com/",
-      "deadline": "Dec 10 - 17, 2026",
-      "prize": "$0",
-      "source": "Devpost"
-    },
-    {
-      "title": "Dev Winter of Creativity",
-      "url": "https://devwoc.devpost.com/",
-      "deadline": "Dec 02 - 17, 2026",
-      "prize": "$0",
-      "source": "Devpost"
-    },
-    {
-      "title": "Creators AI Winter Challenge ",
-      "url": "https://creators-ai-winter-challenge.devpost.com/",
-      "deadline": "Nov 19 - Dec 17, 2026",
-      "prize": "$0",
-      "source": "Devpost"
-    },
-    {
-      "title": "Ryze Hacks 2026",
-      "url": "https://ryzehacks.devpost.com/",
-      "deadline": "Dec 10 - 18, 2026",
-      "prize": "$0",
-      "source": "Devpost"
-    },
     {
       "title": "Innovate for Impact",
       "url": "https://innovate-for-impact-32265.devpost.com/",
@@ -39,10 +11,17 @@
       "source": "Devpost"
     },
     {
-      "title": "U-Tec Hackathon Gamma",
-      "url": "https://u-tec-hackathon-gamma.devpost.com/",
-      "deadline": "Dec 17 - 18, 2026",
-      "prize": "\u20b9 100,000",
+      "title": "Creators AI Winter Challenge ",
+      "url": "https://creators-ai-winter-challenge.devpost.com/",
+      "deadline": "Nov 19 - Dec 18, 2026",
+      "prize": "$0",
+      "source": "Devpost"
+    },
+    {
+      "title": "Dev Winter of Creativity",
+      "url": "https://devwoc.devpost.com/",
+      "deadline": "Dec 02 - 18, 2026",
+      "prize": "$0",
       "source": "Devpost"
     },
     {
@@ -60,6 +39,20 @@
       "source": "Devpost"
     },
     {
+      "title": "U-Tec Hackathon Gamma",
+      "url": "https://u-tec-hackathon-gamma.devpost.com/",
+      "deadline": "Dec 17 - 18, 2026",
+      "prize": "\u20b9 100,000",
+      "source": "Devpost"
+    },
+    {
+      "title": "Ryze Hacks 2026",
+      "url": "https://ryzehacks.devpost.com/",
+      "deadline": "Dec 10 - 19, 2026",
+      "prize": "$0",
+      "source": "Devpost"
+    },
+    {
       "title": "STEM For Tomorrow",
       "url": "https://stem-for-tomorrow.devpost.com/",
       "deadline": "Nov 30 - Dec 19, 2026",
@@ -71,6 +64,13 @@
       "url": "https://perceive-drawing-challenge.devpost.com/",
       "deadline": "Nov 23 - Dec 20, 2026",
       "prize": "$50",
+      "source": "Devpost"
+    },
+    {
+      "title": "Hackstead: Winterfest",
+      "url": "https://hackstead.devpost.com/",
+      "deadline": "Dec 06 - 20, 2026",
+      "prize": "$2,930",
       "source": "Devpost"
     },
     {
