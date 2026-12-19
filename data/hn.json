@@ -1,53 +1,102 @@
 {
-  "fetched_at": "2026-12-18T05:37:33.465669+00:00",
+  "fetched_at": "2026-12-19T05:27:48.610216+00:00",
   "stories": [
     {
-      "title": "Bill C-22's passage is a generational mistake",
-      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-      "summary": "See also <a href=\"https:&#x2F;&#x2F;www.michaelgeist.ca&#x2F;2026&#x2F;12&#x2F;lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.michaelgeist.ca&#x2F;2026&#x2F;12&#x2F;lawful-access-vs-c",
-      "published": "2026-12-17T14:24:52Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-      "url": "https://news.ycombinator.com/item?id=50936177",
-      "summary": "Hey,<p>Long time lurker here.<p>I simply don&#x27;t know where to ask for advice.\nMy company&#x27;s billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can&#x27;t login because of the broken SMS loop so I can&#x27;t appeal. Called google one from my recov",
-      "published": "2026-12-17T14:24:41Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Unshredding the Epstein Files",
-      "url": "https://thijs.net/posts/epstein-files-unshredded",
-      "summary": "<a href=\"https:&#x2F;&#x2F;jmail.world&#x2F;jshred\" rel=\"nofollow\">https:&#x2F;&#x2F;jmail.world&#x2F;jshred</a>",
-      "published": "2026-12-17T04:44:07Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "1Password autofill leaked name, email and partial card numbers",
-      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "title": "GTA VI Now Playable at 30 FPS on Linux",
+      "url": "https://portwatch-vi.xyz/",
       "summary": "",
-      "published": "2026-12-17T17:43:42Z",
+      "published": "2026-12-18T21:47:17Z",
       "source": "Hacker News"
     },
     {
-      "title": "Keycloak authentication bypass/account takeover vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-      "summary": "<a href=\"https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026-029\" rel=\"nofollow\">https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026...</a>",
-      "published": "2026-12-17T20:44:55Z",
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "url": "https://github.com/emberian/swarmholler",
+      "summary": "<i>&quot;Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna\u2019s Archive database dumps and other catalogs. You can search them offline from a browser or terminal.<p>When you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it n",
+      "published": "2026-12-18T18:04:36Z",
       "source": "Hacker News"
     },
     {
-      "title": "Gmail \"Send as\" for third-party accounts is staying",
-      "url": "https://support.google.com/mail/answer/17101213?hl=en",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "summary": "",
-      "published": "2026-12-17T06:42:36Z",
+      "published": "2026-12-19T01:45:19Z",
       "source": "Hacker News"
     },
     {
-      "title": "Show HN: Whiteboard (YC W26) \u2013 code review for the 10k-line PR",
-      "url": "https://whiteboard.build/",
-      "summary": "Hello, we&#x27;re the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It&#x27;s similar to internal code review tools at Anthropic [1].<p>Each Whiteboard starts with videos and diagrams focusing on software architecture. You can click each diagram to",
-      "published": "2026-12-17T19:35:30Z",
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "summary": "",
+      "published": "2026-12-19T01:31:44Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: How can one help improve open models?",
+      "url": "https://news.ycombinator.com/item?id=50960937",
+      "summary": "in the wake of anthropic&#x27;s restrictions on pretraining research, i am curious, how can one help improve open models?",
+      "published": "2026-12-19T03:07:18Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+      "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+      "summary": "",
+      "published": "2026-12-18T20:30:37Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "M 7.1 \u2013 East of Hokkaido, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+      "summary": "",
+      "published": "2026-12-18T18:48:12Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+      "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+      "summary": "",
+      "published": "2026-12-18T18:16:57Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: What is the point of LICENCE in the AI age?",
+      "url": "https://news.ycombinator.com/item?id=50954030",
+      "summary": "If everyone is using AI, and it&#x27;s assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding.<p>From a society and legal standpoint, why should anyone respect any licence any more?",
+      "published": "2026-12-18T16:59:32Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: Should HN have its own /meet page?",
+      "url": "https://news.ycombinator.com/item?id=50950472",
+      "summary": "meet.hn creator here.<p>With meet.hn trending again (<a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50947153\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50947153</a>), I&#x27;d like to discuss adding &#x2F;meet to HN itself again.<p>When I reached out to dang back in September",
+      "published": "2026-12-18T12:25:18Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
+      "url": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
+      "summary": "",
+      "published": "2026-12-18T09:50:47Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Lies, damned lies, and AI benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "summary": "",
+      "published": "2026-12-18T08:44:07Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "url": "https://github.com/web-casa/divemakeup",
+      "summary": "",
+      "published": "2026-12-18T05:30:04Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+      "url": "https://www.gr.inc/releases/relic",
+      "summary": "",
+      "published": "2026-12-18T04:32:10Z",
       "source": "Hacker News"
     },
     {
@@ -65,20 +114,6 @@
       "source": "Hacker News"
     },
     {
-      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
-      "url": "https://www.gr.inc/releases/relic",
-      "summary": "",
-      "published": "2026-12-18T04:32:10Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
-      "url": "https://www.workatastartup.com/jobs/131519",
-      "summary": "",
-      "published": "2026-12-17T21:00:10Z",
-      "source": "Hacker News"
-    },
-    {
       "title": "Pangram Bounty Claimed",
       "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
       "summary": "",
@@ -93,10 +128,45 @@
       "source": "Hacker News"
     },
     {
+      "title": "macOS securityd hands the System keychain master key to any process",
+      "url": "https://seriot.ch/security/macos_securityd_system.html",
+      "summary": "",
+      "published": "2026-12-17T21:44:11Z",
+      "source": "Hacker News"
+    },
+    {
       "title": "AI companies said the quiet part out loud",
       "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
       "summary": "",
       "published": "2026-12-17T21:33:07Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "summary": "<a href=\"https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026-029\" rel=\"nofollow\">https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026...</a>",
+      "published": "2026-12-17T20:44:55Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: Whiteboard (YC W26) \u2013 code review for the 10k-line PR",
+      "url": "https://whiteboard.build/",
+      "summary": "Hello, we&#x27;re the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It&#x27;s similar to internal code review tools at Anthropic [1].<p>Each Whiteboard starts with videos and diagrams focusing on software architecture. You can click each diagram to",
+      "published": "2026-12-17T19:35:30Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: How should I securely shred documents now?",
+      "url": "https://news.ycombinator.com/item?id=50939678",
+      "summary": "Is there a straightforward way to shred or destroy documents at home now?",
+      "published": "2026-12-17T17:58:11Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "summary": "",
+      "published": "2026-12-17T17:43:42Z",
       "source": "Hacker News"
     },
     {
@@ -107,129 +177,24 @@
       "source": "Hacker News"
     },
     {
+      "title": "Bill C-22's passage is a generational mistake",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "summary": "See also <a href=\"https:&#x2F;&#x2F;www.michaelgeist.ca&#x2F;2026&#x2F;12&#x2F;lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.michaelgeist.ca&#x2F;2026&#x2F;12&#x2F;lawful-access-vs-c",
+      "published": "2026-12-17T14:24:52Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+      "url": "https://news.ycombinator.com/item?id=50936177",
+      "summary": "Hey,<p>Long time lurker here.<p>I simply don&#x27;t know where to ask for advice.\nMy company&#x27;s billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can&#x27;t login because of the broken SMS loop so I can&#x27;t appeal. Called google one from my recov",
+      "published": "2026-12-17T14:24:41Z",
+      "source": "Hacker News"
+    },
+    {
       "title": "The campaign to push Northstar web browser into Linux distributions",
       "url": "https://lwn.net/Articles/1102738/",
       "summary": "",
       "published": "2026-12-17T14:06:34Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Thailand to charge $13 entry fee",
-      "url": "https://www.thestandard.com.hk/world/article/351499/Thailand-approves-flat-110-entry-fee-for-foreign-tourists",
-      "summary": "",
-      "published": "2026-12-17T13:44:38Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "If AI takes all the jobs, what will people do all day?",
-      "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
-      "summary": "",
-      "published": "2026-12-17T13:40:46Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Ask HN: Do you notice any change in the quality of software around you?",
-      "url": "https://news.ycombinator.com/item?id=50934336",
-      "summary": "With such growth of AI tooling which, according to Jevons paradox advocates, shall increase the demand for the software and start resolve longstanding issues with average quality of software around us, do you notice any substantial improvement in 2026?<p>Like your banking, insurance company, governm",
-      "published": "2026-12-17T11:44:23Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
-      "url": "https://news.ycombinator.com/item?id=50933620",
-      "summary": "It feels like the first Christmas with near infinite scalable attacks. With security teams running on a skeleton crews in most western countries, I&#x27;m wondering if nation states or regular cybercriminals will use the break to see how much they can get away with.<p>Anyone else nervous for the per",
-      "published": "2026-12-17T10:19:50Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
-      "url": "https://news.ycombinator.com/item?id=50933107",
-      "summary": "My prompt &quot;Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached? And while there is the atlas350 already a",
-      "published": "2026-12-17T09:18:12Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Linux privilege escalation on every kernel from v4.20",
-      "url": "https://seclists.org/oss-sec/2026/q4/1214",
-      "summary": "<a href=\"https:&#x2F;&#x2F;agus.red&#x2F;DirtyWrap\" rel=\"nofollow\">https:&#x2F;&#x2F;agus.red&#x2F;DirtyWrap</a>",
-      "published": "2026-12-17T00:04:32Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-      "url": "https://news.ycombinator.com/item?id=50927980",
-      "summary": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service\u2013your messaging apps, smart home devices, your laptop or your phone\u2013to build surveillance tools into their products without judicial authorization, and companies could be forced to track ever",
-      "published": "2026-12-16T23:44:46Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "url": "https://wisdomtable.ai/",
-      "summary": "Hi HN. I&#x27;m 80. Over a long life I&#x27;ve been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi&#x27;s lineage. I&#x27;m not a programmer. I built this over a few months on my iPad, by talking it through w",
-      "published": "2026-12-16T23:02:25Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "You have to be disagreeable to use AI well",
-      "url": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/",
-      "summary": "",
-      "published": "2026-12-16T20:28:57Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Upcoming Critical PHP Security Release",
-      "url": "https://www.php.net/archive/2026.php",
-      "summary": "",
-      "published": "2026-12-16T19:56:01Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Show HN: A relief map you can pour water on",
-      "url": "https://tactile.earth/cloudburst/",
-      "summary": "Find your hometown and grow a cloud above it. Then watch the rain trickle down the relief map. Built with Mapbox&#x2F;OSM",
-      "published": "2026-12-16T19:01:09Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
-      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
-      "summary": "",
-      "published": "2026-12-16T18:45:47Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "LoomNano: Three tiny transformers you can train from scratch",
-      "url": "https://github.com/kaicianflone/LoomNano",
-      "summary": "",
-      "published": "2026-12-16T17:40:07Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Why I believe Anthropic is not trustworthy",
-      "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
-      "summary": "",
-      "published": "2026-12-16T17:29:10Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
-      "url": "https://news.ycombinator.com/item?id=50922488",
-      "summary": "I ask this here, because I see it here so often.  HN seems to be biased in favor of AI, possibly through bots, or possibly authentically.  I don&#x27;t have enough information to differentiate.  For some topics, it&#x27;s obviously bots - see Waymo.<p>I also feel glee- at the prospect of all of the ",
-      "published": "2026-12-16T17:10:35Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-      "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
-      "summary": "",
-      "published": "2026-12-16T16:24:50Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "AI undermines decades of research on effective problem solving",
-      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-      "summary": "",
-      "published": "2026-12-16T16:23:17Z",
       "source": "Hacker News"
     }
   ]

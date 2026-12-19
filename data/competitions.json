@@ -1,50 +1,8 @@
 {
-  "fetched_at": "2026-12-18T05:37:32.740464+00:00",
+  "fetched_at": "2026-12-19T05:27:48.005636+00:00",
   "mlh_season_year": 2027,
   "season_quarter": "Q4 2026",
   "competitions": [
-    {
-      "title": "Innovate for Impact",
-      "url": "https://innovate-for-impact-32265.devpost.com/",
-      "deadline": "Nov 29 - Dec 18, 2026",
-      "prize": "$0",
-      "source": "Devpost"
-    },
-    {
-      "title": "Creators AI Winter Challenge ",
-      "url": "https://creators-ai-winter-challenge.devpost.com/",
-      "deadline": "Nov 19 - Dec 18, 2026",
-      "prize": "$0",
-      "source": "Devpost"
-    },
-    {
-      "title": "Dev Winter of Creativity",
-      "url": "https://devwoc.devpost.com/",
-      "deadline": "Dec 02 - 18, 2026",
-      "prize": "$0",
-      "source": "Devpost"
-    },
-    {
-      "title": "Hack4Service: AcessHack",
-      "url": "https://hack4service-neurohack.devpost.com/",
-      "deadline": "Dec 07 - 18, 2026",
-      "prize": "$35",
-      "source": "Devpost"
-    },
-    {
-      "title": "AI Agents for Founders Challenge \u2014 HETIC 2026",
-      "url": "https://ai-agents-founders-hetic-26.devpost.com/",
-      "deadline": "Nov 04 - Dec 18, 2026",
-      "prize": "\u20ac1,000",
-      "source": "Devpost"
-    },
-    {
-      "title": "U-Tec Hackathon Gamma",
-      "url": "https://u-tec-hackathon-gamma.devpost.com/",
-      "deadline": "Dec 17 - 18, 2026",
-      "prize": "\u20b9 100,000",
-      "source": "Devpost"
-    },
     {
       "title": "Ryze Hacks 2026",
       "url": "https://ryzehacks.devpost.com/",
@@ -67,10 +25,52 @@
       "source": "Devpost"
     },
     {
+      "title": "OVO Hack 48",
+      "url": "https://ovo-hack-48.devpost.com/",
+      "deadline": "Dec 18 - 20, 2026",
+      "prize": "$0",
+      "source": "Devpost"
+    },
+    {
       "title": "Hackstead: Winterfest",
       "url": "https://hackstead.devpost.com/",
       "deadline": "Dec 06 - 20, 2026",
       "prize": "$2,930",
+      "source": "Devpost"
+    },
+    {
+      "title": "AccessED Hacks",
+      "url": "https://accessed-hacks.devpost.com/",
+      "deadline": "Oct 17 - Dec 20, 2026",
+      "prize": "$225",
+      "source": "Devpost"
+    },
+    {
+      "title": "Arbiter Hacks V1",
+      "url": "https://arbiter-hacks-v1.devpost.com/",
+      "deadline": "Oct 20 - Dec 21, 2026",
+      "prize": "$7,800",
+      "source": "Devpost"
+    },
+    {
+      "title": "UF in Brazil AI Hackathon ",
+      "url": "https://uf-in-brazil-ai-hackathon.devpost.com/",
+      "deadline": "Dec 17 - 21, 2026",
+      "prize": "$0",
+      "source": "Devpost"
+    },
+    {
+      "title": "Codegeist 2026: Build with context. Ship with confidence.",
+      "url": "https://codegeist2026.devpost.com/",
+      "deadline": "Oct 27 - Dec 22, 2026",
+      "prize": "$120,000",
+      "source": "Devpost"
+    },
+    {
+      "title": "Inceptrix 3.0",
+      "url": "https://inceptrix-hackathon.devpost.com/",
+      "deadline": "Nov 05 - Dec 24, 2026",
+      "prize": "\u20b9 0",
       "source": "Devpost"
     },
     {

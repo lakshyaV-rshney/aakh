@@ -1,69 +1,69 @@
 {
-  "fetched_at": "2026-12-18T05:37:38.565283+00:00",
+  "fetched_at": "2026-12-19T05:27:53.918259+00:00",
   "hot_topics": [
     {
       "type": "repo",
       "title": "public-apis/public-apis",
       "description": "A collective list of free APIs",
       "url": "https://github.com/public-apis/public-apis",
-      "big_question": "How can you build a full-stack project in 48 hours using only free API endpoints?",
-      "head_fake": "Stop paying for API keys. This list is your cheat sheet for instant data access."
+      "big_question": "Which free API could power a side project this weekend without hitting rate limits?",
+      "head_fake": "API Explorer"
     },
     {
       "type": "repo",
-      "title": "EbookFoundation/free-programming-books",
-      "description": ":books: Freely available programming books",
-      "url": "https://github.com/EbookFoundation/free-programming-books",
-      "big_question": "Which specific CS topic are you struggling with, and which free book solves it best?",
-      "head_fake": "Your university library is expensive. This repo is free and covers everything from C to Rust."
+      "title": "torvalds/linux",
+      "description": "Linux kernel source tree",
+      "url": "https://github.com/torvalds/linux",
+      "big_question": "How does the kernel scheduler handle context switching in a multi-core environment?",
+      "head_fake": "Kernel Deep Dive"
     },
     {
       "type": "hn",
-      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
-      "description": "https://arxiv.org/abs/2612.26424",
-      "url": "https://arxiv.org/abs/2612.26424",
-      "big_question": "What does formal verification at the machine-code level mean for the future of secure software engineering?",
-      "head_fake": "Security isn't just about encryption anymore; it's about proving the code does exactly what it says."
+      "title": "GTA VI Now Playable at 30 FPS on Linux",
+      "description": "GTA VI Now Playable at 30 FPS on Linux",
+      "url": "https://portwatch-vi.xyz/",
+      "big_question": "What are the implications of running AAA titles on Linux for the future of gaming development?",
+      "head_fake": "Linux Gaming"
     },
     {
       "type": "hn",
-      "title": "GCC, Clang and Rust string sorting is quadratically slow",
-      "description": "https://github.com/tczajka/slow-sort",
-      "url": "https://github.com/tczajka/slow-sort",
-      "big_question": "Why do standard library implementations of string sorting perform poorly, and how can you optimize them?",
-      "head_fake": "Your code is slow because the standard library is doing quadratic work. Here is the proof."
+      "title": "Lies, damned lies, and AI benchmarks",
+      "description": "Lies, damned lies, and AI benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "big_question": "How can we design more robust evaluation metrics for AI models to avoid misleading benchmarks?",
+      "head_fake": "AI Ethics"
     },
     {
       "type": "competition",
-      "title": "Hack Canada 2027",
-      "description": "https://hackcanada.org",
-      "url": "https://hackcanada.org",
-      "big_question": "How can you leverage this major Canadian hackathon to network with top tech companies?",
-      "head_fake": "The biggest hackathon in Canada is coming. Start building your team and project idea now."
+      "title": "Codegeist 2026: Build with context. Ship with confidence.",
+      "description": "Codegeist 2026: Build with context. Ship with confidence.",
+      "url": "https://codegeist2026.devpost.com/",
+      "big_question": "What kind of project can I build in 48 hours that aligns with the theme of context and confidence?",
+      "head_fake": "Hackathon Alert"
     },
     {
       "type": "bugbounty",
-      "title": "Twilio",
-      "description": "https://hackerone.com/twilio",
-      "url": "https://hackerone.com/twilio",
-      "big_question": "What are the most common security vulnerabilities in communication platforms like Twilio?",
-      "head_fake": "Twilio is a high-value target for bug bounty hunters. Start exploring their API surface for weaknesses."
+      "title": "DoorDash",
+      "description": "DoorDash",
+      "url": "https://hackerone.com/doordash",
+      "big_question": "What are the common vulnerabilities in food delivery platforms that I can test for?",
+      "head_fake": "Security Focus"
     },
     {
       "type": "floater",
-      "title": "The Rise of Agentic AI Frameworks",
-      "description": "Repos like obra/superpowers and affaan-m/ECC are redefining how developers interact with AI.",
-      "url": "https://github.com/obra/superpowers",
-      "big_question": "How will agentic AI frameworks change the way you write and debug code?",
-      "head_fake": "The future of coding isn't just autocomplete; it's agents that can plan, execute, and verify."
+      "title": "Daily Code Challenge",
+      "description": "Solve a LeetCode problem to keep your skills sharp.",
+      "url": "https://leetcode.com/",
+      "big_question": "Can I solve a medium-level problem in under 30 minutes?",
+      "head_fake": "Skill Builder"
     },
     {
       "type": "floater",
-      "title": "The Importance of Open Source in CS Education",
-      "description": "Projects like freeCodeCamp and public-apis are democratizing access to high-quality CS resources.",
-      "url": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "big_question": "How can you contribute to open source projects to gain practical experience and build your portfolio?",
-      "head_fake": "You don't need a paid internship to learn. Open source is your classroom, your portfolio, and your network."
+      "title": "Tech News Digest",
+      "description": "Stay updated with the latest in tech and software development.",
+      "url": "https://techcrunch.com/",
+      "big_question": "What are the emerging trends in AI and software development this week?",
+      "head_fake": "Stay Informed"
     }
   ]
 }

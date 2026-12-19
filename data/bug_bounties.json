@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T05:37:32.857096+00:00",
+  "fetched_at": "2026-12-19T05:27:48.259871+00:00",
   "bug_bounties": [
     {
       "title": "Omarchy",
@@ -1012,12 +1012,6 @@
     {
       "title": "Quora",
       "url": "https://hackerone.com/quora",
-      "bounty": "Bounty offered",
-      "source": "HackerOne"
-    },
-    {
-      "title": "Brave Software",
-      "url": "https://hackerone.com/brave",
       "bounty": "Bounty offered",
       "source": "HackerOne"
     },
@@ -3050,12 +3044,6 @@
       "source": "Intigriti"
     },
     {
-      "title": "Allegro",
-      "url": "https://www.intigriti.com/programs/allegro/allegrobugbounty/detail",
-      "bounty": "\u20ac4,000",
-      "source": "Intigriti"
-    },
-    {
       "title": "Arbonia VDP program",
       "url": "https://www.intigriti.com/programs/arbonia/arboniavdpprogram/detail",
       "bounty": "Bounty offered",
@@ -3083,6 +3071,12 @@
       "title": "Attentia VDP",
       "url": "https://www.intigriti.com/programs/attentia/attentiavdp/detail",
       "bounty": "Bounty offered",
+      "source": "Intigriti"
+    },
+    {
+      "title": "Axel Springer National Media & Tech",
+      "url": "https://www.intigriti.com/programs/axelspringerse/nmt/detail",
+      "bounty": "\u20ac2,500",
       "source": "Intigriti"
     },
     {
@@ -3263,6 +3257,12 @@
       "title": "Exoscale Bug Bounty",
       "url": "https://www.intigriti.com/programs/exoscale/excoscalebugbounty/detail",
       "bounty": "\u20ac5,000",
+      "source": "Intigriti"
+    },
+    {
+      "title": "Fing Bug Bounty Program",
+      "url": "https://www.intigriti.com/programs/lansweeper/fing/detail",
+      "bounty": "\u20ac3,500",
       "source": "Intigriti"
     },
     {
@@ -3500,12 +3500,6 @@
       "source": "Intigriti"
     },
     {
-      "title": "PDQ bug bounty program",
-      "url": "https://www.intigriti.com/programs/pdq/pdqcomprivate/detail",
-      "bounty": "\u20ac3,500",
-      "source": "Intigriti"
-    },
-    {
       "title": "Partena Professional VDP",
       "url": "https://www.intigriti.com/programs/partenaprofessional/partenaprofessionalvdp/detail",
       "bounty": "Bounty offered",
@@ -3599,6 +3593,12 @@
       "title": "SBB - Swiss Federal Railways",
       "url": "https://www.intigriti.com/programs/sbb/sbbglobal/detail",
       "bounty": "\u20ac6,666",
+      "source": "Intigriti"
+    },
+    {
+      "title": "Salto Home Solutions",
+      "url": "https://www.intigriti.com/programs/saltosystems/saltohomesolutions/detail",
+      "bounty": "\u20ac2,000",
       "source": "Intigriti"
     },
     {
