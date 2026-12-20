@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T05:28:04.929211+00:00",
-  "date_label": "Saturday, 19 December 2026",
+  "generated_at": "2026-12-20T05:18:55.769950+00:00",
+  "date_label": "Sunday, 20 December 2026",
   "calendar": {
     "year": 2026,
     "month": 12,
@@ -8,76 +8,76 @@
     "mlh_season_year": 2027
   },
   "word_of_day": {
-    "word": "cadence",
-    "part_of_speech": "noun",
-    "definition": "A rhythmic sequence or flow of sounds.",
-    "example": "The cadence of her voice was calm and reassuring.",
-    "date": "December 19, 2026"
+    "word": "ephemeral",
+    "part_of_speech": "adjective",
+    "definition": "Lasting for a very short time.",
+    "example": "The ephemeral beauty of cherry blossoms makes them all the more precious.",
+    "date": "December 20, 2026"
   },
   "hot_topics": [
     {
       "type": "repo",
-      "title": "public-apis/public-apis",
-      "description": "A collective list of free APIs",
-      "url": "https://github.com/public-apis/public-apis",
-      "big_question": "Which free API could power a side project this weekend without hitting rate limits?",
-      "head_fake": "API Explorer"
+      "title": "freeCodeCamp/freeCodeCamp",
+      "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and more for free.",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "big_question": "Is this the most efficient way to structure a self-taught CS curriculum for a student who needs to build a portfolio before job hunting?",
+      "head_fake": "I should probably clone this and pick a specific certification path to start working through this week."
     },
     {
       "type": "repo",
-      "title": "torvalds/linux",
-      "description": "Linux kernel source tree",
-      "url": "https://github.com/torvalds/linux",
-      "big_question": "How does the kernel scheduler handle context switching in a multi-core environment?",
-      "head_fake": "Kernel Deep Dive"
+      "title": "nilbuild/developer-roads",
+      "description": "Developer roadmaps, guides and other educational content to help developers grow in their careers.",
+      "url": "https://github.com/nilbuild/developer-roads",
+      "big_question": "Which specific roadmap (frontend, backend, or fullstack) actually aligns with the job descriptions I'm targeting right now?",
+      "head_fake": "I need to stop reading all of them and just pick one lane to focus on for the next 3 months."
     },
     {
       "type": "hn",
-      "title": "GTA VI Now Playable at 30 FPS on Linux",
-      "description": "GTA VI Now Playable at 30 FPS on Linux",
-      "url": "https://portwatch-vi.xyz/",
-      "big_question": "What are the implications of running AAA titles on Linux for the future of gaming development?",
-      "head_fake": "Linux Gaming"
+      "title": "Young people fear AI taking their jobs. Mounting Evidence suggests they're right",
+      "description": "A Reuters article discussing the growing anxiety among young professionals about AI displacing entry-level roles.",
+      "url": "https://www.reuters.com/Business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mouting-evidence-suggests-theyre-2026-12-19/",
+      "big_question": "How do I position myself as someone who augments AI rather than competes with it, to stay relevant in the job market?",
+      "head_fake": "This is scary but I need to read the full article to understand what skills are actually being displaced."
     },
     {
       "type": "hn",
-      "title": "Lies, damned lies, and AI benchmarks",
-      "description": "Lies, damned lies, and AI benchmarks",
-      "url": "https://hamel.dev/blog/posts/benchmarks/",
-      "big_question": "How can we design more robust evaluation metrics for AI models to avoid misleading benchmarks?",
-      "head_fake": "AI Ethics"
+      "title": "Google releases an open-source tool that reduces coding agent token usage",
+      "description": "A Google Cloud blog post about using code graphs on Spanner to cut AI coding agent token costs.",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code_graphs_on_spanner",
+      "big_question": "Could integrating this tool into my dev workflow save me significant API costs while I build my side projects?",
+      "head_fake": "I should check if this works with the LLM providers I'm currently using for my capstone project."
     },
     {
       "type": "competition",
-      "title": "Codegeist 2026: Build with context. Ship with confidence.",
-      "description": "Codegeist 2026: Build with context. Ship with confidence.",
-      "url": "https://codegeist2026.devpost.com/",
-      "big_question": "What kind of project can I build in 48 hours that aligns with the theme of context and confidence?",
-      "head_fake": "Hackathon Alert"
+      "title": "Hack Canada 2027",
+      "description": "A major Canadian hackathon for developers and students to build projects and network.",
+      "url": "https://hackcanada.org",
+      "big_question": "Is this the right venue to showcase my current project and potentially connect with Canadian tech employers?",
+      "head_fake": "I need to check the deadline and see if my current project fits their theme or if I need to pivot."
     },
     {
       "type": "bugbounty",
-      "title": "DoorDash",
-      "description": "DoorDash",
-      "url": "https://hackerone.com/doordash",
-      "big_question": "What are the common vulnerabilities in food delivery platforms that I can test for?",
-      "head_fake": "Security Focus"
+      "title": "Twilio",
+      "description": "Twilio's public bug bounty program on HackOne for security researchers.",
+      "url": "https://hackerone.com/twilio",
+      "big_question": "Do I have the time to learn enough about API security to submit a valid report, or should I focus on my main studies first?",
+      "head_fake": "I should probably read their scope carefully to see if it's worth my time right now."
     },
     {
       "type": "floater",
-      "title": "Daily Code Challenge",
-      "description": "Solve a LeetCode problem to keep your skills sharp.",
-      "url": "https://leetcode.com/",
-      "big_question": "Can I solve a medium-level problem in under 30 minutes?",
-      "head_fake": "Skill Builder"
+      "title": "The rank conjecture of Bir and Swinnerton-Dyer for Elliptic Curves over Q",
+      "description": "A mathematical proof related to the rank conjecture for Elliptic Curves over Q, recently discussed in CS research circles.",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-Swinnerton-Dyer-rank-conjecture",
+      "big_question": "Is this relevant to my CS theory electives, or is it too far outside my current curriculum?",
+      "head_fake": "I should probably just skim the abstract to see if it connects to any of my current math courses."
     },
     {
       "type": "floater",
-      "title": "Tech News Digest",
-      "description": "Stay updated with the latest in tech and software development.",
-      "url": "https://techcrunch.com/",
-      "big_question": "What are the emerging trends in AI and software development this week?",
-      "head_fake": "Stay Informed"
+      "title": "Manifold Open-Sources Chican to Help Defend Against AI-Powerful Attack",
+      "description": "A security blog post about an open-source web-decoy tool to defend against AI-powered attacks.",
+      "url": "https://www.manifold.security/blog/chican-open-source-web-decoy",
+      "big_question": "Could I use this in my web security project to demonstrate practical defense against AI-driven threats?",
+      "head_fake": "This might be a cool addition to my final year project if I have time to integrate it."
     }
   ],
   "repos": [
@@ -85,10 +85,10 @@
       "name": "public-apis/public-apis",
       "description": "A collective list of free APIs",
       "url": "https://github.com/public-apis/public-apis",
-      "stars": 505426,
+      "stars": 505550,
       "language": "Python",
       "created_at": "2016-03-20T23:49:42Z",
-      "pushed_at": "2026-12-17T18:44:15Z",
+      "pushed_at": "2026-12-19T20:31:26Z",
       "topics": [
         "api",
         "apis",
@@ -110,10 +110,10 @@
       "name": "morluto/rea",
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
       "url": "https://github.com/morluto/rea",
-      "stars": 504119,
+      "stars": 504954,
       "language": "TypeScript",
       "created_at": "2026-04-14T00:51:32Z",
-      "pushed_at": "2026-12-19T05:26:11Z",
+      "pushed_at": "2026-12-20T03:58:56Z",
       "topics": [
         "agent-skills",
         "ai",
@@ -142,10 +142,10 @@
       "name": "freeCodeCamp/freeCodeCamp",
       "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
       "url": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "stars": 460358,
+      "stars": 460401,
       "language": "TypeScript",
       "created_at": "2014-12-24T17:49:19Z",
-      "pushed_at": "2026-12-19T03:58:10Z",
+      "pushed_at": "2026-12-20T04:31:40Z",
       "topics": [
         "careers",
         "certification",
@@ -166,30 +166,13 @@
       "trending_multiday": true
     },
     {
-      "name": "EbookFoundation/free-programming-books",
-      "description": ":books: Freely available programming books",
-      "url": "https://github.com/EbookFoundation/free-programming-books",
-      "stars": 403967,
-      "language": "Python",
-      "created_at": "2013-10-11T06:50:37Z",
-      "pushed_at": "2026-12-17T04:14:19Z",
-      "topics": [
-        "books",
-        "education",
-        "hacktoberfest",
-        "list",
-        "resource"
-      ],
-      "trending_multiday": true
-    },
-    {
       "name": "openclaw/openclaw",
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. \ud83e\udd9e ",
       "url": "https://github.com/openclaw/openclaw",
-      "stars": 396424,
+      "stars": 396474,
       "language": "TypeScript",
       "created_at": "2025-11-24T10:16:47Z",
-      "pushed_at": "2026-12-19T05:27:07Z",
+      "pushed_at": "2026-12-20T05:18:00Z",
       "topics": [
         "ai",
         "assistant",
@@ -205,7 +188,7 @@
       "name": "nilbuild/developer-roadmap",
       "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
       "url": "https://github.com/nilbuild/developer-roadmap",
-      "stars": 374091,
+      "stars": 374156,
       "language": "TypeScript",
       "created_at": "2017-03-15T13:45:52Z",
       "pushed_at": "2026-12-18T17:30:58Z",
@@ -235,18 +218,36 @@
       "name": "mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "url": "https://github.com/mattpocock/skills",
-      "stars": 352232,
+      "stars": 353202,
       "language": "Shell",
       "created_at": "2026-02-03T11:15:53Z",
-      "pushed_at": "2026-12-18T14:01:40Z",
+      "pushed_at": "2026-12-19T13:36:11Z",
       "topics": [],
       "trending_multiday": true
+    },
+    {
+      "name": "vinta/awesome-python",
+      "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
+      "url": "https://github.com/vinta/awesome-python",
+      "stars": 341139,
+      "language": "Python",
+      "created_at": "2014-06-27T21:00:06Z",
+      "pushed_at": "2026-12-19T14:27:41Z",
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "python",
+        "python-frameworks",
+        "python-libraries",
+        "python-tools"
+      ],
+      "trending_multiday": false
     },
     {
       "name": "obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "url": "https://github.com/obra/superpowers",
-      "stars": 340524,
+      "stars": 340967,
       "language": "Shell",
       "created_at": "2025-10-09T19:45:18Z",
       "pushed_at": "2026-12-18T17:52:18Z",
@@ -266,10 +267,10 @@
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 324771,
+      "stars": 325242,
       "language": "JavaScript",
       "created_at": "2026-01-18T00:51:51Z",
-      "pushed_at": "2026-12-18T17:17:26Z",
+      "pushed_at": "2026-12-19T10:14:38Z",
       "topics": [
         "ai-agents",
         "anthropic",
@@ -283,29 +284,13 @@
       "trending_multiday": true
     },
     {
-      "name": "deepseek-ai/deepseek-harness",
-      "description": "DeepSeek Harness: Everything is a Plugin.",
-      "url": "https://github.com/deepseek-ai/deepseek-harness",
-      "stars": 297309,
-      "language": "TypeScript",
-      "created_at": "2026-08-13T11:56:32Z",
-      "pushed_at": "2026-12-17T11:51:47Z",
-      "topics": [
-        "ai-agents",
-        "cordis",
-        "dsh",
-        "dsh-plugin"
-      ],
-      "trending_multiday": true
-    },
-    {
       "name": "NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "stars": 274335,
+      "stars": 274641,
       "language": "Python",
       "created_at": "2025-07-22T22:22:28Z",
-      "pushed_at": "2026-12-19T05:24:46Z",
+      "pushed_at": "2026-12-20T05:15:56Z",
       "topics": [
         "ai",
         "ai-agent",
@@ -327,10 +312,10 @@
       "name": "torvalds/linux",
       "description": "Linux kernel source tree",
       "url": "https://github.com/torvalds/linux",
-      "stars": 257219,
+      "stars": 257336,
       "language": "C",
       "created_at": "2011-09-04T22:48:12Z",
-      "pushed_at": "2026-12-19T02:10:00Z",
+      "pushed_at": "2026-12-20T02:01:47Z",
       "topics": [],
       "trending_multiday": true
     },
@@ -338,10 +323,10 @@
       "name": "react/react",
       "description": "The library for web and native user interfaces.",
       "url": "https://github.com/react/react",
-      "stars": 251501,
+      "stars": 251539,
       "language": "JavaScript",
       "created_at": "2013-05-24T16:15:54Z",
-      "pushed_at": "2026-12-18T22:27:54Z",
+      "pushed_at": "2026-12-19T18:01:49Z",
       "topics": [
         "declarative",
         "frontend",
@@ -356,10 +341,10 @@
       "name": "anomalyco/opencode",
       "description": "The open source coding agent.",
       "url": "https://github.com/anomalyco/opencode",
-      "stars": 234292,
+      "stars": 234575,
       "language": "Rust",
       "created_at": "2025-04-30T20:08:00Z",
-      "pushed_at": "2026-12-19T05:22:51Z",
+      "pushed_at": "2026-12-20T05:17:25Z",
       "topics": [],
       "trending_multiday": true
     },
@@ -367,10 +352,10 @@
       "name": "firecrawl/firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "url": "https://github.com/firecrawl/firecrawl",
-      "stars": 221766,
+      "stars": 222052,
       "language": "TypeScript",
       "created_at": "2024-04-15T21:02:29Z",
-      "pushed_at": "2026-12-18T23:07:23Z",
+      "pushed_at": "2026-12-20T03:53:48Z",
       "topics": [
         "ai",
         "ai-agents",
@@ -398,7 +383,7 @@
       "name": "yt-dlp/yt-dlp",
       "description": "A feature-rich command-line audio/video downloader",
       "url": "https://github.com/yt-dlp/yt-dlp",
-      "stars": 216575,
+      "stars": 216858,
       "language": "Python",
       "created_at": "2020-10-26T04:22:55Z",
       "pushed_at": "2026-12-18T23:20:38Z",
@@ -417,10 +402,10 @@
       "name": "n8n-io/n8n",
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
       "url": "https://github.com/n8n-io/n8n",
-      "stars": 214619,
+      "stars": 214710,
       "language": "TypeScript",
       "created_at": "2019-06-22T09:24:21Z",
-      "pushed_at": "2026-12-19T05:26:12Z",
+      "pushed_at": "2026-12-20T04:24:19Z",
       "topics": [
         "ai",
         "apis",
@@ -446,26 +431,13 @@
       "trending_multiday": true
     },
     {
-      "name": "anthropics/skills",
-      "description": "Public repository for Agent Skills",
-      "url": "https://github.com/anthropics/skills",
-      "stars": 209594,
-      "language": "Python",
-      "created_at": "2025-09-22T15:53:31Z",
-      "pushed_at": "2026-12-17T21:38:31Z",
-      "topics": [
-        "agent-skills"
-      ],
-      "trending_multiday": true
-    },
-    {
       "name": "avelino/awesome-go",
       "description": "A curated list of awesome Go frameworks, libraries and software",
       "url": "https://github.com/avelino/awesome-go",
-      "stars": 200361,
+      "stars": 200586,
       "language": "Go",
       "created_at": "2014-07-06T13:42:15Z",
-      "pushed_at": "2026-12-18T23:18:57Z",
+      "pushed_at": "2026-12-19T23:20:18Z",
       "topics": [
         "awesome",
         "awesome-list",
@@ -480,10 +452,10 @@
       "name": "tensorflow/tensorflow",
       "description": "An Open Source Machine Learning Framework for Everyone",
       "url": "https://github.com/tensorflow/tensorflow",
-      "stars": 200248,
+      "stars": 200272,
       "language": "C++",
       "created_at": "2015-11-07T01:19:20Z",
-      "pushed_at": "2026-12-19T05:27:31Z",
+      "pushed_at": "2026-12-20T04:06:06Z",
       "topics": [
         "deep-learning",
         "deep-neural-networks",
@@ -495,27 +467,58 @@
         "tensorflow"
       ],
       "trending_multiday": true
+    },
+    {
+      "name": "stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "url": "https://github.com/stablyai/orca",
+      "stars": 197127,
+      "language": "TypeScript",
+      "created_at": "2026-03-17T03:28:57Z",
+      "pushed_at": "2026-12-20T05:17:18Z",
+      "topics": [
+        "ade",
+        "agent-ide",
+        "ai-agents",
+        "automation",
+        "bot",
+        "claude-code",
+        "codex",
+        "ghostty",
+        "grok-bot",
+        "hermes-agent",
+        "mobile-app",
+        "openclaw",
+        "opencode",
+        "orchestration",
+        "pi",
+        "runtime",
+        "swarm",
+        "terminal",
+        "worktrees",
+        "yc-backed"
+      ],
+      "trending_multiday": true
+    },
+    {
+      "name": "microsoft/vscode",
+      "description": "Visual Studio Code",
+      "url": "https://github.com/microsoft/vscode",
+      "stars": 194585,
+      "language": "TypeScript",
+      "created_at": "2015-09-03T20:23:38Z",
+      "pushed_at": "2026-12-20T04:21:30Z",
+      "topics": [
+        "editor",
+        "electron",
+        "microsoft",
+        "typescript",
+        "visual-studio-code"
+      ],
+      "trending_multiday": true
     }
   ],
   "competitions": [
-    {
-      "title": "Ryze Hacks 2026",
-      "url": "https://ryzehacks.devpost.com/",
-      "deadline": "Dec 10 - 19, 2026",
-      "prize": "$0",
-      "source": "Devpost",
-      "closing_soon": true,
-      "days_left": 0
-    },
-    {
-      "title": "STEM For Tomorrow",
-      "url": "https://stem-for-tomorrow.devpost.com/",
-      "deadline": "Nov 30 - Dec 19, 2026",
-      "prize": "$100",
-      "source": "Devpost",
-      "closing_soon": true,
-      "days_left": 0
-    },
     {
       "title": "Global Perceive Drawing Challenge  ",
       "url": "https://perceive-drawing-challenge.devpost.com/",
@@ -523,7 +526,16 @@
       "prize": "$50",
       "source": "Devpost",
       "closing_soon": true,
-      "days_left": 1
+      "days_left": 0
+    },
+    {
+      "title": "STEM For Tomorrow",
+      "url": "https://stem-for-tomorrow.devpost.com/",
+      "deadline": "Nov 30 - Dec 20, 2026",
+      "prize": "$100",
+      "source": "Devpost",
+      "closing_soon": true,
+      "days_left": 0
     },
     {
       "title": "OVO Hack 48",
@@ -532,16 +544,25 @@
       "prize": "$0",
       "source": "Devpost",
       "closing_soon": true,
-      "days_left": 1
+      "days_left": 0
     },
     {
-      "title": "Hackstead: Winterfest",
-      "url": "https://hackstead.devpost.com/",
-      "deadline": "Dec 06 - 20, 2026",
-      "prize": "$2,930",
+      "title": "STEM2Connect AI Hackathon",
+      "url": "https://stem2connect-online-hackathon.devpost.com/",
+      "deadline": "Oct 17 - Dec 20, 2026",
+      "prize": "$0",
       "source": "Devpost",
       "closing_soon": true,
-      "days_left": 1
+      "days_left": 0
+    },
+    {
+      "title": "Christmas Build Cafe \u2013 Kiro Build Challenge",
+      "url": "https://christmas-build-cafe-kiro.devpost.com/",
+      "deadline": "Dec 19 - 20, 2026",
+      "prize": "$0",
+      "source": "Devpost",
+      "closing_soon": true,
+      "days_left": 0
     },
     {
       "title": "AccessED Hacks",
@@ -550,25 +571,25 @@
       "prize": "$225",
       "source": "Devpost",
       "closing_soon": true,
-      "days_left": 1
+      "days_left": 0
     },
     {
-      "title": "Arbiter Hacks V1",
-      "url": "https://arbiter-hacks-v1.devpost.com/",
-      "deadline": "Oct 20 - Dec 21, 2026",
-      "prize": "$7,800",
-      "source": "Devpost",
-      "closing_soon": true,
-      "days_left": 2
-    },
-    {
-      "title": "UF in Brazil AI Hackathon ",
-      "url": "https://uf-in-brazil-ai-hackathon.devpost.com/",
-      "deadline": "Dec 17 - 21, 2026",
+      "title": "Creators AI Winter Challenge ",
+      "url": "https://creators-ai-winter-challenge.devpost.com/",
+      "deadline": "Nov 19 - Dec 20, 2026",
       "prize": "$0",
       "source": "Devpost",
       "closing_soon": true,
-      "days_left": 2
+      "days_left": 0
+    },
+    {
+      "title": "Hackstead: Winterfest",
+      "url": "https://hackstead.devpost.com/",
+      "deadline": "Dec 06 - 20, 2026",
+      "prize": "$2,930",
+      "source": "Devpost",
+      "closing_soon": true,
+      "days_left": 0
     }
   ],
   "bug_bounties": [
@@ -635,59 +656,59 @@
   ],
   "hn_stories": [
     {
-      "title": "GTA VI Now Playable at 30 FPS on Linux",
-      "url": "https://portwatch-vi.xyz/",
+      "title": "Tell HN: Opus 5.5 refuses to work on any \u201cbiology-adjacent\u201d code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "summary": "I&#x27;m a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.<p>I&#x27;ve been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where ",
+      "published": "2026-12-19T18:29:30Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
       "summary": "",
-      "published": "2026-12-18T21:47:17Z",
+      "published": "2026-12-19T15:15:45Z",
       "source": "Hacker News"
     },
     {
-      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
-      "url": "https://github.com/emberian/swarmholler",
-      "summary": "<i>&quot;Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna\u2019s Archive database dumps and other catalogs. You can search them offline from a browser or terminal.<p>When you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it n",
-      "published": "2026-12-18T18:04:36Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Expanding our safeguards on AI research",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "title": "City Wikis could make the internet kinda fun again",
+      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
       "summary": "",
-      "published": "2026-12-19T01:45:19Z",
+      "published": "2026-12-18T18:47:10Z",
       "source": "Hacker News"
     },
     {
-      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "summary": "<a href=\"https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;math&#x2F;tree&#x2F;82134501e62799757b9ca899d24403885c3dd1bf&#x2F;preprints&#x2F;The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;math&#x2F",
+      "published": "2026-12-20T00:59:15Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Mateo Fl\u00f3rez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
       "summary": "",
-      "published": "2026-12-19T01:31:44Z",
+      "published": "2026-12-19T20:02:01Z",
       "source": "Hacker News"
     },
     {
-      "title": "Ask HN: How can one help improve open models?",
-      "url": "https://news.ycombinator.com/item?id=50960937",
-      "summary": "in the wake of anthropic&#x27;s restrictions on pretraining research, i am curious, how can one help improve open models?",
-      "published": "2026-12-19T03:07:18Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
-      "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
       "summary": "",
-      "published": "2026-12-18T20:30:37Z",
+      "published": "2026-12-19T17:41:33Z",
       "source": "Hacker News"
     },
     {
-      "title": "M 7.1 \u2013 East of Hokkaido, Japan",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+      "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
+      "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
       "summary": "",
-      "published": "2026-12-18T18:48:12Z",
+      "published": "2026-12-19T20:49:45Z",
       "source": "Hacker News"
     },
     {
-      "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
-      "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+      "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over \u211a",
+      "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
       "summary": "",
-      "published": "2026-12-18T18:16:57Z",
+      "published": "2026-12-20T01:22:26Z",
       "source": "Hacker News"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T05:27:48.259871+00:00",
+  "fetched_at": "2026-12-20T05:18:26.898768+00:00",
   "bug_bounties": [
     {
       "title": "Omarchy",
@@ -3074,12 +3074,6 @@
       "source": "Intigriti"
     },
     {
-      "title": "Axel Springer National Media & Tech",
-      "url": "https://www.intigriti.com/programs/axelspringerse/nmt/detail",
-      "bounty": "\u20ac2,500",
-      "source": "Intigriti"
-    },
-    {
       "title": "Axel Springer SE Vulnerability Disclosure Program",
       "url": "https://www.intigriti.com/programs/axelspringerse/axelspringersevulnerabilitydisclosureprogram/detail",
       "bounty": "Bounty offered",
@@ -3311,12 +3305,6 @@
       "title": "Hex Vulnerability Disclosure Program",
       "url": "https://www.intigriti.com/programs/hex/hex/detail",
       "bounty": "Bounty offered",
-      "source": "Intigriti"
-    },
-    {
-      "title": "Hostinger Sprint Program (POV)",
-      "url": "https://www.intigriti.com/programs/hostinger/hostingersprintprogrampov/detail",
-      "bounty": "$25,000",
       "source": "Intigriti"
     },
     {
@@ -3593,12 +3581,6 @@
       "title": "SBB - Swiss Federal Railways",
       "url": "https://www.intigriti.com/programs/sbb/sbbglobal/detail",
       "bounty": "\u20ac6,666",
-      "source": "Intigriti"
-    },
-    {
-      "title": "Salto Home Solutions",
-      "url": "https://www.intigriti.com/programs/saltosystems/saltohomesolutions/detail",
-      "bounty": "\u20ac2,000",
       "source": "Intigriti"
     },
     {

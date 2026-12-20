@@ -1,69 +1,69 @@
 {
-  "fetched_at": "2026-12-19T05:27:53.918259+00:00",
+  "fetched_at": "2026-12-20T05:18:32.425142+00:00",
   "hot_topics": [
     {
       "type": "repo",
-      "title": "public-apis/public-apis",
-      "description": "A collective list of free APIs",
-      "url": "https://github.com/public-apis/public-apis",
-      "big_question": "Which free API could power a side project this weekend without hitting rate limits?",
-      "head_fake": "API Explorer"
+      "title": "freeCodeCamp/freeCodeCamp",
+      "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and more for free.",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "big_question": "Is this the most efficient way to structure a self-taught CS curriculum for a student who needs to build a portfolio before job hunting?",
+      "head_fake": "I should probably clone this and pick a specific certification path to start working through this week."
     },
     {
       "type": "repo",
-      "title": "torvalds/linux",
-      "description": "Linux kernel source tree",
-      "url": "https://github.com/torvalds/linux",
-      "big_question": "How does the kernel scheduler handle context switching in a multi-core environment?",
-      "head_fake": "Kernel Deep Dive"
+      "title": "nilbuild/developer-roads",
+      "description": "Developer roadmaps, guides and other educational content to help developers grow in their careers.",
+      "url": "https://github.com/nilbuild/developer-roads",
+      "big_question": "Which specific roadmap (frontend, backend, or fullstack) actually aligns with the job descriptions I'm targeting right now?",
+      "head_fake": "I need to stop reading all of them and just pick one lane to focus on for the next 3 months."
     },
     {
       "type": "hn",
-      "title": "GTA VI Now Playable at 30 FPS on Linux",
-      "description": "GTA VI Now Playable at 30 FPS on Linux",
-      "url": "https://portwatch-vi.xyz/",
-      "big_question": "What are the implications of running AAA titles on Linux for the future of gaming development?",
-      "head_fake": "Linux Gaming"
+      "title": "Young people fear AI taking their jobs. Mounting Evidence suggests they're right",
+      "description": "A Reuters article discussing the growing anxiety among young professionals about AI displacing entry-level roles.",
+      "url": "https://www.reuters.com/Business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mouting-evidence-suggests-theyre-2026-12-19/",
+      "big_question": "How do I position myself as someone who augments AI rather than competes with it, to stay relevant in the job market?",
+      "head_fake": "This is scary but I need to read the full article to understand what skills are actually being displaced."
     },
     {
       "type": "hn",
-      "title": "Lies, damned lies, and AI benchmarks",
-      "description": "Lies, damned lies, and AI benchmarks",
-      "url": "https://hamel.dev/blog/posts/benchmarks/",
-      "big_question": "How can we design more robust evaluation metrics for AI models to avoid misleading benchmarks?",
-      "head_fake": "AI Ethics"
+      "title": "Google releases an open-source tool that reduces coding agent token usage",
+      "description": "A Google Cloud blog post about using code graphs on Spanner to cut AI coding agent token costs.",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code_graphs_on_spanner",
+      "big_question": "Could integrating this tool into my dev workflow save me significant API costs while I build my side projects?",
+      "head_fake": "I should check if this works with the LLM providers I'm currently using for my capstone project."
     },
     {
       "type": "competition",
-      "title": "Codegeist 2026: Build with context. Ship with confidence.",
-      "description": "Codegeist 2026: Build with context. Ship with confidence.",
-      "url": "https://codegeist2026.devpost.com/",
-      "big_question": "What kind of project can I build in 48 hours that aligns with the theme of context and confidence?",
-      "head_fake": "Hackathon Alert"
+      "title": "Hack Canada 2027",
+      "description": "A major Canadian hackathon for developers and students to build projects and network.",
+      "url": "https://hackcanada.org",
+      "big_question": "Is this the right venue to showcase my current project and potentially connect with Canadian tech employers?",
+      "head_fake": "I need to check the deadline and see if my current project fits their theme or if I need to pivot."
     },
     {
       "type": "bugbounty",
-      "title": "DoorDash",
-      "description": "DoorDash",
-      "url": "https://hackerone.com/doordash",
-      "big_question": "What are the common vulnerabilities in food delivery platforms that I can test for?",
-      "head_fake": "Security Focus"
+      "title": "Twilio",
+      "description": "Twilio's public bug bounty program on HackOne for security researchers.",
+      "url": "https://hackerone.com/twilio",
+      "big_question": "Do I have the time to learn enough about API security to submit a valid report, or should I focus on my main studies first?",
+      "head_fake": "I should probably read their scope carefully to see if it's worth my time right now."
     },
     {
       "type": "floater",
-      "title": "Daily Code Challenge",
-      "description": "Solve a LeetCode problem to keep your skills sharp.",
-      "url": "https://leetcode.com/",
-      "big_question": "Can I solve a medium-level problem in under 30 minutes?",
-      "head_fake": "Skill Builder"
+      "title": "The rank conjecture of Bir and Swinnerton-Dyer for Elliptic Curves over Q",
+      "description": "A mathematical proof related to the rank conjecture for Elliptic Curves over Q, recently discussed in CS research circles.",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-Swinnerton-Dyer-rank-conjecture",
+      "big_question": "Is this relevant to my CS theory electives, or is it too far outside my current curriculum?",
+      "head_fake": "I should probably just skim the abstract to see if it connects to any of my current math courses."
     },
     {
       "type": "floater",
-      "title": "Tech News Digest",
-      "description": "Stay updated with the latest in tech and software development.",
-      "url": "https://techcrunch.com/",
-      "big_question": "What are the emerging trends in AI and software development this week?",
-      "head_fake": "Stay Informed"
+      "title": "Manifold Open-Sources Chican to Help Defend Against AI-Powerful Attack",
+      "description": "A security blog post about an open-source web-decoy tool to defend against AI-powered attacks.",
+      "url": "https://www.manifold.security/blog/chican-open-source-web-decoy",
+      "big_question": "Could I use this in my web security project to demonstrate practical defense against AI-driven threats?",
+      "head_fake": "This might be a cool addition to my final year project if I have time to integrate it."
     }
   ]
 }
