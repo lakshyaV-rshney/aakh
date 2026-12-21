@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T05:18:26.898768+00:00",
+  "fetched_at": "2026-12-21T05:54:09.732546+00:00",
   "bug_bounties": [
     {
       "title": "Omarchy",
@@ -1426,7 +1426,7 @@
     {
       "title": "AXIS OS",
       "url": "https://bugcrowd.com/engagements/axis-os-public",
-      "bounty": "$20,000",
+      "bounty": "$2,500",
       "source": "Bugcrowd"
     },
     {
@@ -3281,12 +3281,6 @@
       "title": "HRS Group VDP",
       "url": "https://www.intigriti.com/programs/hrsgroup/hrsgroupvdp/detail",
       "bounty": "Bounty offered",
-      "source": "Intigriti"
-    },
-    {
-      "title": "Here Technologies",
-      "url": "https://www.intigriti.com/programs/heretechnologies/heretechnologies/detail",
-      "bounty": "\u20ac2,000",
       "source": "Intigriti"
     },
     {
