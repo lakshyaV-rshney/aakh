@@ -8,6 +8,7 @@ const DATA_URL  = "data/data.json";
 const AUDIO_DIR = "audio/";
 const PINS_KEY  = "aakh_pins";
 const THEME_KEY = "aakh_theme";
+const INTRO_KEY = "aakh_intro_dismissed";
 
 // ── Inline SVGs ───────────────────────────────────────────────────────────────
 
@@ -30,6 +31,7 @@ const SVG = {
   play:       `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" stroke="none"><polygon points="5 3 19 12 5 21 5 3"/></svg>`,
   pause:      `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" stroke="none"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>`,
   inbox:      `<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 16 12 14 15 10 15 8 12 2 12"/><path d="M5.45 5.11L2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></svg>`,
+  info:       `<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>`,
 };
 
 // ── Helpers ───────────────────────────────────────────────────────────────────
@@ -65,6 +67,49 @@ function fmt(secs) {
   const m = Math.floor(secs / 60);
   const s = Math.floor(secs % 60).toString().padStart(2, "0");
   return `${m}:${s}`;
+}
+
+function cleanText(str) {
+  return String(str || "")
+    .replace(/\s*:[a-z0-9_+-]+:\s*/gi, " ")
+    .replace(/\s{2,}/g, " ")
+    .trim();
+}
+
+// ── Intro Overview ────────────────────────────────────────────────────────────
+
+function initIntro() {
+  const card   = document.getElementById("intro-card");
+  const toggle = document.getElementById("about-toggle");
+  const close  = document.getElementById("intro-close");
+  if (!card) return;
+
+  if (toggle) toggle.innerHTML = SVG.info;
+  if (close)  close.innerHTML  = SVG.x;
+
+  function setOpen(open, persist = true) {
+    card.hidden = !open;
+    if (toggle) {
+      toggle.setAttribute("aria-expanded", String(open));
+      toggle.classList.toggle("is-active", open);
+    }
+    if (persist) {
+      try {
+        if (open) localStorage.removeItem(INTRO_KEY);
+        else localStorage.setItem(INTRO_KEY, "1");
+      } catch {}
+    }
+  }
+
+  let dismissed = false;
+  try { dismissed = localStorage.getItem(INTRO_KEY) === "1"; } catch {}
+  setOpen(!dismissed, false);
+
+  close?.addEventListener("click", () => setOpen(false));
+  toggle?.addEventListener("click", () => setOpen(card.hidden));
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && !card.hidden) setOpen(false);
+  });
 }
 
 // ── Theme ─────────────────────────────────────────────────────────────────────
@@ -199,13 +244,13 @@ function renderHotTopics(hotTopics) {
     tr.appendChild(svgEl(TYPE_ICON[t.type] || "zap"));
     tr.append(" " + (TYPE_LABEL[t.type] || t.type || ""));
     a.appendChild(tr);
-    txt(a, "p", "hot-title", t.title || "");
-    if (t.big_question) txt(a, "p", "hot-big-q",      t.big_question);
-    if (t.description)  txt(a, "p", "hot-description", t.description);
+    txt(a, "p", "hot-title", cleanText(t.title));
+    if (t.big_question) txt(a, "p", "hot-big-q",      cleanText(t.big_question));
+    if (t.description)  txt(a, "p", "hot-description", cleanText(t.description));
     if (t.head_fake) {
       const hf = el("p", "hot-headfake");
       hf.appendChild(svgEl("arrowleft"));
-      hf.append(" " + t.head_fake);
+      hf.append(" " + cleanText(t.head_fake));
       a.appendChild(hf);
     }
     card.appendChild(a);
@@ -225,8 +270,8 @@ function renderRepos(repos) {
   repos.forEach(r => {
     const row  = lnk(r.url, "repo-row");
     const info = el("div", "repo-info");
-    txt(info, "p", "repo-name", r.name);
-    if (r.description) txt(info, "p", "repo-desc", r.description);
+    txt(info, "p", "repo-name", cleanText(r.name));
+    if (r.description) txt(info, "p", "repo-desc", cleanText(r.description));
     if (r.trending_multiday) {
       const b = el("div","repo-badges");
       txt(b, "span", "badge badge--multiday", "trending this week");
@@ -253,7 +298,7 @@ function renderCompetitions(comps) {
   comps.forEach(comp => {
     if (!comp.title) return;
     const row = lnk(comp.url, "comp-row");
-    txt(row, "p", "comp-title", comp.title);
+    txt(row, "p", "comp-title", cleanText(comp.title));
     const meta = el("div","comp-meta");
     if (comp.source)   txt(meta,"span","comp-source",   comp.source);
     if (comp.deadline) txt(meta,"span","comp-deadline",  comp.deadline);
@@ -276,7 +321,7 @@ function renderBugBounties(bounties) {
     if (!b.title) return;
     const row = lnk(b.url, "bounty-row");
     const info = el("div");
-    txt(info, "p", "bounty-title", b.title);
+    txt(info, "p", "bounty-title", cleanText(b.title));
     const meta = el("div","bounty-meta");
     if (b.source) txt(meta,"span","bounty-source", b.source);
     if (b.bounty) txt(meta,"span","bounty-payout", String(b.bounty));
@@ -293,7 +338,7 @@ function renderHN(stories) {
   if (!c) return;
   c.innerHTML = "";
   if (!stories?.length) { const e = el("p","empty"); e.append("No HN stories."); c.appendChild(e); return; }
-  stories.forEach(s => { const r = lnk(s.url,"hn-row"); txt(r,"p","hn-title",s.title); c.appendChild(r); });
+  stories.forEach(s => { const r = lnk(s.url,"hn-row"); txt(r,"p","hn-title",cleanText(s.title)); c.appendChild(r); });
 }
 
 // ── Meta ──────────────────────────────────────────────────────────────────────
@@ -377,6 +422,7 @@ function setupAudio(data) {
 
 async function init() {
   initTheme();
+  initIntro();
   renderPinned();
   try {
     const resp = await fetch(DATA_URL + "?v=" + Date.now(), { cache: "no-store" });

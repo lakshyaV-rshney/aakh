@@ -67,6 +67,15 @@ class TestDashboardPayloadAndHygiene(unittest.TestCase):
         self.assertTrue((ROOT / "docs" / "site.webmanifest").exists())
         self.assertFalse((ROOT / "pdf_scripts").exists())
 
+    def test_frontend_intro_and_helpers(self):
+        html = (ROOT / "docs" / "index.html").read_text(encoding="utf-8")
+        js = (ROOT / "docs" / "app.js").read_text(encoding="utf-8")
+        self.assertIn('id="intro-card"', html)
+        self.assertIn('id="about-toggle"', html)
+        self.assertIn("function cleanText", js)
+        self.assertIn("function initIntro", js)
+        self.assertIn("serviceWorker", js)
+
 
 if __name__ == "__main__":
     unittest.main()

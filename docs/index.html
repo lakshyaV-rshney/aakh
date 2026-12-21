@@ -100,6 +100,7 @@
     </div>
     <div class="top-bar-right">
       <span id="generated-at" class="top-bar-time"></span>
+      <button id="about-toggle" class="icon-btn" title="About Aakh" aria-label="Show or hide Aakh overview" aria-expanded="false"></button>
       <button id="audio-trigger" class="icon-btn" hidden title="Listen to morning briefing" aria-label="Open morning audio briefing player"></button>
       <button id="theme-toggle" class="icon-btn" title="Toggle theme" aria-label="Toggle dark or light theme"></button>
     </div>
@@ -113,6 +114,27 @@
     </span>
     <div id="pinned-list" class="pinned-list"></div>
   </div>
+
+  <!-- COLD-VISITOR INTRO — dismissible, persisted in localStorage -->
+  <aside id="intro-card" class="intro-wrap" hidden aria-label="About Aakh">
+    <div class="intro-card neo">
+      <div class="intro-head">
+        <div>
+          <span class="intro-eyebrow">What is Aakh</span>
+          <p class="intro-problem">
+            Developers waste mornings tab-hopping across GitHub, Hacker News, hackathon boards, and bug bounties—Aakh distills them into one noise-free daily briefing before you wake up.
+          </p>
+        </div>
+        <button id="intro-close" class="icon-btn intro-close" type="button" title="Dismiss overview" aria-label="Dismiss overview"></button>
+      </div>
+      <ul class="intro-features">
+        <li><strong>AI Hot Picks:</strong> 8 daily ranked picks with takeaways.</li>
+        <li><strong>-14 LUFS Audio:</strong> 4 spoken voices with 0.75x–2x speed.</li>
+        <li><strong>Live Feeds:</strong> Rising repos, hackathons, bounties, and HN.</li>
+        <li><strong>Offline PWA &amp; APK:</strong> Persistent pins, themes, nightly 00:22 UTC updates.</li>
+      </ul>
+    </div>
+  </aside>
 
   <!-- HERO: word of the day -->
   <header class="hero">
