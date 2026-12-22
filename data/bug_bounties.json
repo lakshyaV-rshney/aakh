@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T05:54:09.732546+00:00",
+  "fetched_at": "2026-12-22T06:51:46.600521+00:00",
   "bug_bounties": [
     {
       "title": "Omarchy",
@@ -166,12 +166,6 @@
     {
       "title": "Varonis",
       "url": "https://hackerone.com/varonis",
-      "bounty": "Bounty offered",
-      "source": "HackerOne"
-    },
-    {
-      "title": "Klarna",
-      "url": "https://hackerone.com/klarna",
       "bounty": "Bounty offered",
       "source": "HackerOne"
     },
@@ -758,12 +752,6 @@
       "source": "HackerOne"
     },
     {
-      "title": "FanDuel",
-      "url": "https://hackerone.com/fanduel",
-      "bounty": "Bounty offered",
-      "source": "HackerOne"
-    },
-    {
       "title": "Credit Karma",
       "url": "https://hackerone.com/creditkarma",
       "bounty": "Bounty offered",
@@ -1016,6 +1004,12 @@
       "source": "HackerOne"
     },
     {
+      "title": "Brave Software",
+      "url": "https://hackerone.com/brave",
+      "bounty": "Bounty offered",
+      "source": "HackerOne"
+    },
+    {
       "title": "PortSwigger Web Security",
       "url": "https://hackerone.com/portswigger",
       "bounty": "Bounty offered",
@@ -1192,12 +1186,6 @@
     {
       "title": "Priceline",
       "url": "https://hackerone.com/priceline",
-      "bounty": "Bounty offered",
-      "source": "HackerOne"
-    },
-    {
-      "title": "Uber",
-      "url": "https://hackerone.com/uber",
       "bounty": "Bounty offered",
       "source": "HackerOne"
     },
@@ -3074,6 +3062,12 @@
       "source": "Intigriti"
     },
     {
+      "title": "Axel Springer National Media & Tech",
+      "url": "https://www.intigriti.com/programs/axelspringerse/nmt/detail",
+      "bounty": "\u20ac2,500",
+      "source": "Intigriti"
+    },
+    {
       "title": "Axel Springer SE Vulnerability Disclosure Program",
       "url": "https://www.intigriti.com/programs/axelspringerse/axelspringersevulnerabilitydisclosureprogram/detail",
       "bounty": "Bounty offered",
@@ -3106,6 +3100,12 @@
     {
       "title": "Bpost",
       "url": "https://www.intigriti.com/programs/bpost/dummy/detail",
+      "bounty": "Bounty offered",
+      "source": "Intigriti"
+    },
+    {
+      "title": "Business Insider",
+      "url": "https://www.intigriti.com/programs/axelspringerse/insiderinc/detail",
       "bounty": "Bounty offered",
       "source": "Intigriti"
     },
@@ -3254,12 +3254,6 @@
       "source": "Intigriti"
     },
     {
-      "title": "Fing Bug Bounty Program",
-      "url": "https://www.intigriti.com/programs/lansweeper/fing/detail",
-      "bounty": "\u20ac3,500",
-      "source": "Intigriti"
-    },
-    {
       "title": "Fluvius",
       "url": "https://www.intigriti.com/programs/fluvius/fluvius/detail",
       "bounty": "\u20ac5,500",
@@ -3281,6 +3275,12 @@
       "title": "HRS Group VDP",
       "url": "https://www.intigriti.com/programs/hrsgroup/hrsgroupvdp/detail",
       "bounty": "Bounty offered",
+      "source": "Intigriti"
+    },
+    {
+      "title": "Here Technologies",
+      "url": "https://www.intigriti.com/programs/heretechnologies/heretechnologies/detail",
+      "bounty": "\u20ac2,000",
       "source": "Intigriti"
     },
     {
@@ -3590,12 +3590,6 @@
       "source": "Intigriti"
     },
     {
-      "title": "SimScale",
-      "url": "https://www.intigriti.com/programs/simscale/simscale/detail",
-      "bounty": "\u20ac6,000",
-      "source": "Intigriti"
-    },
-    {
       "title": "Social Deal",
       "url": "https://www.intigriti.com/programs/socialdeal/socialdeal/detail",
       "bounty": "\u20ac1,000",
@@ -3617,12 +3611,6 @@
       "title": "Speakap Responsible Disclosure",
       "url": "https://www.intigriti.com/programs/speakap/speakapresponsibledisclosure/detail",
       "bounty": "Bounty offered",
-      "source": "Intigriti"
-    },
-    {
-      "title": "Sqills",
-      "url": "https://www.intigriti.com/programs/sqills/sqillscorporatewebsite/detail",
-      "bounty": "\u20ac2,500",
       "source": "Intigriti"
     },
     {

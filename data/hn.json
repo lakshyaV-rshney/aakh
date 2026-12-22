@@ -1,25 +1,109 @@
 {
-  "fetched_at": "2026-12-21T05:54:10.288305+00:00",
+  "fetched_at": "2026-12-22T06:51:47.124845+00:00",
   "stories": [
     {
-      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-      "summary": "",
-      "published": "2026-12-21T00:41:17Z",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "summary": "See also <a href=\"https:&#x2F;&#x2F;www.jonat.li&#x2F;writing&#x2F;share-your-traces\" rel=\"nofollow\">https:&#x2F;&#x2F;www.jonat.li&#x2F;writing&#x2F;share-your-traces</a>",
+      "published": "2026-12-21T19:52:37Z",
       "source": "Hacker News"
     },
     {
-      "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "title": "OpenAI Voyager",
+      "url": "https://openai.com/index/voyager/",
       "summary": "",
-      "published": "2026-12-21T01:30:52Z",
+      "published": "2026-12-21T13:58:01Z",
       "source": "Hacker News"
     },
     {
-      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
-      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+      "url": "https://twitter.com/littmath/status/2135122318204526837",
       "summary": "",
-      "published": "2026-12-21T01:58:31Z",
+      "published": "2026-12-21T23:59:00Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "url": "https://news.ycombinator.com/item?id=51000903",
+      "summary": "Ran this gist verbatim for my family tree: https:&#x2F;&#x2F;gist.github.com&#x2F;steveruizok&#x2F;9741dbc3726334adbc037f7316aa1914<p>&quot;Opus 5.6&#x27;s safeguards stopped the response above&quot;",
+      "published": "2026-12-22T02:25:42Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Apple Container (2025)",
+      "url": "https://github.com/apple/container",
+      "summary": "",
+      "published": "2026-12-21T23:42:42Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Vending-Bench 3",
+      "url": "https://andonlabs.com/evals/vending-bench-3",
+      "summary": "Hi HN!\nI&#x27;m Lukas from Andon Labs. We just posted Vending-Bench 3 where teams of AI agents run a vending enterprise, buying and selling machines and writing their own business software.<p>Vending-Bench was created to measure long-term coherence during a time when most AIs were terrible at this. ",
+      "published": "2026-12-19T02:07:57Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+      "url": "https://iacr.org/policy/ai_statement.html",
+      "summary": "",
+      "published": "2026-12-21T22:56:11Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "slean: A faster, drop-in Lean 4 toolchain that just works",
+      "url": "https://github.com/vjeux/slean",
+      "summary": "",
+      "published": "2026-12-20T22:13:35Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Anthropic Just Exposed the Whole AI Shitshow [video]",
+      "url": "https://www.youtube.com/watch?v=-x8V1sE9WLc",
+      "summary": "",
+      "published": "2026-12-21T20:35:49Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: So, where is all the improvement?",
+      "url": "https://news.ycombinator.com/item?id=50993690",
+      "summary": "Good coding AI has been around for a little more than a year. In my company, we&#x27;ve been using it day in day out since Claude code came out. We fixed a lot of bugs, refactored many processes, created a lot of new tools, redesigned a lot of old ones. Things have changed significantly for our user",
+      "published": "2026-12-21T17:27:26Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Japan favoured by AI models when tested on open-ended cultural questions",
+      "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
+      "summary": "",
+      "published": "2026-12-21T16:49:21Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "LibreOffice is and will always be free and open source software",
+      "url": "https://fosstodon.org/@libreoffice/117818128695322872",
+      "summary": "",
+      "published": "2026-12-21T13:23:15Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+      "summary": "",
+      "published": "2026-12-21T12:54:46Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "I am not afraid for the future of mathematics",
+      "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
+      "summary": "",
+      "published": "2026-12-21T12:25:03Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Epic Games prohibits AI models to train on their content",
+      "url": "https://legal.epicgames.com/epicgames/tos/preview",
+      "summary": "",
+      "published": "2026-12-21T09:38:13Z",
       "source": "Hacker News"
     },
     {
@@ -30,10 +114,38 @@
       "source": "Hacker News"
     },
     {
+      "title": "EY study finds AI value is lost where work hasn\u2019t been redesigned",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "summary": "",
+      "published": "2026-12-21T01:58:31Z",
+      "source": "Hacker News"
+    },
+    {
       "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
       "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
       "summary": "",
       "published": "2026-12-21T01:45:19Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "summary": "",
+      "published": "2026-12-21T01:30:52Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "summary": "",
+      "published": "2026-12-21T00:41:17Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Unexpected goal drift during use of an internal model",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "summary": "<a href=\"https:&#x2F;&#x2F;www.reuters.com&#x2F;business&#x2F;openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.reuters.com&#x2F;business&#x2F;openai-halts-ai-experiment-...</a>",
+      "published": "2026-12-20T23:00:07Z",
       "source": "Hacker News"
     },
     {
@@ -62,132 +174,6 @@
       "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
       "summary": "",
       "published": "2026-12-20T07:51:46Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over \u211a",
-      "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
-      "summary": "",
-      "published": "2026-12-20T01:22:26Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-      "summary": "<a href=\"https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;math&#x2F;tree&#x2F;82134501e62799757b9ca899d24403885c3dd1bf&#x2F;preprints&#x2F;The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;math&#x2F",
-      "published": "2026-12-20T00:59:15Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Cancel Claude and Keep AI Research Open",
-      "url": "https://dumpclaude.com/",
-      "summary": "",
-      "published": "2026-12-19T21:29:21Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
-      "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
-      "summary": "",
-      "published": "2026-12-19T20:49:45Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Young people fear AI taking their jobs. Mounting evidence suggests they're right",
-      "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
-      "summary": "",
-      "published": "2026-12-19T20:04:52Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Mateo Fl\u00f3rez, 90-year-old inventor creating paintings with X-ray and a scalpel",
-      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
-      "summary": "",
-      "published": "2026-12-19T20:02:01Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
-      "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
-      "summary": "",
-      "published": "2026-12-19T19:26:41Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Tell HN: Opus 5.5 refuses to work on any \u201cbiology-adjacent\u201d code",
-      "url": "https://news.ycombinator.com/item?id=50968353",
-      "summary": "I&#x27;m a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.<p>I&#x27;ve been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where ",
-      "published": "2026-12-19T18:29:30Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-      "summary": "",
-      "published": "2026-12-19T17:41:33Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Google releases an open-source tool that reduces coding agent token usage",
-      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-      "summary": "",
-      "published": "2026-12-19T16:58:16Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Linux in the Land of LLMs [video]",
-      "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
-      "summary": "",
-      "published": "2026-12-19T16:08:32Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "1Password to stop using Linux devices after fake job interview led to breach",
-      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-      "summary": "",
-      "published": "2026-12-19T15:15:45Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-      "summary": "",
-      "published": "2026-12-19T13:39:22Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Linux Kernel contributor claims hack of his phone by state hackers",
-      "url": "https://lwn.net/Articles/1105942/",
-      "summary": "",
-      "published": "2026-12-19T10:11:22Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-      "url": "https://news.ycombinator.com/item?id=50962809",
-      "summary": "I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecure email channel and r",
-      "published": "2026-12-19T08:04:59Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Ask HN: How can one help improve open models?",
-      "url": "https://news.ycombinator.com/item?id=50960937",
-      "summary": "in the wake of anthropic&#x27;s restrictions on pretraining research, i am curious, how can one help improve open models?",
-      "published": "2026-12-19T03:07:18Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Expanding our safeguards on AI research",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "summary": "",
-      "published": "2026-12-19T01:45:19Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
-      "summary": "",
-      "published": "2026-12-19T01:31:44Z",
       "source": "Hacker News"
     }
   ]
