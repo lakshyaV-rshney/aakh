@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T06:51:46.600521+00:00",
+  "fetched_at": "2026-12-23T06:16:11.959746+00:00",
   "bug_bounties": [
     {
       "title": "Omarchy",
@@ -2648,6 +2648,12 @@
       "source": "Bugcrowd"
     },
     {
+      "title": "Skin.Club Managed Public Bug Bounty Engagement",
+      "url": "https://bugcrowd.com/engagements/skinclub-public",
+      "bounty": "$3,000",
+      "source": "Bugcrowd"
+    },
+    {
       "title": "Skroutz Public Managed Bug Bounty",
       "url": "https://bugcrowd.com/engagements/skroutz",
       "bounty": "$5,000",
@@ -2873,12 +2879,6 @@
       "title": "Under Armour Corporate",
       "url": "https://bugcrowd.com/engagements/underarmour-corp",
       "bounty": "$2,500",
-      "source": "Bugcrowd"
-    },
-    {
-      "title": "Unisys Managed Bug Bounty Engagement",
-      "url": "https://bugcrowd.com/engagements/unisys-mbb-og",
-      "bounty": "$4,500",
       "source": "Bugcrowd"
     },
     {
@@ -3302,6 +3302,12 @@
       "source": "Intigriti"
     },
     {
+      "title": "Hostinger Sprint Program (POV)",
+      "url": "https://www.intigriti.com/programs/hostinger/hostingersprintprogrampov/detail",
+      "bounty": "$25,000",
+      "source": "Intigriti"
+    },
+    {
       "title": "House of HR Vulnerability Disclosure Program",
       "url": "https://www.intigriti.com/programs/houseofhr/houseofhrvulnerabilitydisclosureprogram/detail",
       "bounty": "Bounty offered",
@@ -3368,6 +3374,12 @@
       "source": "Intigriti"
     },
     {
+      "title": "Kinepolis Group",
+      "url": "https://www.intigriti.com/programs/kinepolis/website/detail",
+      "bounty": "\u20ac5,000",
+      "source": "Intigriti"
+    },
+    {
       "title": "Kiwa Vulnerability Disclosure Program",
       "url": "https://www.intigriti.com/programs/kiwa/kiwavdp/detail",
       "bounty": "Bounty offered",
@@ -3377,6 +3389,12 @@
       "title": "Kruidvat",
       "url": "https://www.intigriti.com/programs/aswatson/kruidvat/detail",
       "bounty": "$8,500",
+      "source": "Intigriti"
+    },
+    {
+      "title": "Lansweeper Bug Bounty Program",
+      "url": "https://www.intigriti.com/programs/lansweeper/lansweeper1/detail",
+      "bounty": "\u20ac2,000",
       "source": "Intigriti"
     },
     {
@@ -3478,12 +3496,6 @@
     {
       "title": "Orbia Responsible Disclosure",
       "url": "https://www.intigriti.com/programs/orbia/orbiavdp/detail",
-      "bounty": "Bounty offered",
-      "source": "Intigriti"
-    },
-    {
-      "title": "Partena Professional VDP",
-      "url": "https://www.intigriti.com/programs/partenaprofessional/partenaprofessionalvdp/detail",
       "bounty": "Bounty offered",
       "source": "Intigriti"
     },

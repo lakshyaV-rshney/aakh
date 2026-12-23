@@ -1,69 +1,69 @@
 {
-  "fetched_at": "2026-12-22T06:51:52.432368+00:00",
+  "fetched_at": "2026-12-23T06:16:18.842677+00:00",
   "hot_topics": [
     {
       "type": "repo",
       "title": "public-apis/public-apis",
       "description": "A collective list of free APIs",
       "url": "https://github.com/public-apis/public-apis",
-      "big_question": "How can you build a full-stack project in 48 hours using only free public APIs?",
-      "head_fake": "Stop paying for API keys when you can just clone this repo and start building."
+      "big_question": "Which free API could power your next weekend project without a credit card?",
+      "head_fake": "API hunter mode: activated"
     },
     {
       "type": "repo",
       "title": "EbookFoundation/free-programming-books",
       "description": ":books: Freely available programming books",
       "url": "https://github.com/EbookFoundation/free-programming-books",
-      "big_question": "Which single free book covers the gap in your current CS curriculum?",
-      "head_fake": "Your university library is overrated; this repo has the actual textbooks you need."
+      "big_question": "What's the one book on this list you've been meaning to read but keep putting off?",
+      "head_fake": "Library card: renewed"
     },
     {
       "type": "hn",
-      "title": "slean: A faster, drop-in Lean 4 toolchain that just works",
-      "description": "A faster, drop-in Lean 4 toolchain that just works",
-      "url": "https://github.com/vjeux/slean",
-      "big_question": "Can formal verification tools become accessible enough for undergraduate CS students?",
-      "head_fake": "Lean 4 is finally fast enough to not make you want to throw your laptop out the window."
+      "title": "Making AI represent knowledge more accurately using less space",
+      "description": "Research paper on efficient knowledge representation in AI models",
+      "url": "https://arxiv.org/abs/2612.32595",
+      "big_question": "How does this compression technique compare to the quantization methods you've seen in LLMs?",
+      "head_fake": "Brain: buffering..."
     },
     {
       "type": "hn",
-      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-      "description": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-      "url": "https://iacr.org/policy/ai_statement.html",
-      "big_question": "How will AI-generated proofs change the peer review process in cryptography?",
-      "head_fake": "The crypto community is drawing a line in the sand regarding AI-generated research."
+      "title": "Tiny Hat Linux \u2013 the new distro for old computers",
+      "description": "A lightweight Linux distribution designed for older hardware",
+      "url": "https://github.com/xyproto/tinyhat",
+      "big_question": "Could you revive that old laptop in your closet with this distro?",
+      "head_fake": "Old tech: new life"
     },
     {
       "type": "competition",
-      "title": "Codegeist 2026: Build with context. Ship with confidence.",
-      "description": "Codegeist 2026: Build with context. Ship with confidence.",
-      "url": "https://codegeist2026.devpost.com/",
-      "big_question": "What is the most practical feature you can ship in a hackathon setting?",
-      "head_fake": "Codegeist is back, and this year's theme is all about shipping, not just demoing."
+      "title": "Dev Winter of Creativity",
+      "description": "A winter-themed development competition on Devpost",
+      "url": "https://devwoc.devpost.com/",
+      "big_question": "What creative project could you build in the next two weeks?",
+      "head_fake": "Winter coding: on"
     },
     {
       "type": "bugbounty",
       "title": "Twilio",
-      "description": "Twilio Bug Bounty Program",
+      "description": "Bug bounty program for Twilio's communication platform",
       "url": "https://hackerone.com/twilio",
-      "big_question": "What are the most common logic errors in communication API integrations?",
-      "head_fake": "Twilio pays well for bugs, and their API surface is huge enough to find something."
+      "big_question": "Have you ever tried to find a vulnerability in a communication API?",
+      "head_fake": "Bug hunter: ready"
     },
     {
       "type": "floater",
-      "title": "The 20% Rule for Code Reviews",
-      "description": "Spend 80% of your review time on architecture and 20% on syntax.",
-      "url": "https://example.com/20-percent-rule",
-      "big_question": "Are you reviewing code or just nitpicking variable names?",
-      "head_fake": "Stop wasting your senior dev's time on semicolons; focus on the logic."
+      "title": "Morning Coffee Break",
+      "description": "Take a 5-minute break to stretch and hydrate before diving into code",
+      "url": "https://www.healthline.com/health/standing-desk",
+      "big_question": "When did you last take a proper break from your screen?",
+      "head_fake": "Stretch: 5 min"
     },
     {
       "type": "floater",
-      "title": "Why Your Local Dev Environment is Slow",
-      "description": "Common causes of high latency in local Docker and VM setups.",
-      "url": "https://example.com/slow-dev-env",
-      "big_question": "Is your code slow, or is your Docker volume mount the bottleneck?",
-      "head_fake": "Your code isn't slow; your file system permissions are killing your build times."
+      "title": "Daily Code Review",
+      "description": "Review yesterday's code commits to catch bugs early",
+      "url": "https://github.com/features/pull-requests",
+      "big_question": "What's one thing you'd improve in your last commit?",
+      "head_fake": "Code review: 10 min"
     }
   ]
 }

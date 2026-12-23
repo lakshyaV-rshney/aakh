@@ -1,33 +1,19 @@
 {
-  "fetched_at": "2026-12-22T06:51:46.472264+00:00",
+  "fetched_at": "2026-12-23T06:16:11.775322+00:00",
   "mlh_season_year": 2027,
   "season_quarter": "Q4 2026",
   "competitions": [
     {
-      "title": "Larpathon",
-      "url": "https://larpathon1.devpost.com/",
-      "deadline": "Dec 22, 2026",
-      "prize": "$500",
-      "source": "Devpost"
-    },
-    {
-      "title": "Codegeist 2026: Build with context. Ship with confidence.",
-      "url": "https://codegeist2026.devpost.com/",
-      "deadline": "Oct 27 - Dec 22, 2026",
-      "prize": "$120,000",
+      "title": "Dev Winter of Creativity",
+      "url": "https://devwoc.devpost.com/",
+      "deadline": "Dec 02 - 23, 2026",
+      "prize": "$0",
       "source": "Devpost"
     },
     {
       "title": "Creators AI Winter Challenge ",
       "url": "https://creators-ai-winter-challenge.devpost.com/",
-      "deadline": "Nov 19 - Dec 22, 2026",
-      "prize": "$0",
-      "source": "Devpost"
-    },
-    {
-      "title": "Dev Winter of Creativity",
-      "url": "https://devwoc.devpost.com/",
-      "deadline": "Dec 02 - 22, 2026",
+      "deadline": "Nov 19 - Dec 23, 2026",
       "prize": "$0",
       "source": "Devpost"
     },
@@ -43,6 +29,13 @@
       "url": "https://plus.devpost.com/",
       "deadline": "Dec 18 - 24, 2026",
       "prize": "$0",
+      "source": "Devpost"
+    },
+    {
+      "title": "CodeStorm Karachi - Hack Day 2026",
+      "url": "https://codestorm-karachi-hack-day.devpost.com/",
+      "deadline": "Dec 22 - 24, 2026",
+      "prize": "$100",
       "source": "Devpost"
     },
     {
@@ -71,6 +64,13 @@
       "url": "https://slayy-hacks.devpost.com/",
       "deadline": "Nov 07 - Dec 25, 2026",
       "prize": "$4,500",
+      "source": "Devpost"
+    },
+    {
+      "title": "Global Perceive Drawing Challenge  ",
+      "url": "https://perceive-drawing-challenge.devpost.com/",
+      "deadline": "Nov 23 - Dec 26, 2026",
+      "prize": "$50",
       "source": "Devpost"
     },
     {

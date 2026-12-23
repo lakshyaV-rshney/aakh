@@ -1,25 +1,165 @@
 {
-  "fetched_at": "2026-12-22T06:51:47.124845+00:00",
+  "fetched_at": "2026-12-23T06:16:12.892492+00:00",
   "stories": [
     {
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "url": "https://commontraces.org/",
-      "summary": "See also <a href=\"https:&#x2F;&#x2F;www.jonat.li&#x2F;writing&#x2F;share-your-traces\" rel=\"nofollow\">https:&#x2F;&#x2F;www.jonat.li&#x2F;writing&#x2F;share-your-traces</a>",
-      "published": "2026-12-21T19:52:37Z",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "summary": "",
+      "published": "2026-12-22T15:58:09Z",
       "source": "Hacker News"
     },
     {
-      "title": "OpenAI Voyager",
-      "url": "https://openai.com/index/voyager/",
-      "summary": "",
-      "published": "2026-12-21T13:58:01Z",
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "summary": "On December 8, the page said:<p>&gt; What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.<p><a href=\"https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261208220914&#x2F;https:&#x2F;&#x2F;www.cloudflare.c",
+      "published": "2026-12-23T00:28:03Z",
       "source": "Hacker News"
     },
     {
-      "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
-      "url": "https://twitter.com/littmath/status/2135122318204526837",
+      "title": "Tiny Hat Linux \u2013 the new distro for old computers",
+      "url": "https://github.com/xyproto/tinyhat",
       "summary": "",
-      "published": "2026-12-21T23:59:00Z",
+      "published": "2026-12-23T01:16:36Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Can decoding dog DNA explain how genes influence personality?",
+      "url": "https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality",
+      "summary": "",
+      "published": "2026-12-23T04:04:57Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: AI Labs, are there adults in the room?",
+      "url": "https://news.ycombinator.com/item?id=51017485",
+      "summary": "Obviously it&#x27;s getting harder to know what&#x27;s true and what&#x27;s just hype&#x2F;marketing&#x2F;fud etc ... but worrying signals keep flashing.<p>I&#x27;m not even talking about the constant barrage of massive hacks across the world, but i&#x27;m focusing on what (the hell) is going on at ",
+      "published": "2026-12-23T02:26:06Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "An update on OpenAI's approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update/",
+      "summary": "",
+      "published": "2026-12-22T22:40:46Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Making AI represent knowledge more accurately using less space",
+      "url": "https://arxiv.org/abs/2612.32595",
+      "summary": "",
+      "published": "2026-12-22T21:20:14Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "AI is worse for the climate than previously known",
+      "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+      "summary": "",
+      "published": "2026-12-22T21:02:33Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Israel has not lifted Gaza aid blockade, says as fifth child dies of hypothermia",
+      "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
+      "summary": "",
+      "published": "2026-12-22T20:56:14Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "I do not consent to be governed by AI corporations",
+      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+      "summary": "",
+      "published": "2026-12-22T19:28:08Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Anthropic is speedrunning the \"trust\" problem",
+      "url": "https://news.ycombinator.com/item?id=51010557",
+      "summary": "Anthropic was once the golden child; the antithesis to OpenAI. I\u2019ve read Empire of AI and the various literature that covered the infamous formation of OpenAI and split by the founders.<p>\u201cClaude\u201d has become both a household and professional term, and for most of the modern era with their custom har",
+      "published": "2026-12-22T18:00:00Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+      "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+      "summary": "",
+      "published": "2026-12-22T17:56:45Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "You probably want to train your own decision model",
+      "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
+      "summary": "",
+      "published": "2026-12-22T16:53:20Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "W3C Security incident of 19\u201320 December 2026",
+      "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/",
+      "summary": "",
+      "published": "2026-12-22T16:23:26Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
+      "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+      "summary": "",
+      "published": "2026-12-22T15:33:22Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Please Stop Talking to Me with AI",
+      "url": "https://www.404media.co/please-stop-talking-to-me-with-ai/",
+      "summary": "",
+      "published": "2026-12-22T14:13:17Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
+      "url": "https://apollo.rokas.dev/",
+      "summary": "Hi. I made a website that plays background sound for deep focus or just as a background noise. It mixes music generated live in the browser with real voices recorded in Mission Control during Apollo 11.<p>Inspiration: years ago here on HN I found lofiatc.com which played lofi music with live air tra",
+      "published": "2026-12-22T14:07:34Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Linux on Apple Silicon M1-M6",
+      "url": "https://aurorasilicon.org/",
+      "summary": "<a href=\"https:&#x2F;&#x2F;aurorasilicon.org&#x2F;blog&#x2F;aurora-beta&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;aurorasilicon.org&#x2F;blog&#x2F;aurora-beta&#x2F;</a>",
+      "published": "2026-12-22T13:38:26Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Does software architecture still matter when AI writes all the code?",
+      "url": "https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code",
+      "summary": "",
+      "published": "2026-12-22T10:00:52Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "url": "https://news.ycombinator.com/item?id=51004044",
+      "summary": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site.",
+      "published": "2026-12-22T09:36:14Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "ASML Statement on Match Act",
+      "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
+      "summary": "",
+      "published": "2026-12-22T07:36:41Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "I'm canceling my Anthropic Max subscription",
+      "url": "https://news.ycombinator.com/item?id=51002983",
+      "summary": "In light of Anthropic\u2019s recent restrictions on mathematics, research, biology, and security, I\u2019ve decided I can no longer contribute to its revenue.",
+      "published": "2026-12-22T07:34:38Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "summary": "For the past year I\u2019ve been paying Anthropic for a max subscription, and was very happy with the results.<p>With the recent guardrails changes, I no longer trust the model to write secure code.<p>Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use",
+      "published": "2026-12-22T07:21:28Z",
       "source": "Hacker News"
     },
     {
@@ -30,150 +170,17 @@
       "source": "Hacker News"
     },
     {
+      "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+      "url": "https://twitter.com/littmath/status/2135122318204526837",
+      "summary": "",
+      "published": "2026-12-21T23:59:00Z",
+      "source": "Hacker News"
+    },
+    {
       "title": "Apple Container (2025)",
       "url": "https://github.com/apple/container",
       "summary": "",
       "published": "2026-12-21T23:42:42Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Vending-Bench 3",
-      "url": "https://andonlabs.com/evals/vending-bench-3",
-      "summary": "Hi HN!\nI&#x27;m Lukas from Andon Labs. We just posted Vending-Bench 3 where teams of AI agents run a vending enterprise, buying and selling machines and writing their own business software.<p>Vending-Bench was created to measure long-term coherence during a time when most AIs were terrible at this. ",
-      "published": "2026-12-19T02:07:57Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-      "url": "https://iacr.org/policy/ai_statement.html",
-      "summary": "",
-      "published": "2026-12-21T22:56:11Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "slean: A faster, drop-in Lean 4 toolchain that just works",
-      "url": "https://github.com/vjeux/slean",
-      "summary": "",
-      "published": "2026-12-20T22:13:35Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Anthropic Just Exposed the Whole AI Shitshow [video]",
-      "url": "https://www.youtube.com/watch?v=-x8V1sE9WLc",
-      "summary": "",
-      "published": "2026-12-21T20:35:49Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Ask HN: So, where is all the improvement?",
-      "url": "https://news.ycombinator.com/item?id=50993690",
-      "summary": "Good coding AI has been around for a little more than a year. In my company, we&#x27;ve been using it day in day out since Claude code came out. We fixed a lot of bugs, refactored many processes, created a lot of new tools, redesigned a lot of old ones. Things have changed significantly for our user",
-      "published": "2026-12-21T17:27:26Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Japan favoured by AI models when tested on open-ended cultural questions",
-      "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
-      "summary": "",
-      "published": "2026-12-21T16:49:21Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "LibreOffice is and will always be free and open source software",
-      "url": "https://fosstodon.org/@libreoffice/117818128695322872",
-      "summary": "",
-      "published": "2026-12-21T13:23:15Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
-      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
-      "summary": "",
-      "published": "2026-12-21T12:54:46Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "I am not afraid for the future of mathematics",
-      "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
-      "summary": "",
-      "published": "2026-12-21T12:25:03Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Epic Games prohibits AI models to train on their content",
-      "url": "https://legal.epicgames.com/epicgames/tos/preview",
-      "summary": "",
-      "published": "2026-12-21T09:38:13Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Anthropic designed Rattle to prevent ML research",
-      "url": "https://twitter.com/macintogdev/status/2134722652149358923",
-      "summary": "",
-      "published": "2026-12-21T03:09:08Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "EY study finds AI value is lost where work hasn\u2019t been redesigned",
-      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-      "summary": "",
-      "published": "2026-12-21T01:58:31Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
-      "summary": "",
-      "published": "2026-12-21T01:45:19Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "summary": "",
-      "published": "2026-12-21T01:30:52Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-      "summary": "",
-      "published": "2026-12-21T00:41:17Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Unexpected goal drift during use of an internal model",
-      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
-      "summary": "<a href=\"https:&#x2F;&#x2F;www.reuters.com&#x2F;business&#x2F;openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.reuters.com&#x2F;business&#x2F;openai-halts-ai-experiment-...</a>",
-      "published": "2026-12-20T23:00:07Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
-      "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
-      "summary": "",
-      "published": "2026-12-20T16:57:50Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
-      "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
-      "summary": "",
-      "published": "2026-12-20T15:23:44Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Ask HN: Future of AI?",
-      "url": "https://news.ycombinator.com/item?id=50977135",
-      "summary": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering?",
-      "published": "2026-12-20T14:12:38Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Can Archives Remain Open in the Age of AI?",
-      "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
-      "summary": "",
-      "published": "2026-12-20T07:51:46Z",
       "source": "Hacker News"
     }
   ]
