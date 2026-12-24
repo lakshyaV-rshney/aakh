@@ -1,22 +1,8 @@
 {
-  "fetched_at": "2026-12-23T06:16:11.775322+00:00",
+  "fetched_at": "2026-12-24T06:23:27.845501+00:00",
   "mlh_season_year": 2027,
   "season_quarter": "Q4 2026",
   "competitions": [
-    {
-      "title": "Dev Winter of Creativity",
-      "url": "https://devwoc.devpost.com/",
-      "deadline": "Dec 02 - 23, 2026",
-      "prize": "$0",
-      "source": "Devpost"
-    },
-    {
-      "title": "Creators AI Winter Challenge ",
-      "url": "https://creators-ai-winter-challenge.devpost.com/",
-      "deadline": "Nov 19 - Dec 23, 2026",
-      "prize": "$0",
-      "source": "Devpost"
-    },
     {
       "title": "Inceptrix 3.0",
       "url": "https://inceptrix-hackathon.devpost.com/",
@@ -28,6 +14,20 @@
       "title": "plus",
       "url": "https://plus.devpost.com/",
       "deadline": "Dec 18 - 24, 2026",
+      "prize": "$0",
+      "source": "Devpost"
+    },
+    {
+      "title": "Dev Winter of Creativity",
+      "url": "https://devwoc.devpost.com/",
+      "deadline": "Dec 02 - 24, 2026",
+      "prize": "$0",
+      "source": "Devpost"
+    },
+    {
+      "title": "Creators AI Winter Challenge ",
+      "url": "https://creators-ai-winter-challenge.devpost.com/",
+      "deadline": "Nov 19 - Dec 24, 2026",
       "prize": "$0",
       "source": "Devpost"
     },

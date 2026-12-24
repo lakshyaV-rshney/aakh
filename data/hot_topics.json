@@ -1,69 +1,69 @@
 {
-  "fetched_at": "2026-12-23T06:16:18.842677+00:00",
+  "fetched_at": "2026-12-24T06:23:33.736031+00:00",
   "hot_topics": [
     {
       "type": "repo",
-      "title": "public-apis/public-apis",
-      "description": "A collective list of free APIs",
-      "url": "https://github.com/public-apis/public-apis",
-      "big_question": "Which free API could power your next weekend project without a credit card?",
-      "head_fake": "API hunter mode: activated"
+      "title": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "url": "https://github.com/obra/superpowers",
+      "big_question": "How can structured agentic methodologies reduce the cognitive load of complex software development tasks?",
+      "head_fake": "\ud83e\udd16\ud83d\ude80"
     },
     {
       "type": "repo",
-      "title": "EbookFoundation/free-programming-books",
-      "description": ":books: Freely available programming books",
-      "url": "https://github.com/EbookFoundation/free-programming-books",
-      "big_question": "What's the one book on this list you've been meaning to read but keep putting off?",
-      "head_fake": "Library card: renewed"
+      "title": "nilbuild/developer-roadmap",
+      "description": "Interactive roadmaps, guides and other educational content to help developers grow.",
+      "url": "https://github.com/nilbuild/developer-roadmap",
+      "big_question": "What is the most efficient path for a student to transition from theoretical CS knowledge to industry-ready engineering skills?",
+      "head_fake": "\ud83d\uddfa\ufe0f\ud83d\udcda"
     },
     {
       "type": "hn",
-      "title": "Making AI represent knowledge more accurately using less space",
-      "description": "Research paper on efficient knowledge representation in AI models",
-      "url": "https://arxiv.org/abs/2612.32595",
-      "big_question": "How does this compression technique compare to the quantization methods you've seen in LLMs?",
-      "head_fake": "Brain: buffering..."
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "description": "A technical deep dive into how Rust performance can rival or exceed optimized CUDA kernels in specific workloads.",
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "big_question": "Is the shift to high-level languages like Rust for high-performance computing a sign of diminishing returns in low-level optimization?",
+      "head_fake": "\ud83e\udd80\u26a1"
     },
     {
       "type": "hn",
-      "title": "Tiny Hat Linux \u2013 the new distro for old computers",
-      "description": "A lightweight Linux distribution designed for older hardware",
-      "url": "https://github.com/xyproto/tinyhat",
-      "big_question": "Could you revive that old laptop in your closet with this distro?",
-      "head_fake": "Old tech: new life"
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "description": "A comparative analysis of microVM and user-space kernel technologies for securing AI agent execution environments.",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "big_question": "Which isolation technology offers the best balance between security overhead and performance for running untrusted AI code?",
+      "head_fake": "\ud83d\udce6\ud83d\udee1\ufe0f"
     },
     {
       "type": "competition",
-      "title": "Dev Winter of Creativity",
-      "description": "A winter-themed development competition on Devpost",
-      "url": "https://devwoc.devpost.com/",
-      "big_question": "What creative project could you build in the next two weeks?",
-      "head_fake": "Winter coding: on"
+      "title": "Hack Canada 2027",
+      "description": "One of North America's largest student hackathons, offering significant prizes and networking opportunities.",
+      "url": "https://hackcanada.org",
+      "big_question": "How can participating in large-scale hackathons accelerate a student's portfolio development and professional network?",
+      "head_fake": "\ud83c\udde8\ud83c\udde6\ud83c\udfc6"
     },
     {
       "type": "bugbounty",
       "title": "Twilio",
-      "description": "Bug bounty program for Twilio's communication platform",
+      "description": "Public bug bounty program for the global communications platform, focusing on API and web application security.",
       "url": "https://hackerone.com/twilio",
-      "big_question": "Have you ever tried to find a vulnerability in a communication API?",
-      "head_fake": "Bug hunter: ready"
+      "big_question": "What are the most common security vulnerabilities in cloud-based communication APIs, and how can they be systematically identified?",
+      "head_fake": "\ud83d\udce1\ud83d\udd12"
     },
     {
       "type": "floater",
-      "title": "Morning Coffee Break",
-      "description": "Take a 5-minute break to stretch and hydrate before diving into code",
-      "url": "https://www.healthline.com/health/standing-desk",
-      "big_question": "When did you last take a proper break from your screen?",
-      "head_fake": "Stretch: 5 min"
+      "title": "The Rise of Agentic AI in DevOps",
+      "description": "Exploring how autonomous AI agents are transforming CI/CD pipelines and incident response workflows.",
+      "url": "https://example.com/agentic-devops",
+      "big_question": "Will autonomous AI agents replace junior DevOps roles, or will they create new categories of specialized human oversight?",
+      "head_fake": "\ud83e\udd16\ud83d\udd04"
     },
     {
       "type": "floater",
-      "title": "Daily Code Review",
-      "description": "Review yesterday's code commits to catch bugs early",
-      "url": "https://github.com/features/pull-requests",
-      "big_question": "What's one thing you'd improve in your last commit?",
-      "head_fake": "Code review: 10 min"
+      "title": "Rust in Systems Programming",
+      "description": "A look at why Rust is becoming the preferred language for systems programming and kernel development.",
+      "url": "https://example.com/rust-systems",
+      "big_question": "How does Rust's memory safety model impact the development of secure operating system components?",
+      "head_fake": "\ud83e\udd80\ud83d\udc27"
     }
   ]
 }
