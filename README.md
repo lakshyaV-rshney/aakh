@@ -6,7 +6,7 @@
 [![Python 3.11](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/lakshyaV-rshney/aakh)
 
-**v1.5.0** — [Live Dashboard](https://lakshyav-rshney.github.io/aakh/) • [Download Android APK](docs/downloads/Aakh.apk) • [Changelog](CHANGELOG.md) • [Developer Portfolio](https://lakshyavarshney.vercel.app)
+**v1.5.0** — [Live Dashboard](https://lakshyav-rshney.github.io/aakh/) • [Download Android APK](docs/downloads/Aakh.apk) • [Changelog](CHANGELOG.md) • [Developer Portfolio](https://lakshyavarshney.vercel.app) • [ganitFlow](https://ganitflow.vercel.app/)
 
 A self-updating morning developer dashboard and installable PWA / Android WebAPK app. Pulls trending repositories, open hackathons, bug bounties, and Hacker News every night, ranks personalized picks, and synthesizes `-14 LUFS` morning audio briefings before you wake up.
 
@@ -229,4 +229,4 @@ python -m http.server 8000
 [Create your own dashboard here.](https://github.com/lakshyaV-rshney/aakh)
 
 Developed & Maintained by **Lakshya Varshney**  
-[Portfolio](https://lakshyavarshney.vercel.app) | [GitHub](https://github.com/lakshyaV-rshney) | [LinkedIn](https://www.linkedin.com/in/-lakshya-varshney/) | [Android APK](https://lakshyav-rshney.github.io/aakh/downloads/Aakh.apk)
+[Portfolio](https://lakshyavarshney.vercel.app) | [ganitFlow](https://ganitflow.vercel.app/) | [GitHub](https://github.com/lakshyaV-rshney) | [LinkedIn](https://www.linkedin.com/in/-lakshya-varshney/) | [Android APK](https://lakshyav-rshney.github.io/aakh/downloads/Aakh.apk)
