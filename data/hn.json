@@ -1,18 +1,116 @@
 {
-  "fetched_at": "2026-12-24T06:23:30.311466+00:00",
+  "fetched_at": "2026-12-25T06:26:58.838139+00:00",
   "stories": [
     {
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "summary": "",
-      "published": "2026-12-23T17:46:50Z",
+      "published": "2026-12-23T19:17:45Z",
       "source": "Hacker News"
     },
     {
-      "title": "Beating optimized CUDA with ordinary Rust",
-      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "summary": "",
-      "published": "2026-12-23T16:29:20Z",
+      "published": "2026-12-24T11:33:09Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+      "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+      "summary": "",
+      "published": "2026-12-24T21:58:46Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "url": "https://calif.io/research/airdrop",
+      "summary": "",
+      "published": "2026-12-24T21:42:31Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "The IBM mainframe: How it runs and why it survives (2023)",
+      "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+      "summary": "",
+      "published": "2026-12-24T03:58:11Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Zerotier Data Security Incident",
+      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+      "summary": "",
+      "published": "2026-12-25T02:49:27Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "He Waited Nine Years in Prison for His Lawyer to File a Single Brief",
+      "url": "https://www.propublica.org/article/post-conviction-legal-delays-pennsylvania",
+      "summary": "",
+      "published": "2026-12-24T21:25:01Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Tell HN: Merry Christmas",
+      "url": "https://news.ycombinator.com/item?id=51042923",
+      "summary": "If you&#x27;re in some parts of the world like me, Christmas is here! If there was ever a time to &quot;touch grass&quot; (or perhaps even a real Christmas tree), now is it.<p>What a crazy year it has been. Regardless of our individual stances on AI, I think we&#x27;ve all been caught up quite a bit",
+      "published": "2026-12-24T21:21:53Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "summary": "",
+      "published": "2026-12-24T20:02:13Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Silicon Valley Is Debating Whether AI Should Rule Us",
+      "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/",
+      "summary": "",
+      "published": "2026-12-24T18:55:36Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
+      "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
+      "summary": "",
+      "published": "2026-12-24T17:17:48Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+      "url": "https://news.ycombinator.com/item?id=51039208",
+      "summary": "Forgive my Grug-brained question here but I&#x27;ve been stuck on this the last few days so I&#x27;m hoping someone will talk me out of making a foolish spending decision.<p>The setup in the title costs $10,799.00 or you can lease it for $224.16 a month for 36 months. At the end of the lease you can",
+      "published": "2026-12-24T15:58:39Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Rust 1.101",
+      "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+      "summary": "",
+      "published": "2026-12-24T14:10:34Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "OpenAI has banned composing music in Codex",
+      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+      "summary": "",
+      "published": "2026-12-24T12:47:51Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "I Won Fabraix's Playground Challenge. Then They Asked for My ID",
+      "url": "https://www.lovethatforyou.blog/article/fabraix-playground-prize-not-paid",
+      "summary": "",
+      "published": "2026-12-24T08:26:30Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Did OpenAI just ban Codex from composing music through code?",
+      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+      "summary": "",
+      "published": "2026-12-24T05:23:39Z",
       "source": "Hacker News"
     },
     {
@@ -23,10 +121,10 @@
       "source": "Hacker News"
     },
     {
-      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "title": "Ono-Sendai Model 7",
+      "url": "https://runbeyondreality.com/",
       "summary": "",
-      "published": "2026-12-23T19:56:25Z",
+      "published": "2026-12-23T23:06:06Z",
       "source": "Hacker News"
     },
     {
@@ -37,31 +135,24 @@
       "source": "Hacker News"
     },
     {
-      "title": "Ono-Sendai Model 7",
-      "url": "https://runbeyondreality.com/",
-      "summary": "",
-      "published": "2026-12-23T23:06:06Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "OpenAI just banned Codex from composing music through code",
-      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
-      "summary": "",
-      "published": "2026-12-24T05:23:39Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "OpenAI, Meta executives hire astrologers and witches to gain an edge in AI race",
-      "url": "https://www.firstpost.com/tech/openai-meta-executives-hire-astrologers-and-witches-to-gain-an-edge-in-ai-race-report-14068491.html",
-      "summary": "",
-      "published": "2026-12-24T06:01:36Z",
-      "source": "Hacker News"
-    },
-    {
       "title": "Anthropic's \"shadow company\" of AI agents",
       "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
       "summary": "",
       "published": "2026-12-23T20:58:30Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Tell HN: You can't use Claude to improve your SaaS security",
+      "url": "https://news.ycombinator.com/item?id=51028412",
+      "summary": "My coding session was just running for an hour and suddenly stopped by saying &quot;Opus 5.6&#x27;s safeguards flagged this message. Our intentionally broad safeguards allow us to deliver more capabilities faster, but can sometimes flag legitimate coding and cybersecurity tasks. Send feedback or lea",
+      "published": "2026-12-23T20:23:53Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "summary": "",
+      "published": "2026-12-23T19:56:25Z",
       "source": "Hacker News"
     },
     {
@@ -83,6 +174,20 @@
       "url": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
       "summary": "",
       "published": "2026-12-23T18:20:05Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "summary": "",
+      "published": "2026-12-23T17:46:50Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "summary": "",
+      "published": "2026-12-23T16:29:20Z",
       "source": "Hacker News"
     },
     {
@@ -132,76 +237,6 @@
       "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
       "summary": "",
       "published": "2026-12-23T13:19:20Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Show HN: Cubicles",
-      "url": "https://karimmaassen.com/cubicles/",
-      "summary": "A little web game that I designed 15 years ago (...) but finally got to build it thanks to AI (sigh). Heavily inspired by Yoshi&#x27;s Cookie, for those who remember.",
-      "published": "2026-12-23T11:58:33Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "url": "https://news.ycombinator.com/item?id=51020354",
-      "summary": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything.<p>AI will become the OS, and the OS will become an AI model that speaks mach",
-      "published": "2026-12-23T08:57:45Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Ask HN: AI Labs, are there adults in the room?",
-      "url": "https://news.ycombinator.com/item?id=51017485",
-      "summary": "Obviously it&#x27;s getting harder to know what&#x27;s true and what&#x27;s just hype&#x2F;marketing&#x2F;fud etc ... but worrying signals keep flashing.<p>I&#x27;m not even talking about the constant barrage of massive hacks across the world, but i&#x27;m focusing on what (the hell) is going on at ",
-      "published": "2026-12-23T02:26:06Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "2027 will be a pivotal year for Rust",
-      "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/",
-      "summary": "",
-      "published": "2026-12-23T01:28:56Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Tiny Hat Linux \u2013 the new distro for old computers",
-      "url": "https://github.com/xyproto/tinyhat",
-      "summary": "",
-      "published": "2026-12-23T01:16:36Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "url": "https://news.ycombinator.com/item?id=51016411",
-      "summary": "On December 8, the page said:<p>&gt; What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.<p><a href=\"https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261208220914&#x2F;https:&#x2F;&#x2F;www.cloudflare.c",
-      "published": "2026-12-23T00:28:03Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "An update on OpenAI's approach to safety cases",
-      "url": "https://openai.com/index/openai-safety-cases-update/",
-      "summary": "",
-      "published": "2026-12-22T22:40:46Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Making AI represent knowledge more accurately using less space",
-      "url": "https://arxiv.org/abs/2612.32595",
-      "summary": "",
-      "published": "2026-12-22T21:20:14Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "AI is worse for the climate than previously known",
-      "url": "https://skepticalscience.com/ai-worse-for-climate.html",
-      "summary": "",
-      "published": "2026-12-22T21:02:33Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Israel has not lifted Gaza aid blockade, says as fifth child dies of hypothermia",
-      "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
-      "summary": "",
-      "published": "2026-12-22T20:56:14Z",
       "source": "Hacker News"
     }
   ]

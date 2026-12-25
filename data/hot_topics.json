@@ -1,69 +1,69 @@
 {
-  "fetched_at": "2026-12-24T06:23:33.736031+00:00",
+  "fetched_at": "2026-12-25T06:27:03.446261+00:00",
   "hot_topics": [
     {
       "type": "repo",
       "title": "obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "url": "https://github.com/obra/superpowers",
-      "big_question": "How can structured agentic methodologies reduce the cognitive load of complex software development tasks?",
-      "head_fake": "\ud83e\udd16\ud83d\ude80"
+      "big_question": "Can structured agentic methodologies actually improve code quality in student projects?",
+      "head_fake": "\ud83d\ude80 New agentic framework drops"
     },
     {
       "type": "repo",
-      "title": "nilbuild/developer-roadmap",
-      "description": "Interactive roadmaps, guides and other educational content to help developers grow.",
-      "url": "https://github.com/nilbuild/developer-roadmap",
-      "big_question": "What is the most efficient path for a student to transition from theoretical CS knowledge to industry-ready engineering skills?",
-      "head_fake": "\ud83d\uddfa\ufe0f\ud83d\udcda"
+      "title": "freeCodeCamp/freeCodeCamp",
+      "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and more.",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "big_question": "What are the key architectural patterns used in large-scale open-source educational platforms?",
+      "head_fake": "\ud83d\udcda Open-source learning platform"
     },
     {
       "type": "hn",
-      "title": "Beating optimized CUDA with ordinary Rust",
-      "description": "A technical deep dive into how Rust performance can rival or exceed optimized CUDA kernels in specific workloads.",
-      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-      "big_question": "Is the shift to high-level languages like Rust for high-performance computing a sign of diminishing returns in low-level optimization?",
-      "head_fake": "\ud83e\udd80\u26a1"
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "description": "A detailed analysis of a critical security vulnerability in AirDrop.",
+      "url": "https://calif.io/research/airdrop",
+      "big_question": "How do zero-click vulnerabilities exploit trust models in local network protocols?",
+      "head_fake": "\ud83d\udd13 Critical AirDrop exploit revealed"
     },
     {
       "type": "hn",
-      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "description": "A comparative analysis of microVM and user-space kernel technologies for securing AI agent execution environments.",
-      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-      "big_question": "Which isolation technology offers the best balance between security overhead and performance for running untrusted AI code?",
-      "head_fake": "\ud83d\udce6\ud83d\udee1\ufe0f"
+      "title": "The IBM mainframe: How it runs and why it survives (2023)",
+      "description": "An in-depth look at the architecture and enduring relevance of IBM mainframes.",
+      "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+      "big_question": "What lessons can modern distributed systems learn from legacy mainframe design?",
+      "head_fake": "\ud83c\udfdb\ufe0f Mainframes still rule the enterprise"
     },
     {
       "type": "competition",
       "title": "Hack Canada 2027",
-      "description": "One of North America's largest student hackathons, offering significant prizes and networking opportunities.",
+      "description": "One of North America's largest student hackathons, offering prizes and mentorship.",
       "url": "https://hackcanada.org",
-      "big_question": "How can participating in large-scale hackathons accelerate a student's portfolio development and professional network?",
-      "head_fake": "\ud83c\udde8\ud83c\udde6\ud83c\udfc6"
+      "big_question": "How can participating in large-scale hackathons accelerate career readiness for CS students?",
+      "head_fake": "\ud83c\udfc6 Major hackathon registration open"
     },
     {
       "type": "bugbounty",
       "title": "Twilio",
-      "description": "Public bug bounty program for the global communications platform, focusing on API and web application security.",
+      "description": "Bug bounty program for Twilio's communication platform.",
       "url": "https://hackerone.com/twilio",
-      "big_question": "What are the most common security vulnerabilities in cloud-based communication APIs, and how can they be systematically identified?",
-      "head_fake": "\ud83d\udce1\ud83d\udd12"
+      "big_question": "What are the common security pitfalls in API-driven communication platforms?",
+      "head_fake": "\ud83d\udcb0 Twilio bounty program active"
     },
     {
       "type": "floater",
-      "title": "The Rise of Agentic AI in DevOps",
-      "description": "Exploring how autonomous AI agents are transforming CI/CD pipelines and incident response workflows.",
-      "url": "https://example.com/agentic-devops",
-      "big_question": "Will autonomous AI agents replace junior DevOps roles, or will they create new categories of specialized human oversight?",
-      "head_fake": "\ud83e\udd16\ud83d\udd04"
+      "title": "Morning Coffee Break",
+      "description": "Take a moment to hydrate and stretch before diving into code.",
+      "url": "https://example.com/coffee",
+      "big_question": "How does regular physical movement impact coding productivity?",
+      "head_fake": "\u2615 Time for a break"
     },
     {
       "type": "floater",
-      "title": "Rust in Systems Programming",
-      "description": "A look at why Rust is becoming the preferred language for systems programming and kernel development.",
-      "url": "https://example.com/rust-systems",
-      "big_question": "How does Rust's memory safety model impact the development of secure operating system components?",
-      "head_fake": "\ud83e\udd80\ud83d\udc27"
+      "title": "Daily Coding Challenge",
+      "description": "Solve a quick algorithmic problem to warm up your problem-solving skills.",
+      "url": "https://leetcode.com/problemset/daily-challenge/",
+      "big_question": "Does consistent daily practice improve long-term algorithmic proficiency?",
+      "head_fake": "\ud83e\udde9 Daily coding challenge ready"
     }
   ]
 }

@@ -1,50 +1,8 @@
 {
-  "fetched_at": "2026-12-24T06:23:27.845501+00:00",
+  "fetched_at": "2026-12-25T06:26:58.123068+00:00",
   "mlh_season_year": 2027,
   "season_quarter": "Q4 2026",
   "competitions": [
-    {
-      "title": "Inceptrix 3.0",
-      "url": "https://inceptrix-hackathon.devpost.com/",
-      "deadline": "Nov 05 - Dec 24, 2026",
-      "prize": "\u20b9 0",
-      "source": "Devpost"
-    },
-    {
-      "title": "plus",
-      "url": "https://plus.devpost.com/",
-      "deadline": "Dec 18 - 24, 2026",
-      "prize": "$0",
-      "source": "Devpost"
-    },
-    {
-      "title": "Dev Winter of Creativity",
-      "url": "https://devwoc.devpost.com/",
-      "deadline": "Dec 02 - 24, 2026",
-      "prize": "$0",
-      "source": "Devpost"
-    },
-    {
-      "title": "Creators AI Winter Challenge ",
-      "url": "https://creators-ai-winter-challenge.devpost.com/",
-      "deadline": "Nov 19 - Dec 24, 2026",
-      "prize": "$0",
-      "source": "Devpost"
-    },
-    {
-      "title": "CodeStorm Karachi - Hack Day 2026",
-      "url": "https://codestorm-karachi-hack-day.devpost.com/",
-      "deadline": "Dec 22 - 24, 2026",
-      "prize": "$100",
-      "source": "Devpost"
-    },
-    {
-      "title": "FRONTIER//26",
-      "url": "https://frontier26.devpost.com/",
-      "deadline": "Dec 04 - 24, 2026",
-      "prize": "$0",
-      "source": "Devpost"
-    },
     {
       "title": "Christmas Build Cafe \u2013 Kiro Build Challenge",
       "url": "https://christmas-build-cafe-kiro.devpost.com/",
@@ -67,10 +25,52 @@
       "source": "Devpost"
     },
     {
+      "title": "Dev Winter of Creativity",
+      "url": "https://devwoc.devpost.com/",
+      "deadline": "Dec 02 - 25, 2026",
+      "prize": "$0",
+      "source": "Devpost"
+    },
+    {
+      "title": "Creators AI Winter Challenge ",
+      "url": "https://creators-ai-winter-challenge.devpost.com/",
+      "deadline": "Nov 19 - Dec 25, 2026",
+      "prize": "$0",
+      "source": "Devpost"
+    },
+    {
       "title": "Global Perceive Drawing Challenge  ",
       "url": "https://perceive-drawing-challenge.devpost.com/",
       "deadline": "Nov 23 - Dec 26, 2026",
       "prize": "$50",
+      "source": "Devpost"
+    },
+    {
+      "title": "GenomeX: Decoding the Blueprint of Life",
+      "url": "https://genomex.devpost.com/",
+      "deadline": "Dec 05 - 26, 2026",
+      "prize": "$0",
+      "source": "Devpost"
+    },
+    {
+      "title": "Smart Infrastructure",
+      "url": "https://smart-infrastructure.devpost.com/",
+      "deadline": "Dec 10 - 26, 2026",
+      "prize": "$0",
+      "source": "Devpost"
+    },
+    {
+      "title": "Future Materials",
+      "url": "https://future-materials.devpost.com/",
+      "deadline": "Dec 10 - 26, 2026",
+      "prize": "$0",
+      "source": "Devpost"
+    },
+    {
+      "title": "Computational Science Challenge",
+      "url": "https://computational-science.devpost.com/",
+      "deadline": "Dec 10 - 26, 2026",
+      "prize": "$0",
       "source": "Devpost"
     },
     {
