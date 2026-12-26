@@ -1,43 +1,8 @@
 {
-  "fetched_at": "2026-12-25T06:26:58.123068+00:00",
+  "fetched_at": "2026-12-26T06:13:11.296097+00:00",
   "mlh_season_year": 2027,
   "season_quarter": "Q4 2026",
   "competitions": [
-    {
-      "title": "Christmas Build Cafe \u2013 Kiro Build Challenge",
-      "url": "https://christmas-build-cafe-kiro.devpost.com/",
-      "deadline": "Dec 19 - 25, 2026",
-      "prize": "$0",
-      "source": "Devpost"
-    },
-    {
-      "title": "MCA 2026 projects",
-      "url": "https://mca-2026-projects.devpost.com/",
-      "deadline": "Feb 27 - Dec 25, 2026",
-      "prize": "$0",
-      "source": "Devpost"
-    },
-    {
-      "title": "SLAY HACKS",
-      "url": "https://slayy-hacks.devpost.com/",
-      "deadline": "Nov 07 - Dec 25, 2026",
-      "prize": "$4,500",
-      "source": "Devpost"
-    },
-    {
-      "title": "Dev Winter of Creativity",
-      "url": "https://devwoc.devpost.com/",
-      "deadline": "Dec 02 - 25, 2026",
-      "prize": "$0",
-      "source": "Devpost"
-    },
-    {
-      "title": "Creators AI Winter Challenge ",
-      "url": "https://creators-ai-winter-challenge.devpost.com/",
-      "deadline": "Nov 19 - Dec 25, 2026",
-      "prize": "$0",
-      "source": "Devpost"
-    },
     {
       "title": "Global Perceive Drawing Challenge  ",
       "url": "https://perceive-drawing-challenge.devpost.com/",
@@ -53,8 +18,8 @@
       "source": "Devpost"
     },
     {
-      "title": "Smart Infrastructure",
-      "url": "https://smart-infrastructure.devpost.com/",
+      "title": "Computational Science Challenge",
+      "url": "https://computational-science.devpost.com/",
       "deadline": "Dec 10 - 26, 2026",
       "prize": "$0",
       "source": "Devpost"
@@ -67,9 +32,44 @@
       "source": "Devpost"
     },
     {
-      "title": "Computational Science Challenge",
-      "url": "https://computational-science.devpost.com/",
+      "title": "Smart Infrastructure",
+      "url": "https://smart-infrastructure.devpost.com/",
       "deadline": "Dec 10 - 26, 2026",
+      "prize": "$0",
+      "source": "Devpost"
+    },
+    {
+      "title": "BioDiscovery: Exploring the Science of Life",
+      "url": "https://biodiscovery.devpost.com/",
+      "deadline": "Dec 05 - 26, 2026",
+      "prize": "$0",
+      "source": "Devpost"
+    },
+    {
+      "title": "Dev Winter of Creativity",
+      "url": "https://devwoc.devpost.com/",
+      "deadline": "Dec 02 - 26, 2026",
+      "prize": "$0",
+      "source": "Devpost"
+    },
+    {
+      "title": "CiV Advent Mini-CTF Week ",
+      "url": "https://civ-advent-mini-ctf-week.devpost.com/",
+      "deadline": "Dec 20 - 26, 2026",
+      "prize": "$10",
+      "source": "Devpost"
+    },
+    {
+      "title": "GenHacks",
+      "url": "https://genhacks-open.devpost.com/",
+      "deadline": "Nov 01 - Dec 26, 2026",
+      "prize": "$CAD 1,050",
+      "source": "Devpost"
+    },
+    {
+      "title": "Global FinTech Innovation Challenge 2026",
+      "url": "https://global-fintech-2026.devpost.com/",
+      "deadline": "Dec 20 - 27, 2026",
       "prize": "$0",
       "source": "Devpost"
     },

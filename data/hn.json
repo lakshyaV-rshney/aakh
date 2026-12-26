@@ -1,18 +1,130 @@
 {
-  "fetched_at": "2026-12-25T06:26:58.838139+00:00",
+  "fetched_at": "2026-12-26T06:13:11.926825+00:00",
   "stories": [
     {
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "title": "The Grug Brained Developer (2022)",
+      "url": "https://grugbrain.dev/",
       "summary": "",
-      "published": "2026-12-23T19:17:45Z",
+      "published": "2026-12-25T13:35:44Z",
       "source": "Hacker News"
     },
     {
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
       "summary": "",
-      "published": "2026-12-24T11:33:09Z",
+      "published": "2026-12-25T19:58:31Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "summary": "Just read through Anthropic\u2019s privacy policy<p><a href=\"https:&#x2F;&#x2F;www.anthropic.com&#x2F;legal&#x2F;privacy\" rel=\"nofollow\">https:&#x2F;&#x2F;www.anthropic.com&#x2F;legal&#x2F;privacy</a><p>Section 10 says about my inputs and outputs:\nTo improve the Services and conduct research (excluding m",
+      "published": "2026-12-25T15:34:21Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "summary": "",
+      "published": "2026-12-25T23:17:07Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "summary": "<a href=\"https:&#x2F;&#x2F;www.space.com&#x2F;space-exploration&#x2F;international-space-station&#x2F;astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line\" rel=\"nofollow\">https:&#x2F;&#x2F;www.space.com&#x2F;space-exploration&#x2F;international-spac",
+      "published": "2026-12-25T18:32:19Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "url": "https://github.com/daedlock/hyperbox",
+      "summary": "",
+      "published": "2026-12-25T20:26:59Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "I Built a Ruby Compiler",
+      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "summary": "",
+      "published": "2026-12-25T20:05:39Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "summary": "",
+      "published": "2026-12-25T17:35:19Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "FTLC is a _fast_ C and C++ compiler",
+      "url": "https://github.com/rysana-os/ftlc",
+      "summary": "",
+      "published": "2026-12-26T02:35:56Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Bash is the only tool a coding agent needs",
+      "url": "https://ytimesy.com/blog/bash-only",
+      "summary": "",
+      "published": "2026-12-26T00:25:10Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "AI Is an Anti-Tool",
+      "url": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
+      "summary": "",
+      "published": "2026-12-25T16:21:01Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "summary": "",
+      "published": "2026-12-25T14:59:14Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Tell HN: Bitbucket deleted my years old repositories without warning",
+      "url": "https://news.ycombinator.com/item?id=51048950",
+      "summary": "I have several hobby projects dating back few years ago in 2012. I didn&#x27;t log in for few years I would say that&#x27;s my fault but today, to my surprise, all my repositories were deleted and there&#x27;s no communication in my email inbox warning me about my repositories being deleted.<p>Suppo",
+      "published": "2026-12-25T12:47:03Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
+      "url": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
+      "summary": "",
+      "published": "2026-12-25T12:36:02Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: Open-source Pixel Art games harness",
+      "url": "https://pixelart.studio/",
+      "summary": "visual reciepes, fast rust game engine, logic in lua, publish on click, plugin store, free, no-license model.<p>The AI is instructed to label the game and check if the game is a clone and mark it. Clones are hidden on the community page. The idea is incentivize uniqueness.",
+      "published": "2026-12-25T11:34:31Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
+      "url": "https://regolith-desktop.com/",
+      "summary": "",
+      "published": "2026-12-25T06:44:12Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "What's New in Ruby 4.1",
+      "url": "https://nithinbekal.com/posts/ruby-4-1/",
+      "summary": "<a href=\"https:&#x2F;&#x2F;codewithrails.com&#x2F;blog&#x2F;ruby-4-1-whats-new&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;codewithrails.com&#x2F;blog&#x2F;ruby-4-1-whats-new&#x2F;</a>",
+      "published": "2026-12-25T02:58:54Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Zerotier Data Security Incident",
+      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+      "summary": "",
+      "published": "2026-12-25T02:49:27Z",
       "source": "Hacker News"
     },
     {
@@ -30,20 +142,6 @@
       "source": "Hacker News"
     },
     {
-      "title": "The IBM mainframe: How it runs and why it survives (2023)",
-      "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
-      "summary": "",
-      "published": "2026-12-24T03:58:11Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Zerotier Data Security Incident",
-      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
-      "summary": "",
-      "published": "2026-12-25T02:49:27Z",
-      "source": "Hacker News"
-    },
-    {
       "title": "He Waited Nine Years in Prison for His Lawyer to File a Single Brief",
       "url": "https://www.propublica.org/article/post-conviction-legal-delays-pennsylvania",
       "summary": "",
@@ -55,6 +153,13 @@
       "url": "https://news.ycombinator.com/item?id=51042923",
       "summary": "If you&#x27;re in some parts of the world like me, Christmas is here! If there was ever a time to &quot;touch grass&quot; (or perhaps even a real Christmas tree), now is it.<p>What a crazy year it has been. Regardless of our individual stances on AI, I think we&#x27;ve all been caught up quite a bit",
       "published": "2026-12-24T21:21:53Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Local daily drivers \u2013 Qwen 4 35B-A3B and Muse Glimmer 1.5",
+      "url": "https://devnull.land/qwen4-glimmer-dec",
+      "summary": "",
+      "published": "2026-12-24T21:12:20Z",
       "source": "Hacker News"
     },
     {
@@ -86,6 +191,13 @@
       "source": "Hacker News"
     },
     {
+      "title": "I'm an AI Researcher. I Had AI Psychosis",
+      "url": "https://thewalrus.ca/ai-psychosis/",
+      "summary": "",
+      "published": "2026-12-24T15:18:54Z",
+      "source": "Hacker News"
+    },
+    {
       "title": "Rust 1.101",
       "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
       "summary": "",
@@ -100,143 +212,10 @@
       "source": "Hacker News"
     },
     {
-      "title": "I Won Fabraix's Playground Challenge. Then They Asked for My ID",
-      "url": "https://www.lovethatforyou.blog/article/fabraix-playground-prize-not-paid",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "summary": "",
-      "published": "2026-12-24T08:26:30Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Did OpenAI just ban Codex from composing music through code?",
-      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
-      "summary": "",
-      "published": "2026-12-24T05:23:39Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "I Stand with ASML",
-      "url": "https://lithowar.com/stand-with-asml/",
-      "summary": "",
-      "published": "2026-12-23T23:10:10Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Ono-Sendai Model 7",
-      "url": "https://runbeyondreality.com/",
-      "summary": "",
-      "published": "2026-12-23T23:06:06Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
-      "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
-      "summary": "",
-      "published": "2026-12-23T21:04:41Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Anthropic's \"shadow company\" of AI agents",
-      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-      "summary": "",
-      "published": "2026-12-23T20:58:30Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Tell HN: You can't use Claude to improve your SaaS security",
-      "url": "https://news.ycombinator.com/item?id=51028412",
-      "summary": "My coding session was just running for an hour and suddenly stopped by saying &quot;Opus 5.6&#x27;s safeguards flagged this message. Our intentionally broad safeguards allow us to deliver more capabilities faster, but can sometimes flag legitimate coding and cybersecurity tasks. Send feedback or lea",
-      "published": "2026-12-23T20:23:53Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-      "summary": "",
-      "published": "2026-12-23T19:56:25Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
-      "url": "https://gpumart.com/listings",
-      "summary": "",
-      "published": "2026-12-23T19:34:22Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-      "url": "https://news.ycombinator.com/item?id=51027707",
-      "summary": "Today I have been doing a fun, Christmas-themed mini CTF:  <a href=\"https:&#x2F;&#x2F;rootkit.zone&#x2F;challenges&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;rootkit.zone&#x2F;challenges&#x2F;</a><p>Separately, I have Daybreak Blue access, and thought I&#x27;d test to see if the Anthropic enshittificat",
-      "published": "2026-12-23T19:26:21Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "No human or AI has collected our security bounty yet",
-      "url": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
-      "summary": "",
-      "published": "2026-12-23T18:20:05Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "summary": "",
-      "published": "2026-12-23T17:46:50Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Beating optimized CUDA with ordinary Rust",
-      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-      "summary": "",
-      "published": "2026-12-23T16:29:20Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "OpenAI also becomes unusable \u2013 what next?",
-      "url": "https://news.ycombinator.com/item?id=51025085",
-      "summary": "I&#x27;m maintaining a not-very-used-anymore tool for generating ext2 filesystems. I&#x27;d like it to continue to work well for people still interested. Today I was just trying to harden it a bit using Astra. My prompts got rejected and all my other (unrelated) sessions got failure messages.\nI alre",
-      "published": "2026-12-23T16:17:24Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Tell HN: Anthropic doesn't need you forever",
-      "url": "https://news.ycombinator.com/item?id=51025030",
-      "summary": "Over the past week there&#x27;s been a significant amount of outrage over Anthropic&#x27;s decision to restrict pretraining use-cases on their latest 5.6 models. Many people have begun taking this moment to &quot;de-claude&quot;, forsaking their subscription and turning to competitors in hopes of ma",
-      "published": "2026-12-23T16:13:27Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Anthropic removed criticism of the company from Claude's pretraining data [pdf]",
-      "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
-      "summary": "",
-      "published": "2026-12-23T14:17:17Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
-      "url": "https://yle.fi/a/74-20263893",
-      "summary": "",
-      "published": "2026-12-23T14:00:19Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "url": "https://github.com/erfanzar/inferrex",
-      "summary": "",
-      "published": "2026-12-23T13:43:24Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "The great AI freakout is coming",
-      "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
-      "summary": "",
-      "published": "2026-12-23T13:24:42Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-      "summary": "",
-      "published": "2026-12-23T13:19:20Z",
+      "published": "2026-12-24T11:33:09Z",
       "source": "Hacker News"
     }
   ]

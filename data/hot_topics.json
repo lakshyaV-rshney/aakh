@@ -1,69 +1,69 @@
 {
-  "fetched_at": "2026-12-25T06:27:03.446261+00:00",
+  "fetched_at": "2026-12-26T06:13:17.221111+00:00",
   "hot_topics": [
     {
       "type": "repo",
       "title": "obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "url": "https://github.com/obra/superpowers",
-      "big_question": "Can structured agentic methodologies actually improve code quality in student projects?",
-      "head_fake": "\ud83d\ude80 New agentic framework drops"
+      "big_question": "Can structured agentic workflows actually reduce the cognitive load of complex software tasks?",
+      "head_fake": "\ud83e\uddb8\u200d\u2642\ufe0f Superpowers unlocked: Your code just leveled up."
     },
     {
       "type": "repo",
-      "title": "freeCodeCamp/freeCodeCamp",
-      "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and more.",
-      "url": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "big_question": "What are the key architectural patterns used in large-scale open-source educational platforms?",
-      "head_fake": "\ud83d\udcda Open-source learning platform"
+      "title": "public-apis/public-apis",
+      "description": "A collective list of free APIs",
+      "url": "https://github.com/public-apis/public-apis",
+      "big_question": "How can a curated list of free APIs accelerate the prototyping phase for student developers?",
+      "head_fake": "\ud83d\udd0c Plug in and play: The ultimate API cheat sheet."
     },
     {
       "type": "hn",
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "description": "A detailed analysis of a critical security vulnerability in AirDrop.",
-      "url": "https://calif.io/research/airdrop",
-      "big_question": "How do zero-click vulnerabilities exploit trust models in local network protocols?",
-      "head_fake": "\ud83d\udd13 Critical AirDrop exploit revealed"
+      "title": "The Grug Brained Developer (2022)",
+      "description": "A humorous and insightful take on the mindset of a developer who prefers simple, effective solutions over complex abstractions.",
+      "url": "https://grugbrain.dev/",
+      "big_question": "Is the 'Grug Brained' approach to simplicity a sustainable strategy for long-term maintainability in CS projects?",
+      "head_fake": "\ud83e\udde0 Grug thinks: Simple is better. Grug ships."
     },
     {
       "type": "hn",
-      "title": "The IBM mainframe: How it runs and why it survives (2023)",
-      "description": "An in-depth look at the architecture and enduring relevance of IBM mainframes.",
-      "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
-      "big_question": "What lessons can modern distributed systems learn from legacy mainframe design?",
-      "head_fake": "\ud83c\udfdb\ufe0f Mainframes still rule the enterprise"
+      "title": "I Built a Ruby Compiler",
+      "description": "A detailed technical walkthrough of the process of building a compiler for the Ruby programming language.",
+      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "big_question": "What are the core challenges in implementing a compiler for a dynamic language like Ruby?",
+      "head_fake": "\u2699\ufe0f From code to machine: The art of building a compiler."
     },
     {
       "type": "competition",
-      "title": "Hack Canada 2027",
-      "description": "One of North America's largest student hackathons, offering prizes and mentorship.",
-      "url": "https://hackcanada.org",
-      "big_question": "How can participating in large-scale hackathons accelerate career readiness for CS students?",
-      "head_fake": "\ud83c\udfc6 Major hackathon registration open"
+      "title": "CiV Advent Mini-CTF Week",
+      "description": "A week-long Capture The Flag competition focused on cybersecurity challenges.",
+      "url": "https://civ-advent-mini-ctf-week.devpost.com/",
+      "big_question": "How can participating in a CTF enhance a student's understanding of practical cybersecurity vulnerabilities?",
+      "head_fake": "\ud83d\udd13 Crack the code: Your adventure awaits."
     },
     {
       "type": "bugbounty",
       "title": "Twilio",
-      "description": "Bug bounty program for Twilio's communication platform.",
+      "description": "Twilio's bug bounty program on HackerOne, offering rewards for security vulnerabilities.",
       "url": "https://hackerone.com/twilio",
-      "big_question": "What are the common security pitfalls in API-driven communication platforms?",
-      "head_fake": "\ud83d\udcb0 Twilio bounty program active"
+      "big_question": "What are the most common security vulnerabilities found in communication platforms like Twilio?",
+      "head_fake": "\ud83d\udcb0 Find a bug, get paid: Twilio's bounty is open."
     },
     {
       "type": "floater",
-      "title": "Morning Coffee Break",
-      "description": "Take a moment to hydrate and stretch before diving into code.",
-      "url": "https://example.com/coffee",
-      "big_question": "How does regular physical movement impact coding productivity?",
-      "head_fake": "\u2615 Time for a break"
+      "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+      "description": "An updated version of the Grug Brained Developer concept, specifically tailored for AI and LLM development.",
+      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "big_question": "How does the 'Grug Brained' philosophy apply to the development of AI systems?",
+      "head_fake": "\ud83e\udd16 Grug meets AI: Simplicity in the age of LLMs."
     },
     {
       "type": "floater",
-      "title": "Daily Coding Challenge",
-      "description": "Solve a quick algorithmic problem to warm up your problem-solving skills.",
-      "url": "https://leetcode.com/problemset/daily-challenge/",
-      "big_question": "Does consistent daily practice improve long-term algorithmic proficiency?",
-      "head_fake": "\ud83e\udde9 Daily coding challenge ready"
+      "title": "AI Is an Anti-Tool",
+      "description": "An opinion piece arguing that AI tools can sometimes hinder rather than help the development process.",
+      "url": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
+      "big_question": "Can AI tools ever be truly beneficial for developers, or do they always introduce new complexities?",
+      "head_fake": "\ud83d\udee0\ufe0f AI: Friend or foe? A debate for the modern dev."
     }
   ]
 }
