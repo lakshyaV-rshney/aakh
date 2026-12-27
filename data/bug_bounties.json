@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T06:13:11.471583+00:00",
+  "fetched_at": "2026-12-27T05:59:35.348754+00:00",
   "bug_bounties": [
     {
       "title": "Omarchy",
@@ -3416,12 +3416,6 @@
       "source": "Intigriti"
     },
     {
-      "title": "Nexuzhealth",
-      "url": "https://www.intigriti.com/programs/nexuzhealth/nexuzhealth/detail",
-      "bounty": "\u20ac2,500",
-      "source": "Intigriti"
-    },
-    {
       "title": "Nexuzhealth VDP",
       "url": "https://www.intigriti.com/programs/nexuzhealth/nexuzhealthvdp/detail",
       "bounty": "Bounty offered",
@@ -3653,12 +3647,6 @@
       "title": "VDP",
       "url": "https://www.intigriti.com/programs/showpad/vdp/detail",
       "bounty": "Bounty offered",
-      "source": "Intigriti"
-    },
-    {
-      "title": "VRT",
-      "url": "https://www.intigriti.com/programs/vrtnv/vrtnv/detail",
-      "bounty": "\u20ac2,000",
       "source": "Intigriti"
     },
     {
