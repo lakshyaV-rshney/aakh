@@ -1,57 +1,8 @@
 {
-  "fetched_at": "2026-12-27T05:59:35.171169+00:00",
+  "fetched_at": "2026-12-28T06:56:53.275984+00:00",
   "mlh_season_year": 2027,
   "season_quarter": "Q4 2026",
   "competitions": [
-    {
-      "title": "Global FinTech Innovation Challenge 2026",
-      "url": "https://global-fintech-2026.devpost.com/",
-      "deadline": "Dec 20 - 27, 2026",
-      "prize": "$0",
-      "source": "Devpost"
-    },
-    {
-      "title": "AI for Humanity",
-      "url": "https://ai-for-humanity.devpost.com/",
-      "deadline": "Dec 05 - 27, 2026",
-      "prize": "$0",
-      "source": "Devpost"
-    },
-    {
-      "title": "checkpoint x lineage \u2014 unfinished business",
-      "url": "https://checkpoint-x-lineage.devpost.com/",
-      "deadline": "Dec 21 - 27, 2026",
-      "prize": "$25,563",
-      "source": "Devpost"
-    },
-    {
-      "title": "Global Mathematical Modeling & Innovation Challenge",
-      "url": "https://gil-math-modeling.devpost.com/",
-      "deadline": "Dec 20 - 27, 2026",
-      "prize": "$0",
-      "source": "Devpost"
-    },
-    {
-      "title": "ForgeHacks December 2026",
-      "url": "https://forgehacks-december-2026.devpost.com/",
-      "deadline": "Dec 20 - 27, 2026",
-      "prize": "$33,001",
-      "source": "Devpost"
-    },
-    {
-      "title": "Dev Winter of Creativity",
-      "url": "https://devwoc.devpost.com/",
-      "deadline": "Dec 02 - 27, 2026",
-      "prize": "$0",
-      "source": "Devpost"
-    },
-    {
-      "title": "NeuroAI Hackathon",
-      "url": "https://neuroai-hackathon.devpost.com/",
-      "deadline": "Dec 13 - 27, 2026",
-      "prize": "$50",
-      "source": "Devpost"
-    },
     {
       "title": "UrbanForge: Engineering Tomorrow's Cities",
       "url": "https://urbanforge.devpost.com/",
@@ -67,10 +18,59 @@
       "source": "Devpost"
     },
     {
+      "title": "Dev Winter of Creativity",
+      "url": "https://devwoc.devpost.com/",
+      "deadline": "Dec 02 - 28, 2026",
+      "prize": "$0",
+      "source": "Devpost"
+    },
+    {
       "title": "Silicon Valley Buildathon",
       "url": "https://silicon-valley-buildathon.devpost.com/",
       "deadline": "Nov 08 - Dec 28, 2026",
       "prize": "$500",
+      "source": "Devpost"
+    },
+    {
+      "title": "ConstructEd 2026",
+      "url": "https://constructed-2026.devpost.com/",
+      "deadline": "Dec 08 - 29, 2026",
+      "prize": "$500",
+      "source": "Devpost"
+    },
+    {
+      "title": "NeuroQuest - Exploring the Science of the Mind",
+      "url": "https://neuro-quest.devpost.com/",
+      "deadline": "Dec 05 - 30, 2026",
+      "prize": "$0",
+      "source": "Devpost"
+    },
+    {
+      "title": "CrackleHacks",
+      "url": "https://cracklehacks.devpost.com/",
+      "deadline": "Dec 20 - 30, 2026",
+      "prize": "$335",
+      "source": "Devpost"
+    },
+    {
+      "title": "Zyrelyx Global AI Hackathon",
+      "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
+      "deadline": "Dec 01 - 31, 2026",
+      "prize": "$15,000",
+      "source": "Devpost"
+    },
+    {
+      "title": "Global Open source competition (Elite Coders Winter of Code)",
+      "url": "https://ecwoc.devpost.com/",
+      "deadline": "Nov 29 - Dec 31, 2026",
+      "prize": "$0",
+      "source": "Devpost"
+    },
+    {
+      "title": "CSAI RESEARCH | WINTER 26",
+      "url": "https://csai-research-winter-26.devpost.com/",
+      "deadline": "Dec 08 - 31, 2026",
+      "prize": "$1,000",
       "source": "Devpost"
     },
     {

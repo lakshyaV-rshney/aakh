@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T05:59:35.348754+00:00",
+  "fetched_at": "2026-12-28T06:56:53.397200+00:00",
   "bug_bounties": [
     {
       "title": "Omarchy",
@@ -2998,7 +2998,7 @@
     {
       "title": "Aikido Security: Bug Bounty Program",
       "url": "https://www.intigriti.com/programs/aikido/aikido/detail",
-      "bounty": "\u20ac3,000",
+      "bounty": "\u20ac8,000",
       "source": "Intigriti"
     },
     {
@@ -3140,12 +3140,6 @@
       "source": "Intigriti"
     },
     {
-      "title": "DPG Media",
-      "url": "https://www.intigriti.com/programs/dpgm/dpgmedia/detail",
-      "bounty": "\u20ac500",
-      "source": "Intigriti"
-    },
-    {
       "title": "Dashlane Vulnerability Disclosure Program",
       "url": "https://www.intigriti.com/programs/dashlane/dashlanevulnerabilitydisclosureprogram/detail",
       "bounty": "Bounty offered",
@@ -3251,12 +3245,6 @@
       "title": "Here Technologies",
       "url": "https://www.intigriti.com/programs/heretechnologies/heretechnologies/detail",
       "bounty": "\u20ac2,000",
-      "source": "Intigriti"
-    },
-    {
-      "title": "Het Laatste Nieuws",
-      "url": "https://www.intigriti.com/programs/dpgm/hetlaatstenieuws/detail",
-      "bounty": "\u20ac2,200",
       "source": "Intigriti"
     },
     {
@@ -3509,12 +3497,6 @@
       "title": "Revolut VDP",
       "url": "https://www.intigriti.com/programs/revolut/revolutvdp/detail",
       "bounty": "Bounty offered",
-      "source": "Intigriti"
-    },
-    {
-      "title": "Rivian Bug Bounty",
-      "url": "https://www.intigriti.com/programs/rivian/rivianbugbounty/detail",
-      "bounty": "$5,000",
       "source": "Intigriti"
     },
     {

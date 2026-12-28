@@ -1,39 +1,123 @@
 {
-  "fetched_at": "2026-12-27T05:59:35.978738+00:00",
+  "fetched_at": "2026-12-28T06:56:53.932468+00:00",
   "stories": [
     {
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "title": "Asahi Linux Progress Linux 7.4",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
       "summary": "",
-      "published": "2026-12-26T16:19:19Z",
+      "published": "2026-12-27T10:13:54Z",
       "source": "Hacker News"
     },
     {
-      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+      "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
       "summary": "",
-      "published": "2026-12-26T06:07:48Z",
+      "published": "2026-12-27T13:29:24Z",
       "source": "Hacker News"
     },
     {
-      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "title": "M4 Max on Linux: up to 2.8\u00d7 the battery life",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
       "summary": "",
-      "published": "2026-12-26T17:35:31Z",
+      "published": "2026-12-28T00:56:44Z",
       "source": "Hacker News"
     },
     {
-      "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
-      "url": "https://github.com/bazelbuild/bazel/issues/32824",
+      "title": "New stool test detects 90% of colorectal cancer cases",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
       "summary": "",
-      "published": "2026-12-25T19:02:26Z",
+      "published": "2026-12-27T18:46:34Z",
       "source": "Hacker News"
     },
     {
-      "title": "Rethinking the Linux desktop as a terminal multiplexer",
-      "url": "https://ratspace.io/",
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
       "summary": "",
-      "published": "2026-12-25T08:42:21Z",
+      "published": "2026-12-28T00:19:36Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+      "url": "https://arxiv.org/abs/2612.32252",
+      "summary": "",
+      "published": "2026-12-28T01:49:16Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "University of Arizona Systems Down After Cybersecurity Incident",
+      "url": "https://it.arizona.edu/incident",
+      "summary": "",
+      "published": "2026-12-28T03:45:35Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ove-the-Air Computation Uses Interference to Crunch Data",
+      "url": "https://spectrum.ieee.org/wireless-network-over-air-computation",
+      "summary": "",
+      "published": "2026-12-26T14:08:57Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: Multiplayer ADE for Teams Alignment",
+      "url": "https://chord.xerus.ai",
+      "summary": "I recently built Chord [<a href=\"https:&#x2F;&#x2F;chord.xerus.ai&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;chord.xerus.ai&#x2F;</a>], its a multiplayer ADE for teams to get first aligned before agent builds. I built this as a hobby project to help my team collaborate in agent session and parallelise ",
+      "published": "2026-12-28T03:23:34Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "US AI Compute to More Than Quintuple by 2028",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+      "summary": "",
+      "published": "2026-12-27T21:24:28Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "AI debt insurance cost surges to record level",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "summary": "",
+      "published": "2026-12-27T19:28:49Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Things AI won't do in 2027",
+      "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+      "summary": "",
+      "published": "2026-12-27T19:18:59Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: What software is made by humans?",
+      "url": "https://news.ycombinator.com/item?id=51073954",
+      "summary": "I can&#x27;t find a list of software made <i>entirely</i> without the help of AI. All I can find are lists of software that doesn&#x27;t integrate AI features, but when you check their github, they have AGENTS.md or LLM commits.",
+      "published": "2026-12-27T14:08:15Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "He was one of the world\u2019s most wanted men, so he bought a west African country",
+      "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+      "summary": "<a href=\"https:&#x2F;&#x2F;www.economist.com&#x2F;interactive&#x2F;1843&#x2F;2026&#x2F;09&#x2F;18&#x2F;cocaine-trafficking-sierra-leone\" rel=\"nofollow\">https:&#x2F;&#x2F;www.economist.com&#x2F;interactive&#x2F;1843&#x2F;2026&#x2F;09&#x2F;18&#x2F;cocain...</a>",
+      "published": "2026-12-27T10:48:46Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "summary": "",
+      "published": "2026-12-27T09:16:39Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "summary": "",
+      "published": "2026-12-27T04:46:00Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "OSAI Defense",
+      "url": "https://osaidefense.org/",
+      "summary": "",
+      "published": "2026-12-27T04:16:32Z",
       "source": "Hacker News"
     },
     {
@@ -44,17 +128,17 @@
       "source": "Hacker News"
     },
     {
-      "title": "OSAI Defense: AI You Control, Not AI That Controls You",
-      "url": "https://osaidefense.org/",
-      "summary": "",
-      "published": "2026-12-27T04:16:32Z",
-      "source": "Hacker News"
-    },
-    {
       "title": "US bill would require identity checks to download certain AI models",
       "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
       "summary": "",
       "published": "2026-12-26T23:38:35Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: Is your 3D printer worth the time and money?",
+      "url": "https://news.ycombinator.com/item?id=51067585",
+      "summary": "How are you using your 3D printer?\nDo you design random stuff and print them or download open source designs and use them?\nCan I use any AI tools to design the prints?<p>I am thinking to get one for my 6 year old for next year.<p>so what do you think? are 3D printers still a novelty gadgets ?",
+      "published": "2026-12-26T22:31:45Z",
       "source": "Hacker News"
     },
     {
@@ -65,10 +149,24 @@
       "source": "Hacker News"
     },
     {
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "summary": "",
+      "published": "2026-12-26T17:35:31Z",
+      "source": "Hacker News"
+    },
+    {
       "title": "Ask HN: How are you hoping to build a business in the AI era?",
       "url": "https://news.ycombinator.com/item?id=51063812",
       "summary": "Just scanning the front-page this morning, and it&#x27;s a lot of talk about it being an end of an era, the start of AI built everything that no-one uses...<p>What is the solution for the solo hacker out there?",
       "published": "2026-12-26T17:23:59Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "summary": "",
+      "published": "2026-12-26T16:19:19Z",
       "source": "Hacker News"
     },
     {
@@ -118,83 +216,6 @@
       "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
       "summary": "",
       "published": "2026-12-26T11:10:31Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-      "summary": "",
-      "published": "2026-12-26T06:21:09Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "FTLC is a _fast_ C and C++ compiler",
-      "url": "https://github.com/rysana-os/ftlc",
-      "summary": "",
-      "published": "2026-12-26T02:35:56Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Bash is the only tool a coding agent needs",
-      "url": "https://ytimesy.com/blog/bash-only",
-      "summary": "",
-      "published": "2026-12-26T00:25:10Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Evil Attractor States in LLMs",
-      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-      "summary": "",
-      "published": "2026-12-25T23:17:07Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "url": "https://github.com/daedlock/hyperbox",
-      "summary": "",
-      "published": "2026-12-25T20:26:59Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "I Built a Ruby Compiler",
-      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-      "summary": "",
-      "published": "2026-12-25T20:05:39Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-      "summary": "",
-      "published": "2026-12-25T19:58:31Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Building a Private AI Homelab",
-      "url": "https://www.warman.life/blog/2026-12-25-private-ai-homelab/",
-      "summary": "",
-      "published": "2026-12-25T19:46:29Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "CosyAI: Cooperative Self-Hosting",
-      "url": "https://cosyai.org/cooperative-self-hosting/",
-      "summary": "",
-      "published": "2026-12-25T19:23:56Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-      "summary": "<a href=\"https:&#x2F;&#x2F;www.space.com&#x2F;space-exploration&#x2F;international-space-station&#x2F;astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line\" rel=\"nofollow\">https:&#x2F;&#x2F;www.space.com&#x2F;space-exploration&#x2F;international-spac",
-      "published": "2026-12-25T18:32:19Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
-      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-      "summary": "",
-      "published": "2026-12-25T17:35:19Z",
       "source": "Hacker News"
     }
   ]

@@ -1,69 +1,69 @@
 {
-  "fetched_at": "2026-12-27T05:59:41.898578+00:00",
+  "fetched_at": "2026-12-28T06:56:58.959899+00:00",
   "hot_topics": [
     {
       "type": "repo",
-      "title": "obra/superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "url": "https://github.com/obra/superpowers",
-      "big_question": "Can structured agentic methodologies replace traditional code reviews in student projects?",
-      "head_fake": "I tried this on my capstone and it actually caught a race condition I missed."
+      "title": "openclaw/openclaw",
+      "description": "The AI that really does things. Any OS. Any Platform. The lobster way. \ud83e\udd9e",
+      "url": "https://github.com/openclaw/openclaw",
+      "big_question": "How can cross-platform AI agents be standardized to execute complex tasks without human intervention?",
+      "head_fake": "\ud83e\udd9e"
     },
     {
       "type": "repo",
-      "title": "firecrawl/firecrawl",
-      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web.",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "big_question": "How does structured web data extraction change the architecture of RAG pipelines for class projects?",
-      "head_fake": "Finally, a way to feed my LLM clean data without writing 500 lines of BeautifulSoup."
+      "title": "EbookFoundation/free-programming-books",
+      "description": ":books: Freely available programming books",
+      "url": "https://github.com/EbookFoundation/free-programming-books",
+      "big_question": "What is the most efficient path to self-education in modern software engineering using open resources?",
+      "head_fake": "\ud83d\udcda"
     },
     {
       "type": "hn",
-      "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
-      "description": "A detailed look at the incremental porting strategy for Bazel, a major build system, from Java to Rust.",
-      "url": "https://github.com/bazelbuild/bazel/issues/32824",
-      "big_question": "What are the practical trade-offs of incremental language migration in large-scale legacy systems?",
-      "head_fake": "This is the most realistic take on 'rewriting in Rust' I've seen all year."
+      "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
+      "description": "Analysis of the massive shift in semiconductor manufacturing capacity towards AI hardware.",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "big_question": "Is the physical limit of chip manufacturing now the primary bottleneck for AI scaling laws?",
+      "head_fake": "\ud83c\udfed"
     },
     {
       "type": "hn",
-      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "description": "A security vulnerability in Proxmox VE allows container console users to execute commands as root on the host system.",
-      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-      "big_question": "How do container isolation boundaries fail in practice, and what does this mean for local dev environments?",
-      "head_fake": "Check your homelab setup immediately, this is a classic privilege escalation."
+      "title": "M4 Max on Linux: up to 2.8\u00d7 the battery life",
+      "description": "Technical breakdown of how Linux optimization on Apple Silicon achieves significant power efficiency gains.",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "big_question": "How does kernel-level optimization impact the energy efficiency of high-performance mobile processors?",
+      "head_fake": "\ud83d\udd0b"
     },
     {
       "type": "competition",
-      "title": "AI for Humanity",
-      "description": "A global competition focused on developing AI solutions that address critical human challenges.",
-      "url": "https://ai-for-humanity.devpost.com/",
-      "big_question": "How can student teams balance technical feasibility with ethical impact in high-stakes AI competitions?",
-      "head_fake": "The judging criteria for this one actually care about real-world utility, not just demo flair."
+      "title": "CSAI RESEARCH | WINTER 26",
+      "description": "A research-focused competition for computer science and AI projects.",
+      "url": "https://csai-research-winter-26.devpost.com/",
+      "big_question": "How can student teams bridge the gap between theoretical CS research and deployable AI solutions?",
+      "head_fake": "\ud83d\udd2c"
     },
     {
       "type": "bugbounty",
       "title": "Twilio",
-      "description": "Twilio's public bug bounty program on HackerOne, focusing on their communication APIs and cloud infrastructure.",
+      "description": "Public bug bounty program for Twilio's communication platform.",
       "url": "https://hackerone.com/twilio",
-      "big_question": "What are the most common API misconfigurations in communication platforms that lead to high-severity bounties?",
-      "head_fake": "Twilio pays well for SSRF and auth bypasses, good target for learning API security."
+      "big_question": "What are the common security vulnerabilities in high-throughput real-time communication APIs?",
+      "head_fake": "\ud83d\udce1"
     },
     {
       "type": "floater",
-      "title": "The Rise of Local-First AI",
-      "description": "A trend analysis on why developers are shifting from cloud-dependent AI to local, privacy-preserving models.",
-      "url": "https://example.com/local-first-ai-trend",
-      "big_question": "Will local-first AI become the standard for student developers due to privacy and cost concerns?",
-      "head_fake": "Running LLMs on my laptop is finally viable, and it changes how I design my apps."
+      "title": "The Rise of Agentic Coding",
+      "description": "Exploring how AI agents are shifting from code completion to autonomous project management.",
+      "url": "https://github.com/anomalyco/opencode",
+      "big_question": "Will the role of the software engineer evolve into that of an AI orchestrator within the next five years?",
+      "head_fake": "\ud83e\udd16"
     },
     {
       "type": "floater",
-      "title": "Rust in the Classroom",
-      "description": "An overview of how Rust is being integrated into computer science curricula and its impact on student learning outcomes.",
-      "url": "https://example.com/rust-in-classroom",
-      "big_question": "Does learning Rust early in a CS degree improve long-term systems programming skills?",
-      "head_fake": "My professor switched the systems course to Rust, and the compiler errors are actually teaching me more."
+      "title": "Formal Verification in AI",
+      "description": "How researchers are using formal methods to improve the mathematical reliability of large language models.",
+      "url": "https://arxiv.org/abs/2612.32252",
+      "big_question": "Can we mathematically prove the correctness of AI outputs, or is it an impossible task for probabilistic models?",
+      "head_fake": "\ud83e\uddee"
     }
   ]
 }
