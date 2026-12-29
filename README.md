@@ -230,3 +230,9 @@ python -m http.server 8000
 
 Developed & Maintained by **Lakshya Varshney**  
 [Portfolio](https://lakshyavarshney.vercel.app) | [ganitFlow](https://ganitflow.vercel.app/) | [GitHub](https://github.com/lakshyaV-rshney) | [LinkedIn](https://www.linkedin.com/in/-lakshya-varshney/) | [Android APK](https://lakshyav-rshney.github.io/aakh/downloads/Aakh.apk)
+
+---
+
+### Quick Share
+
+![Scan to open Aakh](QR.png)
