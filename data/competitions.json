@@ -1,41 +1,13 @@
 {
-  "fetched_at": "2026-12-28T06:56:53.275984+00:00",
+  "fetched_at": "2026-12-29T07:24:24.500503+00:00",
   "mlh_season_year": 2027,
   "season_quarter": "Q4 2026",
   "competitions": [
     {
-      "title": "UrbanForge: Engineering Tomorrow's Cities",
-      "url": "https://urbanforge.devpost.com/",
-      "deadline": "Dec 01 - 28, 2026",
-      "prize": "$0",
-      "source": "Devpost"
-    },
-    {
-      "title": "Agora Edtech Sprint (HCM)",
-      "url": "https://agora-edtech-sprint-hcm.devpost.com/",
-      "deadline": "Dec 22 - 28, 2026",
-      "prize": "$8,000",
-      "source": "Devpost"
-    },
-    {
       "title": "Dev Winter of Creativity",
       "url": "https://devwoc.devpost.com/",
-      "deadline": "Dec 02 - 28, 2026",
+      "deadline": "Dec 02 - 29, 2026",
       "prize": "$0",
-      "source": "Devpost"
-    },
-    {
-      "title": "Silicon Valley Buildathon",
-      "url": "https://silicon-valley-buildathon.devpost.com/",
-      "deadline": "Nov 08 - Dec 28, 2026",
-      "prize": "$500",
-      "source": "Devpost"
-    },
-    {
-      "title": "ConstructEd 2026",
-      "url": "https://constructed-2026.devpost.com/",
-      "deadline": "Dec 08 - 29, 2026",
-      "prize": "$500",
       "source": "Devpost"
     },
     {
@@ -71,6 +43,34 @@
       "url": "https://csai-research-winter-26.devpost.com/",
       "deadline": "Dec 08 - 31, 2026",
       "prize": "$1,000",
+      "source": "Devpost"
+    },
+    {
+      "title": "305 CodeFest Edition December 2026 \u2014 305Hackathons.vercel.app",
+      "url": "https://305codefestdec2026.devpost.com/",
+      "deadline": "Dec 01 - 31, 2026",
+      "prize": "$0",
+      "source": "Devpost"
+    },
+    {
+      "title": "InnovArt 2027: Art and Technology Hack Day",
+      "url": "https://innovart2027.devpost.com/",
+      "deadline": "Aug 23, 2026 - Jan 02, 2027",
+      "prize": "$0",
+      "source": "Devpost"
+    },
+    {
+      "title": "HackTheCure",
+      "url": "https://hackthecure.devpost.com/",
+      "deadline": "Dec 27, 2026 - Jan 03, 2027",
+      "prize": "$CAD 1,900",
+      "source": "Devpost"
+    },
+    {
+      "title": "UEC BuildFest",
+      "url": "https://uec-buildfest.devpost.com/",
+      "deadline": "Dec 27, 2026 - Jan 03, 2027",
+      "prize": "\u20b9 0",
       "source": "Devpost"
     },
     {

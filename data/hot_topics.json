@@ -1,69 +1,69 @@
 {
-  "fetched_at": "2026-12-28T06:56:58.959899+00:00",
+  "fetched_at": "2026-12-29T07:24:29.861907+00:00",
   "hot_topics": [
     {
       "type": "repo",
-      "title": "openclaw/openclaw",
-      "description": "The AI that really does things. Any OS. Any Platform. The lobster way. \ud83e\udd9e",
-      "url": "https://github.com/openclaw/openclaw",
-      "big_question": "How can cross-platform AI agents be standardized to execute complex tasks without human intervention?",
-      "head_fake": "\ud83e\udd9e"
+      "title": "public-apis/public-apis",
+      "description": "A collective list of free APIs",
+      "url": "https://github.com/public-apis/public-apis",
+      "big_question": "How can you build a full-stack project in 48 hours using only free endpoints?",
+      "head_fake": "Stop paying for API keys when the internet is free."
     },
     {
       "type": "repo",
-      "title": "EbookFoundation/free-programming-books",
-      "description": ":books: Freely available programming books",
-      "url": "https://github.com/EbookFoundation/free-programming-books",
-      "big_question": "What is the most efficient path to self-education in modern software engineering using open resources?",
-      "head_fake": "\ud83d\udcda"
+      "title": "nilbuild/developer-roadmap",
+      "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers",
+      "url": "https://github.com/nilbuild/developer-roadmap",
+      "big_question": "Are you optimizing for job titles or actual engineering depth?",
+      "head_fake": "Your roadmap is a map, not a fence."
     },
     {
       "type": "hn",
-      "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
-      "description": "Analysis of the massive shift in semiconductor manufacturing capacity towards AI hardware.",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "big_question": "Is the physical limit of chip manufacturing now the primary bottleneck for AI scaling laws?",
-      "head_fake": "\ud83c\udfed"
+      "title": "Show HN: gpucc \u2013 A C compiler that runs on the GPU",
+      "description": "A C compiler that runs on the GPU",
+      "url": "https://github.com/kklemon/gpucc",
+      "big_question": "What happens when the toolchain itself becomes a parallel workload?",
+      "head_fake": "Compiling code at the speed of light."
     },
     {
       "type": "hn",
-      "title": "M4 Max on Linux: up to 2.8\u00d7 the battery life",
-      "description": "Technical breakdown of how Linux optimization on Apple Silicon achieves significant power efficiency gains.",
-      "url": "https://axxzywastaken.github.io/aurora-feed/",
-      "big_question": "How does kernel-level optimization impact the energy efficiency of high-performance mobile processors?",
-      "head_fake": "\ud83d\udd0b"
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "description": "Linux man-pages are no longer maintained due to lack of funding",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "big_question": "Who maintains the documentation for the infrastructure we all rely on?",
+      "head_fake": "The docs are dying because nobody is paying for them."
     },
     {
       "type": "competition",
-      "title": "CSAI RESEARCH | WINTER 26",
-      "description": "A research-focused competition for computer science and AI projects.",
-      "url": "https://csai-research-winter-26.devpost.com/",
-      "big_question": "How can student teams bridge the gap between theoretical CS research and deployable AI solutions?",
-      "head_fake": "\ud83d\udd2c"
+      "title": "Dev Winter of Creativity",
+      "description": "A hackathon focused on creative development",
+      "url": "https://devwoc.devpost.com/",
+      "big_question": "Can you build something that feels alive, not just functional?",
+      "head_fake": "Code with a soul, not just syntax."
     },
     {
       "type": "bugbounty",
       "title": "Twilio",
-      "description": "Public bug bounty program for Twilio's communication platform.",
+      "description": "Twilio bug bounty program",
       "url": "https://hackerone.com/twilio",
-      "big_question": "What are the common security vulnerabilities in high-throughput real-time communication APIs?",
-      "head_fake": "\ud83d\udce1"
+      "big_question": "How secure are the communication pipes of the modern web?",
+      "head_fake": "Break the phone system, get paid."
     },
     {
       "type": "floater",
-      "title": "The Rise of Agentic Coding",
-      "description": "Exploring how AI agents are shifting from code completion to autonomous project management.",
-      "url": "https://github.com/anomalyco/opencode",
-      "big_question": "Will the role of the software engineer evolve into that of an AI orchestrator within the next five years?",
-      "head_fake": "\ud83e\udd16"
+      "title": "The Cost of Context",
+      "description": "Understanding the trade-offs between context window size and inference cost in LLMs",
+      "url": "https://arxiv.org/abs/2402.00001",
+      "big_question": "Is more context always better, or just more expensive?",
+      "head_fake": "Your token budget is your new RAM."
     },
     {
       "type": "floater",
-      "title": "Formal Verification in AI",
-      "description": "How researchers are using formal methods to improve the mathematical reliability of large language models.",
-      "url": "https://arxiv.org/abs/2612.32252",
-      "big_question": "Can we mathematically prove the correctness of AI outputs, or is it an impossible task for probabilistic models?",
-      "head_fake": "\ud83e\uddee"
+      "title": "Rust for Systems Programming",
+      "description": "Why Rust is becoming the standard for safe systems programming",
+      "url": "https://www.rust-lang.org/",
+      "big_question": "Can memory safety and performance coexist without garbage collection?",
+      "head_fake": "Write code that cannot crash, or at least try."
     }
   ]
 }

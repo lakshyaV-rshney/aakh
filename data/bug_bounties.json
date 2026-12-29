@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28T06:56:53.397200+00:00",
+  "fetched_at": "2026-12-29T07:24:25.026898+00:00",
   "bug_bounties": [
     {
       "title": "Omarchy",
@@ -536,12 +536,6 @@
       "source": "HackerOne"
     },
     {
-      "title": "Krisp",
-      "url": "https://hackerone.com/krisp",
-      "bounty": "Bounty offered",
-      "source": "HackerOne"
-    },
-    {
       "title": "Whatnot",
       "url": "https://hackerone.com/whatnot",
       "bounty": "Bounty offered",
@@ -878,12 +872,6 @@
       "source": "HackerOne"
     },
     {
-      "title": "BitMEX",
-      "url": "https://hackerone.com/bitmex",
-      "bounty": "Bounty offered",
-      "source": "HackerOne"
-    },
-    {
       "title": "Crowdstrike",
       "url": "https://hackerone.com/crowdstrike",
       "bounty": "Bounty offered",
@@ -1078,12 +1066,6 @@
     {
       "title": "Tinder",
       "url": "https://hackerone.com/tinder",
-      "bounty": "Bounty offered",
-      "source": "HackerOne"
-    },
-    {
-      "title": "FetLife",
-      "url": "https://hackerone.com/fetlife",
       "bounty": "Bounty offered",
       "source": "HackerOne"
     },
@@ -3002,21 +2984,15 @@
       "source": "Intigriti"
     },
     {
-      "title": "Algemeen Dagblad",
-      "url": "https://www.intigriti.com/programs/dpgm/algemeendagblad/detail",
-      "bounty": "\u20ac2,200",
+      "title": "Altera",
+      "url": "https://www.intigriti.com/programs/altera/altera/detail",
+      "bounty": "$4,000",
       "source": "Intigriti"
     },
     {
       "title": "Arbonia VDP program",
       "url": "https://www.intigriti.com/programs/arbonia/arboniavdpprogram/detail",
       "bounty": "Bounty offered",
-      "source": "Intigriti"
-    },
-    {
-      "title": "Arm",
-      "url": "https://www.intigriti.com/programs/arm/arm/detail",
-      "bounty": "$20,000",
       "source": "Intigriti"
     },
     {
@@ -3242,12 +3218,6 @@
       "source": "Intigriti"
     },
     {
-      "title": "Here Technologies",
-      "url": "https://www.intigriti.com/programs/heretechnologies/heretechnologies/detail",
-      "bounty": "\u20ac2,000",
-      "source": "Intigriti"
-    },
-    {
       "title": "Het Parool",
       "url": "https://www.intigriti.com/programs/dpgm/hetparool/detail",
       "bounty": "\u20ac2,200",
@@ -3338,12 +3308,6 @@
       "source": "Intigriti"
     },
     {
-      "title": "Libelle",
-      "url": "https://www.intigriti.com/programs/dpgm/libelle/detail",
-      "bounty": "\u20ac2,200",
-      "source": "Intigriti"
-    },
-    {
       "title": "Liferay VDP",
       "url": "https://www.intigriti.com/programs/liferay/liferay-vdp/detail",
       "bounty": "Bounty offered",
@@ -3377,12 +3341,6 @@
       "title": "Mobile Vikings",
       "url": "https://www.intigriti.com/programs/mv/mobilevikings/detail",
       "bounty": "\u20ac5,000",
-      "source": "Intigriti"
-    },
-    {
-      "title": "Monzo Public Bug Bounty Program",
-      "url": "https://www.intigriti.com/programs/monzobank/monzopublicbugbountyprogram/detail",
-      "bounty": "GBP12,500",
       "source": "Intigriti"
     },
     {
@@ -3437,6 +3395,12 @@
       "title": "Orbia Responsible Disclosure",
       "url": "https://www.intigriti.com/programs/orbia/orbiavdp/detail",
       "bounty": "Bounty offered",
+      "source": "Intigriti"
+    },
+    {
+      "title": "Personio",
+      "url": "https://www.intigriti.com/programs/personio/personio/detail",
+      "bounty": "\u20ac5,000",
       "source": "Intigriti"
     },
     {
@@ -3497,6 +3461,12 @@
       "title": "Revolut VDP",
       "url": "https://www.intigriti.com/programs/revolut/revolutvdp/detail",
       "bounty": "Bounty offered",
+      "source": "Intigriti"
+    },
+    {
+      "title": "Rivian Bug Bounty",
+      "url": "https://www.intigriti.com/programs/rivian/rivianbugbounty/detail",
+      "bounty": "$5,000",
       "source": "Intigriti"
     },
     {
@@ -3629,12 +3599,6 @@
       "title": "VDP",
       "url": "https://www.intigriti.com/programs/showpad/vdp/detail",
       "bounty": "Bounty offered",
-      "source": "Intigriti"
-    },
-    {
-      "title": "VTM GO",
-      "url": "https://www.intigriti.com/programs/dpgm/vtmgo/detail",
-      "bounty": "\u20ac2,200",
       "source": "Intigriti"
     },
     {
