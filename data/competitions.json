@@ -1,15 +1,8 @@
 {
-  "fetched_at": "2026-12-29T07:24:24.500503+00:00",
+  "fetched_at": "2026-12-30T06:49:45.832100+00:00",
   "mlh_season_year": 2027,
   "season_quarter": "Q4 2026",
   "competitions": [
-    {
-      "title": "Dev Winter of Creativity",
-      "url": "https://devwoc.devpost.com/",
-      "deadline": "Dec 02 - 29, 2026",
-      "prize": "$0",
-      "source": "Devpost"
-    },
     {
       "title": "NeuroQuest - Exploring the Science of the Mind",
       "url": "https://neuro-quest.devpost.com/",
@@ -22,6 +15,13 @@
       "url": "https://cracklehacks.devpost.com/",
       "deadline": "Dec 20 - 30, 2026",
       "prize": "$335",
+      "source": "Devpost"
+    },
+    {
+      "title": "Dev Winter of Creativity",
+      "url": "https://devwoc.devpost.com/",
+      "deadline": "Dec 02 - 30, 2026",
+      "prize": "$0",
       "source": "Devpost"
     },
     {
