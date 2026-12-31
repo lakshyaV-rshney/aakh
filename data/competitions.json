@@ -1,40 +1,26 @@
 {
-  "fetched_at": "2026-12-30T06:49:45.832100+00:00",
+  "fetched_at": "2026-12-31T06:49:59.388081+00:00",
   "mlh_season_year": 2027,
   "season_quarter": "Q4 2026",
   "competitions": [
     {
-      "title": "NeuroQuest - Exploring the Science of the Mind",
-      "url": "https://neuro-quest.devpost.com/",
-      "deadline": "Dec 05 - 30, 2026",
-      "prize": "$0",
-      "source": "Devpost"
-    },
-    {
-      "title": "CrackleHacks",
-      "url": "https://cracklehacks.devpost.com/",
-      "deadline": "Dec 20 - 30, 2026",
-      "prize": "$335",
-      "source": "Devpost"
-    },
-    {
-      "title": "Dev Winter of Creativity",
-      "url": "https://devwoc.devpost.com/",
-      "deadline": "Dec 02 - 30, 2026",
-      "prize": "$0",
-      "source": "Devpost"
-    },
-    {
       "title": "Zyrelyx Global AI Hackathon",
       "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
       "deadline": "Dec 01 - 31, 2026",
-      "prize": "$15,000",
+      "prize": "$14,375",
       "source": "Devpost"
     },
     {
       "title": "Global Open source competition (Elite Coders Winter of Code)",
       "url": "https://ecwoc.devpost.com/",
       "deadline": "Nov 29 - Dec 31, 2026",
+      "prize": "$0",
+      "source": "Devpost"
+    },
+    {
+      "title": "Dev Winter of Creativity",
+      "url": "https://devwoc.devpost.com/",
+      "deadline": "Dec 02 - 31, 2026",
       "prize": "$0",
       "source": "Devpost"
     },
@@ -50,6 +36,13 @@
       "url": "https://305codefestdec2026.devpost.com/",
       "deadline": "Dec 01 - 31, 2026",
       "prize": "$0",
+      "source": "Devpost"
+    },
+    {
+      "title": "evensonarisnord",
+      "url": "https://evensonarisnord.devpost.com/",
+      "deadline": "Dec 31, 2026",
+      "prize": "$150",
       "source": "Devpost"
     },
     {
@@ -71,6 +64,13 @@
       "url": "https://uec-buildfest.devpost.com/",
       "deadline": "Dec 27, 2026 - Jan 03, 2027",
       "prize": "\u20b9 0",
+      "source": "Devpost"
+    },
+    {
+      "title": "CrackleHacks",
+      "url": "https://cracklehacks.devpost.com/",
+      "deadline": "Dec 20, 2026 - Jan 03, 2027",
+      "prize": "$335",
       "source": "Devpost"
     },
     {

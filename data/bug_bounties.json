@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T06:49:45.977814+00:00",
+  "fetched_at": "2026-12-31T06:49:59.669676+00:00",
   "bug_bounties": [
     {
       "title": "Omarchy",
@@ -94,12 +94,6 @@
     {
       "title": "Whoop Bug Bounty",
       "url": "https://hackerone.com/whoop_bug_bounty",
-      "bounty": "Bounty offered",
-      "source": "HackerOne"
-    },
-    {
-      "title": "HubSpot",
-      "url": "https://hackerone.com/hubspot",
       "bounty": "Bounty offered",
       "source": "HackerOne"
     },
@@ -2984,6 +2978,12 @@
       "source": "Intigriti"
     },
     {
+      "title": "Algemeen Dagblad",
+      "url": "https://www.intigriti.com/programs/dpgm/algemeendagblad/detail",
+      "bounty": "\u20ac2,200",
+      "source": "Intigriti"
+    },
+    {
       "title": "Altera",
       "url": "https://www.intigriti.com/programs/altera/altera/detail",
       "bounty": "$4,000",
@@ -3356,6 +3356,12 @@
       "source": "Intigriti"
     },
     {
+      "title": "Monzo Public Bug Bounty Program",
+      "url": "https://www.intigriti.com/programs/monzobank/monzopublicbugbountyprogram/detail",
+      "bounty": "GBP12,500",
+      "source": "Intigriti"
+    },
+    {
       "title": "NVIDIA Vulnerability Disclosure Program",
       "url": "https://www.intigriti.com/programs/nvidia/nvidiavdp/detail",
       "bounty": "Bounty offered",
@@ -3419,6 +3425,12 @@
       "title": "Posten Bring Responsible Disclosure",
       "url": "https://www.intigriti.com/programs/postenbringas/vdp/detail",
       "bounty": "Bounty offered",
+      "source": "Intigriti"
+    },
+    {
+      "title": "Posti Bug Bounty ",
+      "url": "https://www.intigriti.com/programs/posti/postibugbounty/detail",
+      "bounty": "\u20ac2,000",
       "source": "Intigriti"
     },
     {
@@ -3560,6 +3572,12 @@
       "source": "Intigriti"
     },
     {
+      "title": "Tomorrowland",
+      "url": "https://www.intigriti.com/programs/tomorrowland/tomorrowland/detail",
+      "bounty": "\u20ac2,500",
+      "source": "Intigriti"
+    },
+    {
       "title": "Torfs",
       "url": "https://www.intigriti.com/programs/torfs/torfs/detail",
       "bounty": "\u20ac6,500",
@@ -3629,6 +3647,12 @@
       "title": "WP Engine VDP",
       "url": "https://www.intigriti.com/programs/wpengine/wpengine/detail",
       "bounty": "Bounty offered",
+      "source": "Intigriti"
+    },
+    {
+      "title": "Water-Link",
+      "url": "https://www.intigriti.com/programs/waterlink/water-link/detail",
+      "bounty": "\u20ac5,000",
       "source": "Intigriti"
     },
     {

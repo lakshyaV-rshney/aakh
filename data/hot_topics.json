@@ -1,69 +1,69 @@
 {
-  "fetched_at": "2026-12-30T06:49:52.234326+00:00",
+  "fetched_at": "2026-12-31T06:50:05.617757+00:00",
   "hot_topics": [
     {
       "type": "repo",
-      "title": "EbookFoundation/free-programming-books",
-      "description": "Freely available programming books",
-      "url": "https://github.com/EbookFoundation/free-programming-books",
-      "big_question": "Which specific niche in this massive list has the highest signal-to-noise ratio for your current learning path?",
-      "head_fake": "The library is infinite, but your time is not. Pick one book, finish it, and build something with it."
+      "title": "freeCodeCamp/freeCodeCamp",
+      "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "big_question": "How can contributing to this massive curriculum help you understand full-stack architecture at scale?",
+      "head_fake": "The ultimate open-source classroom is waiting for your first PR."
     },
     {
       "type": "repo",
-      "title": "practical-tutorials/project-based-learning",
-      "description": "Curated list of project-based tutorials",
-      "url": "https://github.com/practical-tutorials/project-based-learning",
-      "big_question": "How can you use a project-based approach to bridge the gap between theoretical CS concepts and real-world application?",
-      "head_fake": "Stop reading about building things. Start building things. This list is your blueprint."
+      "title": "EbookFoundation/free-programming-books",
+      "description": "Freely available programming books covering a wide range of topics from beginner to advanced.",
+      "url": "https://github.com/EbookFoundation/free-programming-books",
+      "big_question": "Which specific niche in this list could fill a gap in your current study plan?",
+      "head_fake": "Your next favorite textbook is already free and open-source."
     },
     {
       "type": "hn",
-      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-      "description": "A critical security vulnerability in the Linux kernel affecting default configurations.",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-      "big_question": "How does a default configuration vulnerability like ConfusedTCP change the threat model for student-developed cloud applications?",
-      "head_fake": "If it's on by default, it's a target. Understanding kernel-level exploits is the ultimate flex for a CS student."
+      "title": "How LLMs work, an intuitive and visual guide",
+      "description": "A visual and intuitive explanation of the inner workings of Large Language Models.",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "big_question": "Can you explain the attention mechanism to a non-technical friend after reading this?",
+      "head_fake": "Stop memorizing formulas, start visualizing the math behind AI."
     },
     {
       "type": "hn",
-      "title": "Show HN: Trapman \u2013 Endless honeypot maze for AI attack agents like ARTEX",
-      "description": "An infinite honeypot maze designed to trap and study AI attack agents.",
-      "url": "https://github.com/colombo-77/trapman",
-      "big_question": "What does the rise of AI-specific honeypots tell us about the future of adversarial machine learning in security?",
-      "head_fake": "The cat and mouse game just got a new mouse. It's an AI, and it's getting smarter."
+      "title": "A lightweight and fast UDP to TCP obfuscator in Rust",
+      "description": "A high-performance tool for obfuscating UDP traffic over TCP, written in Rust.",
+      "url": "https://github.com/dndx/phantun",
+      "big_question": "How does this implementation handle latency compared to standard tunneling solutions?",
+      "head_fake": "Rust performance meets network security in this lightweight tool."
     },
     {
       "type": "competition",
-      "title": "Zyrelyx Global AI Hackathon",
-      "description": "A global hackathon focused on AI innovation and development.",
-      "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
-      "big_question": "Can you build a novel AI solution that solves a real-world problem within the hackathon's tight timeframe?",
-      "head_fake": "AI is the meta. If you're not building with it, you're already behind. This is your chance to prove it."
+      "title": "Global Open source competition (Elite Coders Winter of Code)",
+      "description": "A global competition focused on open-source contributions and collaborative coding.",
+      "url": "https://ecwoc.devpost.com/",
+      "big_question": "Which open-source project in the list aligns best with your career goals?",
+      "head_fake": "Turn your winter break into a portfolio booster with global peers."
     },
     {
       "type": "bugbounty",
       "title": "Twilio",
-      "description": "Bug bounty program for Twilio's communication platform.",
+      "description": "Bug bounty program for Twilio, a cloud communications platform.",
       "url": "https://hackerone.com/twilio",
-      "big_question": "How can you leverage your knowledge of API security to find vulnerabilities in a major communication platform?",
-      "head_fake": "Twilio is the backbone of modern communication. Breaking it is a rite of passage for security researchers."
+      "big_question": "What are the common API security pitfalls in communication platforms?",
+      "head_fake": "Test the infrastructure that powers global messaging and voice."
     },
     {
       "type": "floater",
-      "title": "The Art of Debugging",
-      "description": "A guide to effective debugging techniques for software developers.",
-      "url": "https://www.oreilly.com/library/view/the-art-of/9781491912589/",
-      "big_question": "What debugging techniques have you mastered, and which ones are still a mystery to you?",
-      "head_fake": "Debugging is 90% of the job. Mastering it is the difference between a junior and a senior developer."
+      "title": "Daily Code Review",
+      "description": "Spend 15 minutes reviewing a single commit from a major open-source project to learn best practices.",
+      "url": "https://github.com/trending",
+      "big_question": "What is one coding style improvement you can adopt from today's review?",
+      "head_fake": "Small daily habits build expert-level code quality."
     },
     {
       "type": "floater",
-      "title": "The Pragmatic Programmer",
-      "description": "A classic book on software development best practices and career growth.",
-      "url": "https://www.pragmaticprogrammer.com/",
-      "big_question": "How can the principles of the Pragmatic Programmer be applied to your current projects and career goals?",
-      "head_fake": "This book is the bible of software development. If you haven't read it, you're missing out on a lot."
+      "title": "System Design Sketch",
+      "description": "Sketch a high-level architecture for a simple URL shortener on a whiteboard or paper.",
+      "url": "https://www.youtube.com/results?search_query=system+design+url+shortener",
+      "big_question": "How would you handle database sharding if this service scaled to 100M users?",
+      "head_fake": "Practice system design thinking without the pressure of an interview."
     }
   ]
 }
