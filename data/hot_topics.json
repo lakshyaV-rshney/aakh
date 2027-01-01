@@ -1,69 +1,69 @@
 {
-  "fetched_at": "2026-12-31T06:50:05.617757+00:00",
+  "fetched_at": "2027-01-01T07:15:07.421134+00:00",
   "hot_topics": [
     {
       "type": "repo",
       "title": "freeCodeCamp/freeCodeCamp",
       "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
       "url": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "big_question": "How can contributing to this massive curriculum help you understand full-stack architecture at scale?",
-      "head_fake": "The ultimate open-source classroom is waiting for your first PR."
+      "big_question": "How can you contribute to the curriculum to help the next generation of developers?",
+      "head_fake": "The ultimate open-source classroom is waiting for your pull request."
     },
     {
       "type": "repo",
       "title": "EbookFoundation/free-programming-books",
-      "description": "Freely available programming books covering a wide range of topics from beginner to advanced.",
+      "description": ":books: Freely available programming books",
       "url": "https://github.com/EbookFoundation/free-programming-books",
-      "big_question": "Which specific niche in this list could fill a gap in your current study plan?",
-      "head_fake": "Your next favorite textbook is already free and open-source."
+      "big_question": "Which free resource can fill the gap in your current learning path?",
+      "head_fake": "Stop paying for knowledge that is already free and open."
     },
     {
       "type": "hn",
-      "title": "How LLMs work, an intuitive and visual guide",
-      "description": "A visual and intuitive explanation of the inner workings of Large Language Models.",
-      "url": "https://www.jonathanlhuang.com/llms/",
-      "big_question": "Can you explain the attention mechanism to a non-technical friend after reading this?",
-      "head_fake": "Stop memorizing formulas, start visualizing the math behind AI."
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "description": "A massive open-weight model release from River AI.",
+      "url": "https://river.ai/river-1-base",
+      "big_question": "What does a 2.66T parameter open model mean for local inference capabilities?",
+      "head_fake": "The open-source frontier just shifted with a massive parameter count."
     },
     {
       "type": "hn",
-      "title": "A lightweight and fast UDP to TCP obfuscator in Rust",
-      "description": "A high-performance tool for obfuscating UDP traffic over TCP, written in Rust.",
-      "url": "https://github.com/dndx/phantun",
-      "big_question": "How does this implementation handle latency compared to standard tunneling solutions?",
-      "head_fake": "Rust performance meets network security in this lightweight tool."
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "description": "Discussion on the reliability of AI-generated audits in scientific research.",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "big_question": "Can AI be trusted to validate the integrity of academic research?",
+      "head_fake": "The intersection of AI and academic integrity is under the microscope."
     },
     {
       "type": "competition",
-      "title": "Global Open source competition (Elite Coders Winter of Code)",
-      "description": "A global competition focused on open-source contributions and collaborative coding.",
-      "url": "https://ecwoc.devpost.com/",
-      "big_question": "Which open-source project in the list aligns best with your career goals?",
-      "head_fake": "Turn your winter break into a portfolio booster with global peers."
+      "title": "Hack Canada 2027",
+      "description": "A major Canadian hackathon for developers and students.",
+      "url": "https://hackcanada.org",
+      "big_question": "How can you leverage this platform to build a portfolio-worthy project?",
+      "head_fake": "One of the largest student developer events in Canada is approaching."
     },
     {
       "type": "bugbounty",
       "title": "Twilio",
-      "description": "Bug bounty program for Twilio, a cloud communications platform.",
+      "description": "Public bug bounty program for Twilio's communication platform.",
       "url": "https://hackerone.com/twilio",
-      "big_question": "What are the common API security pitfalls in communication platforms?",
-      "head_fake": "Test the infrastructure that powers global messaging and voice."
+      "big_question": "What security vulnerabilities exist in high-traffic communication APIs?",
+      "head_fake": "A high-value target for those interested in API security and infrastructure."
     },
     {
       "type": "floater",
-      "title": "Daily Code Review",
-      "description": "Spend 15 minutes reviewing a single commit from a major open-source project to learn best practices.",
-      "url": "https://github.com/trending",
-      "big_question": "What is one coding style improvement you can adopt from today's review?",
-      "head_fake": "Small daily habits build expert-level code quality."
+      "title": "The Rise of Agentic Frameworks",
+      "description": "New tools like superpowers and orca are changing how developers interact with AI agents.",
+      "url": "https://github.com/obra/superpowers",
+      "big_question": "Are agentic frameworks the next major shift in software development methodology?",
+      "head_fake": "The way we code is evolving from writing code to managing agents."
     },
     {
       "type": "floater",
-      "title": "System Design Sketch",
-      "description": "Sketch a high-level architecture for a simple URL shortener on a whiteboard or paper.",
-      "url": "https://www.youtube.com/results?search_query=system+design+url+shortener",
-      "big_question": "How would you handle database sharding if this service scaled to 100M users?",
-      "head_fake": "Practice system design thinking without the pressure of an interview."
+      "title": "Open-Source AI Ecosystem Growth",
+      "description": "A surge in open-source AI tools and models is democratizing access to advanced technology.",
+      "url": "https://github.com/openclaw/openclaw",
+      "big_question": "How will the proliferation of open-source AI tools impact proprietary software markets?",
+      "head_fake": "The barrier to entry for advanced AI development is rapidly disappearing."
     }
   ]
 }

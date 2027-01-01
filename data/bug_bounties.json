@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T06:49:59.669676+00:00",
+  "fetched_at": "2027-01-01T07:15:00.080529+00:00",
   "bug_bounties": [
     {
       "title": "Omarchy",
@@ -3116,12 +3116,6 @@
       "source": "Intigriti"
     },
     {
-      "title": "DPG Media",
-      "url": "https://www.intigriti.com/programs/dpgm/dpgmedia/detail",
-      "bounty": "\u20ac500",
-      "source": "Intigriti"
-    },
-    {
       "title": "Dashlane Vulnerability Disclosure Program",
       "url": "https://www.intigriti.com/programs/dashlane/dashlanevulnerabilitydisclosureprogram/detail",
       "bounty": "Bounty offered",
@@ -3130,6 +3124,12 @@
     {
       "title": "De Morgen",
       "url": "https://www.intigriti.com/programs/dpgm/demorgen/detail",
+      "bounty": "\u20ac2,200",
+      "source": "Intigriti"
+    },
+    {
+      "title": "De Volkskrant",
+      "url": "https://www.intigriti.com/programs/dpgm/devolkskrant/detail",
       "bounty": "\u20ac2,200",
       "source": "Intigriti"
     },
@@ -3416,6 +3416,12 @@
       "source": "Intigriti"
     },
     {
+      "title": "Personio",
+      "url": "https://www.intigriti.com/programs/personio/personio/detail",
+      "bounty": "\u20ac5,000",
+      "source": "Intigriti"
+    },
+    {
       "title": "Port of Antwerp-Bruges",
       "url": "https://www.intigriti.com/programs/portofantwerp/portofantwerp/detail",
       "bounty": "\u20ac4,500",
@@ -3425,12 +3431,6 @@
       "title": "Posten Bring Responsible Disclosure",
       "url": "https://www.intigriti.com/programs/postenbringas/vdp/detail",
       "bounty": "Bounty offered",
-      "source": "Intigriti"
-    },
-    {
-      "title": "Posti Bug Bounty ",
-      "url": "https://www.intigriti.com/programs/posti/postibugbounty/detail",
-      "bounty": "\u20ac2,000",
       "source": "Intigriti"
     },
     {
@@ -3473,12 +3473,6 @@
       "title": "Revolut VDP",
       "url": "https://www.intigriti.com/programs/revolut/revolutvdp/detail",
       "bounty": "Bounty offered",
-      "source": "Intigriti"
-    },
-    {
-      "title": "Rivian Bug Bounty",
-      "url": "https://www.intigriti.com/programs/rivian/rivianbugbounty/detail",
-      "bounty": "$5,000",
       "source": "Intigriti"
     },
     {
@@ -3572,12 +3566,6 @@
       "source": "Intigriti"
     },
     {
-      "title": "Tomorrowland",
-      "url": "https://www.intigriti.com/programs/tomorrowland/tomorrowland/detail",
-      "bounty": "\u20ac2,500",
-      "source": "Intigriti"
-    },
-    {
       "title": "Torfs",
       "url": "https://www.intigriti.com/programs/torfs/torfs/detail",
       "bounty": "\u20ac6,500",
@@ -3647,12 +3635,6 @@
       "title": "WP Engine VDP",
       "url": "https://www.intigriti.com/programs/wpengine/wpengine/detail",
       "bounty": "Bounty offered",
-      "source": "Intigriti"
-    },
-    {
-      "title": "Water-Link",
-      "url": "https://www.intigriti.com/programs/waterlink/water-link/detail",
-      "bounty": "\u20ac5,000",
       "source": "Intigriti"
     },
     {

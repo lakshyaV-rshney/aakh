@@ -1,25 +1,130 @@
 {
-  "fetched_at": "2026-12-31T06:49:59.910707+00:00",
+  "fetched_at": "2027-01-01T07:15:00.599504+00:00",
   "stories": [
     {
-      "title": "Ladybird is now available for Windows",
-      "url": "https://ladybird.org/posts/windows-alpha/",
-      "summary": "",
-      "published": "2026-12-30T16:50:14Z",
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "summary": "<a href=\"https:&#x2F;&#x2F;x.com&#x2F;DavidRBellamy&#x2F;status&#x2F;2138458339247833340\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;DavidRBellamy&#x2F;status&#x2F;2138458339247833340</a><p><i>Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain</i>:<p><",
+      "published": "2026-12-31T16:22:24Z",
       "source": "Hacker News"
     },
     {
-      "title": "How LLMs work, an intuitive and visual guide",
-      "url": "https://www.jonathanlhuang.com/llms/",
-      "summary": "",
-      "published": "2026-12-30T16:38:29Z",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "summary": "<a href=\"https:&#x2F;&#x2F;x.com&#x2F;river_ai_inc&#x2F;status&#x2F;2138699338805301254\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;river_ai_inc&#x2F;status&#x2F;2138699338805301254</a>",
+      "published": "2026-12-31T18:35:42Z",
       "source": "Hacker News"
     },
     {
-      "title": "A rare portrait of the newsroom on the night the Titanic sank",
-      "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
-      "summary": "<a href=\"https:&#x2F;&#x2F;unwall.app&#x2F;www.nytimes.com&#x2F;interactive&#x2F;2026&#x2F;12&#x2F;09&#x2F;world&#x2F;titanic-sinking-news-coverage-1912.html\" rel=\"nofollow\">https:&#x2F;&#x2F;unwall.app&#x2F;www.nytimes.com&#x2F;interactive&#x2F;2026&#x2F;12&#x2F;09&#x2F;wo...</a>",
-      "published": "2026-12-27T20:21:44Z",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "summary": "",
+      "published": "2026-12-31T22:05:10Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Nice Plaintext Formats",
+      "url": "https://aartaka.me/plaintext-formats.html",
+      "summary": "",
+      "published": "2026-12-29T15:18:35Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Humans will walk on the moon again before HS2 is finished",
+      "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+      "summary": "",
+      "published": "2026-12-31T19:26:24Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
+      "url": "https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles",
+      "summary": "",
+      "published": "2026-12-31T14:36:05Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Another jaguar spotted in Arizona, raising hope for species in US",
+      "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
+      "summary": "",
+      "published": "2026-12-30T04:35:53Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "AI isn't out of control. Its CEOs are",
+      "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+      "summary": "",
+      "published": "2027-01-01T01:20:18Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+      "url": "https://news.ycombinator.com/item?id=51140488",
+      "summary": "Over the past month, many Anthropic decisions have completely changed how I see the company:<p>- An Anthropic RL researcher wrote in a since-deleted personal post that &quot;Claude should be allowed to kill in some circumstances,&quot; and later that &quot;The elite who are in control do not need to",
+      "published": "2026-12-31T23:58:38Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Google treated consent as a 'speed bump' in the AI race \u2013 a $1B miscalculation",
+      "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+      "summary": "",
+      "published": "2026-12-31T19:27:22Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+      "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+      "summary": "",
+      "published": "2026-12-31T19:00:34Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Microsoft's AI Chief: 15 predictions for 2027",
+      "url": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
+      "summary": "We are living through the arrival of a force completely unlike us, an alien intelligence that\u2019s on track to be far smarter and more capable than any human by the end of 2027. It\u2019s hard to describe it as anything else, and even harder to take in what it really means for the future.<p>As I reflect on ",
+      "published": "2026-12-31T16:34:00Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+      "summary": "",
+      "published": "2026-12-31T15:09:24Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "summary": "<a href=\"https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;codex&#x2F;issues&#x2F;71902\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;codex&#x2F;issues&#x2F;71902</a><p><a href=\"https:&#x2F;&#x2F;x.com&#x2F;thsottiaux&#x2F;status&#x2F;2138705110570336332\" rel=\"nofollow\">https:&#x2F;&#x2F",
+      "published": "2026-12-31T15:01:25Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Please Do Not Install Code Generated by LLMs into GNU Packages",
+      "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+      "summary": "",
+      "published": "2026-12-31T12:16:33Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
+      "url": "https://news.ycombinator.com/item?id=51130664",
+      "summary": "Inflation is coming early in 2027, at least if you pay Google for tokens. On January 1 the paid API prices for Gemini 3.8 Flash and 3.6 Flash go up by a modest 100%: input from $0.75 to $1.50 and output from $3.75 to $7.50 per 1M tokens. Caching, Batch and Priority double too, as do the Gemini 3.8 T",
+      "published": "2026-12-31T09:58:59Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "summary": "",
+      "published": "2026-12-31T09:16:33Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "California outlaws free AI tools that won't tag your pictures",
+      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+      "summary": "",
+      "published": "2026-12-31T08:00:01Z",
       "source": "Hacker News"
     },
     {
@@ -27,20 +132,6 @@
       "url": "https://www.hallattorneys.com/dockets/anthropic",
       "summary": "",
       "published": "2026-12-31T05:56:02Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Oooops they did it again [video]",
-      "url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
-      "summary": "",
-      "published": "2026-12-30T00:04:58Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "A lightweight and fast UDP to TCP obfuscator in Rust",
-      "url": "https://github.com/dndx/phantun",
-      "summary": "",
-      "published": "2026-12-29T14:27:01Z",
       "source": "Hacker News"
     },
     {
@@ -72,7 +163,7 @@
       "source": "Hacker News"
     },
     {
-      "title": "Show HN: Strict \u2013 Peer-to-peer Mac screen sharing powered by Tailscale",
+      "title": "Show HN: Strict \u2013 Peer-to-peer Mac screen sharing over Tailscale",
       "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
       "summary": "got tired of apple&#x27;s native screen sharing and I already had a helper app I built for running local ci&#x2F;cd over Tailscale so I added screen sharing to it.<p>For context - I have a few Macs that I originally built strict to run CI on. ssh gets you pretty far until you inevitably need to dism",
       "published": "2026-12-30T19:16:35Z",
@@ -97,111 +188,6 @@
       "url": "https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/",
       "summary": "",
       "published": "2026-12-30T18:41:03Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "SpaceX used Anthropic AI to train Grok",
-      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "summary": "<a href=\"https:&#x2F;&#x2F;archive.ph&#x2F;G6gAj\" rel=\"nofollow\">https:&#x2F;&#x2F;archive.ph&#x2F;G6gAj</a>, <a href=\"https:&#x2F;&#x2F;unwall.app&#x2F;www.nytimes.com&#x2F;2026&#x2F;12&#x2F;30&#x2F;technology&#x2F;ai-elon-musk-spacex-anthropic-openai.html\" rel=\"nofollow\">https:&#x2F;&#x2F;unwall.a",
-      "published": "2026-12-30T18:09:34Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Software Isn't Having a Comeback. Cybersecurity Is",
-      "url": "https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/",
-      "summary": "",
-      "published": "2026-12-30T17:47:11Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
-      "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
-      "summary": "",
-      "published": "2026-12-30T15:42:51Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "A fast, formally verified, and trustworthy Wasm compiler",
-      "url": "https://arxiv.org/abs/2612.42643",
-      "summary": "",
-      "published": "2026-12-30T07:55:12Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
-      "summary": "",
-      "published": "2026-12-30T02:47:06Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Happy 17th Birthday to Krebsonsecurity.com",
-      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-      "summary": "",
-      "published": "2026-12-29T23:33:38Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Ask HN: Best short but information dense books?",
-      "url": "https://news.ycombinator.com/item?id=51109767",
-      "summary": "For example one I came across that I found really great is called The Machinery of Life<p>It basically explains how proteins are made and lots of different cellular machinery&#x2F;processes in about 150 pages with a bunch of visualizations<p>Any other books like this where it\u2019s information dense but",
-      "published": "2026-12-29T20:50:58Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Trust in Claude Is Eroding",
-      "url": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
-      "summary": "",
-      "published": "2026-12-29T20:46:58Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
-      "url": "https://news.ycombinator.com/item?id=51109643",
-      "summary": "Top 10 trending stories on Hacker News in 24 hours are about AI, and 6 out of 10 are Anthropic and Claude. Conversation is not about AI innovation, but about privacy, surveillanc and censorship.<p>* Time to DeClaude<p>* Unauthorized exfiltration from a testing environment \u2014 Google<p>* Check if Claud",
-      "published": "2026-12-29T20:40:52Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-      "summary": "",
-      "published": "2026-12-29T20:17:47Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Troomi: \u201cMilitary-grade security\u201d for kids, zero-grade security in practice",
-      "url": "https://pentester.ca/blog/troomi",
-      "summary": "",
-      "published": "2026-12-29T19:11:52Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Ask HN: What is the end game of AI?",
-      "url": "https://news.ycombinator.com/item?id=51108165",
-      "summary": "It seems that as AI models get better, they can do more and more work without human intervention. Right now AI models are used as question-answering assistants as well as task-doers, but eventually the tasks which they do will envelop the whole scope of entire jobs.<p>Will eventually all work be don",
-      "published": "2026-12-29T18:59:30Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Cybersecurity's Holiday from Hell",
-      "url": "https://www.groundlevel-ai.com/p/ai-cyberattacks-cybersecurity-burnout",
-      "summary": "",
-      "published": "2026-12-29T18:40:17Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "TSMC is looking to raise prices by 5% to 10% next year",
-      "url": "https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/",
-      "summary": "",
-      "published": "2026-12-29T16:49:53Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Anthropic ignores training opt-out if your account is flagged for safety review",
-      "url": "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy",
-      "summary": "",
-      "published": "2026-12-29T16:08:33Z",
       "source": "Hacker News"
     }
   ]
