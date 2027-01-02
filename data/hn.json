@@ -1,13 +1,6 @@
 {
-  "fetched_at": "2027-01-01T07:15:00.599504+00:00",
+  "fetched_at": "2027-01-02T06:46:11.667941+00:00",
   "stories": [
-    {
-      "title": "Claude Sift Beacon Evidence",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "summary": "<a href=\"https:&#x2F;&#x2F;x.com&#x2F;DavidRBellamy&#x2F;status&#x2F;2138458339247833340\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;DavidRBellamy&#x2F;status&#x2F;2138458339247833340</a><p><i>Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain</i>:<p><",
-      "published": "2026-12-31T16:22:24Z",
-      "source": "Hacker News"
-    },
     {
       "title": "River-1-Base: 2.66T-parameter open-weight model",
       "url": "https://river.ai/river-1-base",
@@ -16,38 +9,150 @@
       "source": "Hacker News"
     },
     {
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-      "summary": "",
-      "published": "2026-12-31T22:05:10Z",
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "summary": "Last time I posted this, 11\nmonths ago: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=46796779",
+      "published": "2027-01-01T13:04:49Z",
       "source": "Hacker News"
     },
     {
-      "title": "Nice Plaintext Formats",
-      "url": "https://aartaka.me/plaintext-formats.html",
-      "summary": "",
-      "published": "2026-12-29T15:18:35Z",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "summary": "If 2026 has taught us anything, it&#x27;s that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic&#x27;s recent fall from grace people are also re-learning that relying on a single vendo",
+      "published": "2027-01-01T14:12:19Z",
       "source": "Hacker News"
     },
     {
-      "title": "Humans will walk on the moon again before HS2 is finished",
-      "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
       "summary": "",
-      "published": "2026-12-31T19:26:24Z",
+      "published": "2027-01-01T15:42:20Z",
       "source": "Hacker News"
     },
     {
-      "title": "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
-      "url": "https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles",
-      "summary": "",
-      "published": "2026-12-31T14:36:05Z",
+      "title": "Stewart Brand has died",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "summary": "<a href=\"https:&#x2F;&#x2F;unwall.app&#x2F;www.nytimes.com&#x2F;2027&#x2F;01&#x2F;01&#x2F;us&#x2F;stewart-brand-dead.html\" rel=\"nofollow\">https:&#x2F;&#x2F;unwall.app&#x2F;www.nytimes.com&#x2F;2027&#x2F;01&#x2F;01&#x2F;us&#x2F;stewart-bra...</a>, <a href=\"https:&#x2F;&#x2F;archive.ph&#x2F;U14RQ\" rel",
+      "published": "2027-01-02T02:42:33Z",
       "source": "Hacker News"
     },
     {
-      "title": "Another jaguar spotted in Arizona, raising hope for species in US",
-      "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
+      "title": "Show HN: OoOpsie \u2013 Out-of-order pipeline simulator and interactive explorer",
+      "url": "https://ooopsie.dev/",
+      "summary": "A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my &quot;retirement plan&quot; except I was able to do it before I retired...<p>AI Disclaimer: site was written with heavy AI assistance (<a href=\"https:&#x2F;&#",
+      "published": "2027-01-01T13:29:19Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Vim flaw allows Linux, macOS command execution when opening files",
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "summary": "<a href=\"https:&#x2F;&#x2F;www.bleepingcomputer.com&#x2F;news&#x2F;security&#x2F;vim-flaw-lets-a-crafted-text-file-run-commands-when-opened&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.bleepingcomputer.com&#x2F;news&#x2F;security&#x2F;vim-flaw-lets...</a>",
+      "published": "2026-12-28T19:09:21Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
       "summary": "",
-      "published": "2026-12-30T04:35:53Z",
+      "published": "2027-01-01T20:54:03Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "summary": "",
+      "published": "2027-01-02T01:14:47Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Turn your Mermaid architecture into claymotion",
+      "url": "https://suvirbhargav.github.io/claymaid/",
+      "summary": "",
+      "published": "2026-12-31T08:43:21Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Outperforming Rust's HashMap with 300 Lines of C",
+      "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+      "summary": "",
+      "published": "2027-01-01T23:40:58Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "U.S. and Israel launch major strikes against Iran",
+      "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
+      "summary": "",
+      "published": "2027-01-01T23:01:36Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+      "url": "https://spacexsi.com/legal/terms-of-service",
+      "summary": "",
+      "published": "2027-01-01T21:44:14Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Tell HN: Cloudflare took our platform offline over one customer's phishing",
+      "url": "https://news.ycombinator.com/item?id=51150910",
+      "summary": "I run a small checkout platform. Businesses use it to sell tickets, memberships and products. Every store on our platform has their own subdomain.<p>On January 1 at 16:58 UTC, Cloudflare, our registrar, put our domain on clientHold, removing it from DNS. This caused every store, every embedded check",
+      "published": "2027-01-01T19:22:16Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "A list of disposable email domains",
+      "url": "https://github.com/disposable-email-domains/disposable-email-domains",
+      "summary": "",
+      "published": "2027-01-01T17:06:39Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Crusader Kings III and AI Use",
+      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+      "summary": "",
+      "published": "2027-01-01T16:24:32Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "We exposed customer account details on December 30",
+      "url": "https://37signals.com/notice/2026-12-30/post-mortem",
+      "summary": "",
+      "published": "2027-01-01T15:11:12Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Public Domain Day 2027 in Literature",
+      "url": "https://standardebooks.org/blog/public-domain-day-2027",
+      "summary": "",
+      "published": "2027-01-01T15:09:29Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "summary": "",
+      "published": "2027-01-01T15:04:49Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "localhost has automatic subdomains",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "summary": "",
+      "published": "2027-01-01T12:46:10Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Tell HN: You can't ever change your Anthropic email",
+      "url": "https://news.ycombinator.com/item?id=51145835",
+      "summary": "I am sure this &quot;isn&#x27;t news&quot; to many of you, but until my partner&#x27;s mail provider locked her out of her account this morning I didn&#x27;t realise that you cannot ever change your email associated with your Anthropic personal account. She has an active subscription with Claude and",
+      "published": "2027-01-01T12:02:37Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Open Game Master \u2013 Self hosted D&D server with AI dungeon master",
+      "url": "https://opengamemaster.com/",
+      "summary": "",
+      "published": "2027-01-01T01:22:38Z",
       "source": "Hacker News"
     },
     {
@@ -65,10 +170,31 @@
       "source": "Hacker News"
     },
     {
+      "title": "Plaud \u2013 Cybersecurity Incident",
+      "url": "https://security.plaud.ai/notice",
+      "summary": "",
+      "published": "2026-12-31T23:32:05Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "summary": "",
+      "published": "2026-12-31T22:05:10Z",
+      "source": "Hacker News"
+    },
+    {
       "title": "Google treated consent as a 'speed bump' in the AI race \u2013 a $1B miscalculation",
       "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
       "summary": "",
       "published": "2026-12-31T19:27:22Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Humans will walk on the Moon again before HS2 is finished",
+      "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+      "summary": "",
+      "published": "2026-12-31T19:26:24Z",
       "source": "Hacker News"
     },
     {
@@ -79,115 +205,10 @@
       "source": "Hacker News"
     },
     {
-      "title": "Microsoft's AI Chief: 15 predictions for 2027",
-      "url": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
-      "summary": "We are living through the arrival of a force completely unlike us, an alien intelligence that\u2019s on track to be far smarter and more capable than any human by the end of 2027. It\u2019s hard to describe it as anything else, and even harder to take in what it really means for the future.<p>As I reflect on ",
-      "published": "2026-12-31T16:34:00Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
-      "summary": "",
-      "published": "2026-12-31T15:09:24Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "summary": "<a href=\"https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;codex&#x2F;issues&#x2F;71902\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;codex&#x2F;issues&#x2F;71902</a><p><a href=\"https:&#x2F;&#x2F;x.com&#x2F;thsottiaux&#x2F;status&#x2F;2138705110570336332\" rel=\"nofollow\">https:&#x2F;&#x2F",
-      "published": "2026-12-31T15:01:25Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Please Do Not Install Code Generated by LLMs into GNU Packages",
-      "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
-      "summary": "",
-      "published": "2026-12-31T12:16:33Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
-      "url": "https://news.ycombinator.com/item?id=51130664",
-      "summary": "Inflation is coming early in 2027, at least if you pay Google for tokens. On January 1 the paid API prices for Gemini 3.8 Flash and 3.6 Flash go up by a modest 100%: input from $0.75 to $1.50 and output from $3.75 to $7.50 per 1M tokens. Caching, Batch and Priority double too, as do the Gemini 3.8 T",
-      "published": "2026-12-31T09:58:59Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-      "summary": "",
-      "published": "2026-12-31T09:16:33Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "California outlaws free AI tools that won't tag your pictures",
-      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
-      "summary": "",
-      "published": "2026-12-31T08:00:01Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
-      "url": "https://www.hallattorneys.com/dockets/anthropic",
-      "summary": "",
-      "published": "2026-12-31T05:56:02Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "The Most Important Question of the Post-AI Era",
-      "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
-      "summary": "",
-      "published": "2026-12-30T23:16:43Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
-      "url": "https://arxiv.org/abs/2612.40127",
-      "summary": "",
-      "published": "2026-12-30T22:34:47Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Cryptography's Main-Character-Syndrome Problem",
-      "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
-      "summary": "",
-      "published": "2026-12-30T21:55:29Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Nobody asked for this AI future",
-      "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
-      "summary": "",
-      "published": "2026-12-30T20:14:05Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Show HN: Strict \u2013 Peer-to-peer Mac screen sharing over Tailscale",
-      "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
-      "summary": "got tired of apple&#x27;s native screen sharing and I already had a helper app I built for running local ci&#x2F;cd over Tailscale so I added screen sharing to it.<p>For context - I have a few Macs that I originally built strict to run CI on. ssh gets you pretty far until you inevitably need to dism",
-      "published": "2026-12-30T19:16:35Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Claude 5.6 now bans genealogical research?",
-      "url": "https://imgur.com/a/3YQon9a",
-      "summary": "One area where AI agents have showed huge promise is in genealogy - specifically for investigating parental lineage and health traits. I&#x27;ve been playing around with these to investigate my ancestors and learn more about my heritage.<p>To no one&#x27;s surprise, the new &quot;safeguards&quot; ha",
-      "published": "2026-12-30T19:13:52Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Ask HN: Which Linux distros are your favs?",
-      "url": "https://news.ycombinator.com/item?id=51122670",
-      "summary": "Personally, I&#x27;ve only used cachyos and linux mint, but both of them have been very useful to me. I&#x27;m planning to try Arch too, what ones would you guys recommend?",
-      "published": "2026-12-30T19:03:14Z",
-      "source": "Hacker News"
-    },
-    {
-      "title": "The Mac I Want is Linux",
-      "url": "https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/",
-      "summary": "",
-      "published": "2026-12-30T18:41:03Z",
+      "title": "Show HN: Big Wide \u2013 A social network built on RSS",
+      "url": "https://bigwide.net/",
+      "summary": "I&#x27;m Tim, creator of the Big Wide network project (bigwide.net).<p>This summer I came across rss.chat, a project by Dave Winer that showed how to make comments available via RSS. No RSS reader supported it at the time, but I liked the idea. One thing was missing, though: to write a comment, you ",
+      "published": "2026-12-31T16:57:51Z",
       "source": "Hacker News"
     }
   ]

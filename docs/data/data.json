@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T07:15:20.318568+00:00",
-  "date_label": "Friday, 01 January 2027",
+  "generated_at": "2027-01-02T06:46:32.083511+00:00",
+  "date_label": "Saturday, 02 January 2027",
   "calendar": {
     "year": 2027,
     "month": 1,
@@ -8,135 +8,103 @@
     "mlh_season_year": 2027
   },
   "word_of_day": {
-    "word": "perspicuous",
+    "word": "perspicacious",
+    "phonetic": "/\u02ccp\u025c\u02d0.sp\u026a\u02c8ke\u026a.\u0283\u0259s/",
     "part_of_speech": "adjective",
-    "definition": "Clearly expressed and easily understood.",
-    "example": "Her perspicuous explanation made the complex topic accessible to everyone.",
-    "date": "January 01, 2027"
+    "definition": "(figuratively) Of acute discernment; having keen insight; mentally perceptive.",
+    "example": "",
+    "date": "January 02, 2027",
+    "source_url": "https://www.merriam-webster.com/dictionary/perspicacious"
   },
   "hot_topics": [
     {
       "type": "repo",
-      "title": "freeCodeCamp/freeCodeCamp",
-      "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
-      "url": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "big_question": "How can you contribute to the curriculum to help the next generation of developers?",
-      "head_fake": "The ultimate open-source classroom is waiting for your pull request."
+      "title": "public-apis/public-apis",
+      "description": "A collective list of free APIs",
+      "url": "https://github.com/public-apis/public-apis",
+      "big_question": "How can you build a full-stack project without spending a dime on backend services?",
+      "head_fake": "Stop paying for APIs you don't need. This list is your free tier to the moon."
     },
     {
       "type": "repo",
-      "title": "EbookFoundation/free-programming-books",
-      "description": ":books: Freely available programming books",
-      "url": "https://github.com/EbookFoundation/free-programming-books",
-      "big_question": "Which free resource can fill the gap in your current learning path?",
-      "head_fake": "Stop paying for knowledge that is already free and open."
+      "title": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "url": "https://github.com/obra/superpowers",
+      "big_question": "Can structured agentic workflows actually improve code quality over raw LLM generation?",
+      "head_fake": "Your AI agent is smart but chaotic. This framework gives it a brain and a spine."
     },
     {
       "type": "hn",
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "description": "A massive open-weight model release from River AI.",
-      "url": "https://river.ai/river-1-base",
-      "big_question": "What does a 2.66T parameter open model mean for local inference capabilities?",
-      "head_fake": "The open-source frontier just shifted with a massive parameter count."
+      "title": "Outperforming Rust's HashMap with 300 Lines of C",
+      "description": "A technical deep dive into optimizing hash map performance in C.",
+      "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+      "big_question": "Does 'Rust is fast' hold up against highly optimized C implementations in niche cases?",
+      "head_fake": "Rust fans, brace yourselves. 300 lines of C just beat the standard library."
     },
     {
       "type": "hn",
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "description": "Discussion on the reliability of AI-generated audits in scientific research.",
-      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-      "big_question": "Can AI be trusted to validate the integrity of academic research?",
-      "head_fake": "The intersection of AI and academic integrity is under the microscope."
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "description": "A paper on implementing speech detection in a tiny C footprint.",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "big_question": "How much of modern AI functionality can be replicated with traditional signal processing?",
+      "head_fake": "You don't need a GPU to hear. 18 KiB of C is all it takes."
     },
     {
       "type": "competition",
       "title": "Hack Canada 2027",
-      "description": "A major Canadian hackathon for developers and students.",
+      "description": "A major national hackathon for Canadian developers and students.",
       "url": "https://hackcanada.org",
-      "big_question": "How can you leverage this platform to build a portfolio-worthy project?",
-      "head_fake": "One of the largest student developer events in Canada is approaching."
+      "big_question": "What is the most impactful project you can build in 48 hours with a team of strangers?",
+      "head_fake": "The biggest stage in Canada is calling. Bring your best code and your worst sleep schedule."
     },
     {
       "type": "bugbounty",
       "title": "Twilio",
-      "description": "Public bug bounty program for Twilio's communication platform.",
+      "description": "Public bug bounty program for the Twilio communication platform.",
       "url": "https://hackerone.com/twilio",
-      "big_question": "What security vulnerabilities exist in high-traffic communication APIs?",
-      "head_fake": "A high-value target for those interested in API security and infrastructure."
+      "big_question": "Where are the security gaps in the infrastructure that powers global SMS and voice?",
+      "head_fake": "If you can break the pipes that connect the world, you get paid. Twilio is listening."
     },
     {
       "type": "floater",
-      "title": "The Rise of Agentic Frameworks",
-      "description": "New tools like superpowers and orca are changing how developers interact with AI agents.",
-      "url": "https://github.com/obra/superpowers",
-      "big_question": "Are agentic frameworks the next major shift in software development methodology?",
-      "head_fake": "The way we code is evolving from writing code to managing agents."
+      "title": "The Vim Flaw",
+      "description": "A critical vulnerability in Vim allows command execution on Linux and macOS.",
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "big_question": "How do we secure the tools we trust implicitly in our daily workflow?",
+      "head_fake": "Your editor is a backdoor. Update Vim or risk executing arbitrary code on open."
     },
     {
       "type": "floater",
-      "title": "Open-Source AI Ecosystem Growth",
-      "description": "A surge in open-source AI tools and models is democratizing access to advanced technology.",
-      "url": "https://github.com/openclaw/openclaw",
-      "big_question": "How will the proliferation of open-source AI tools impact proprietary software markets?",
-      "head_fake": "The barrier to entry for advanced AI development is rapidly disappearing."
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "description": "Simon Willison's analysis of the shift towards agentic tool use in LLMs.",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "big_question": "Is the future of AI not better models, but better orchestration of existing tools?",
+      "head_fake": "Stop training bigger brains. Start building better hands. The loop is the new model."
     }
   ],
   "repos": [
     {
-      "name": "morluto/rea",
-      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "url": "https://github.com/morluto/rea",
-      "stars": 518601,
-      "language": "TypeScript",
-      "created_at": "2026-04-14T00:51:32Z",
-      "pushed_at": "2026-12-30T17:27:47Z",
+      "name": "public-apis/public-apis",
+      "description": "A collective list of free APIs",
+      "url": "https://github.com/public-apis/public-apis",
+      "stars": 507875,
+      "language": "Python",
+      "created_at": "2016-03-20T23:49:42Z",
+      "pushed_at": "2027-01-01T19:20:01Z",
       "topics": [
-        "agent-skills",
-        "ai",
-        "android",
-        "blood",
-        "claude-code",
-        "cli",
-        "cpp",
-        "dsh-plugin",
-        "html",
-        "java",
-        "javascript",
-        "linux",
-        "mcp",
-        "nodejs",
-        "python",
-        "rea",
-        "react",
-        "rust",
-        "touhou",
-        "typescript"
-      ],
-      "trending_multiday": true
-    },
-    {
-      "name": "freeCodeCamp/freeCodeCamp",
-      "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
-      "url": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "stars": 460771,
-      "language": "TypeScript",
-      "created_at": "2014-12-24T17:49:19Z",
-      "pushed_at": "2026-12-30T19:15:03Z",
-      "topics": [
-        "careers",
-        "certification",
-        "community",
-        "curriculum",
-        "d3",
-        "education",
-        "freecodecamp",
-        "javascript",
-        "learn-to-code",
-        "math",
-        "nodejs",
-        "nonprofits",
-        "programming",
-        "react",
-        "teachers"
+        "api",
+        "apis",
+        "dataset",
+        "development",
+        "free",
+        "list",
+        "lists",
+        "open-source",
+        "public",
+        "public-api",
+        "public-apis",
+        "resources",
+        "software"
       ],
       "trending_multiday": true
     },
@@ -144,7 +112,7 @@
       "name": "EbookFoundation/free-programming-books",
       "description": ":books: Freely available programming books",
       "url": "https://github.com/EbookFoundation/free-programming-books",
-      "stars": 404658,
+      "stars": 404686,
       "language": "Python",
       "created_at": "2013-10-11T06:50:37Z",
       "pushed_at": "2026-12-31T02:30:57Z",
@@ -161,10 +129,10 @@
       "name": "openclaw/openclaw",
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. \ud83e\udd9e ",
       "url": "https://github.com/openclaw/openclaw",
-      "stars": 397220,
+      "stars": 397279,
       "language": "TypeScript",
       "created_at": "2025-11-24T10:16:47Z",
-      "pushed_at": "2027-01-01T07:14:47Z",
+      "pushed_at": "2027-01-02T06:46:04Z",
       "topics": [
         "ai",
         "assistant",
@@ -180,7 +148,7 @@
       "name": "obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "url": "https://github.com/obra/superpowers",
-      "stars": 346659,
+      "stars": 347095,
       "language": "Shell",
       "created_at": "2025-10-09T19:45:18Z",
       "pushed_at": "2027-01-01T00:50:39Z",
@@ -200,10 +168,10 @@
       "name": "vinta/awesome-python",
       "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
       "url": "https://github.com/vinta/awesome-python",
-      "stars": 343952,
+      "stars": 344175,
       "language": "Python",
       "created_at": "2014-06-27T21:00:06Z",
-      "pushed_at": "2026-12-31T21:43:31Z",
+      "pushed_at": "2027-01-02T06:22:31Z",
       "topics": [
         "awesome",
         "awesome-list",
@@ -218,10 +186,10 @@
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 332810,
+      "stars": 333274,
       "language": "JavaScript",
       "created_at": "2026-01-18T00:51:51Z",
-      "pushed_at": "2027-01-01T06:43:09Z",
+      "pushed_at": "2027-01-01T14:37:42Z",
       "topics": [
         "ai-agents",
         "anthropic",
@@ -235,13 +203,29 @@
       "trending_multiday": true
     },
     {
+      "name": "deepseek-ai/deepseek-harness",
+      "description": "DeepSeek Harness: Everything is a Plugin.",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "stars": 303872,
+      "language": "TypeScript",
+      "created_at": "2026-08-13T11:56:32Z",
+      "pushed_at": "2027-01-01T09:58:27Z",
+      "topics": [
+        "ai-agents",
+        "cordis",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "trending_multiday": true
+    },
+    {
       "name": "NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "stars": 278624,
+      "stars": 278873,
       "language": "Python",
       "created_at": "2025-07-22T22:22:28Z",
-      "pushed_at": "2027-01-01T07:14:20Z",
+      "pushed_at": "2027-01-02T06:45:59Z",
       "topics": [
         "ai",
         "ai-agent",
@@ -263,7 +247,7 @@
       "name": "torvalds/linux",
       "description": "Linux kernel source tree",
       "url": "https://github.com/torvalds/linux",
-      "stars": 258597,
+      "stars": 258675,
       "language": "C",
       "created_at": "2011-09-04T22:48:12Z",
       "pushed_at": "2026-12-31T23:38:03Z",
@@ -274,7 +258,7 @@
       "name": "react/react",
       "description": "The library for web and native user interfaces.",
       "url": "https://github.com/react/react",
-      "stars": 251803,
+      "stars": 251835,
       "language": "JavaScript",
       "created_at": "2013-05-24T16:15:54Z",
       "pushed_at": "2026-12-31T17:22:08Z",
@@ -292,10 +276,10 @@
       "name": "anomalyco/opencode",
       "description": "The open source coding agent.",
       "url": "https://github.com/anomalyco/opencode",
-      "stars": 238415,
+      "stars": 238773,
       "language": "Rust",
       "created_at": "2025-04-30T20:08:00Z",
-      "pushed_at": "2027-01-01T07:14:09Z",
+      "pushed_at": "2027-01-02T06:43:22Z",
       "topics": [],
       "trending_multiday": true
     },
@@ -303,10 +287,10 @@
       "name": "stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "url": "https://github.com/stablyai/orca",
-      "stars": 228706,
+      "stars": 230357,
       "language": "TypeScript",
       "created_at": "2026-03-17T03:28:57Z",
-      "pushed_at": "2027-01-01T07:14:15Z",
+      "pushed_at": "2027-01-02T06:45:59Z",
       "topics": [
         "ade",
         "agent-ide",
@@ -335,10 +319,10 @@
       "name": "firecrawl/firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "url": "https://github.com/firecrawl/firecrawl",
-      "stars": 227597,
+      "stars": 228611,
       "language": "TypeScript",
       "created_at": "2024-04-15T21:02:29Z",
-      "pushed_at": "2026-12-31T20:42:32Z",
+      "pushed_at": "2027-01-02T01:28:41Z",
       "topics": [
         "ai",
         "ai-agents",
@@ -366,10 +350,10 @@
       "name": "n8n-io/n8n",
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
       "url": "https://github.com/n8n-io/n8n",
-      "stars": 216177,
+      "stars": 216264,
       "language": "TypeScript",
       "created_at": "2019-06-22T09:24:21Z",
-      "pushed_at": "2027-01-01T06:56:14Z",
+      "pushed_at": "2027-01-02T02:48:14Z",
       "topics": [
         "ai",
         "apis",
@@ -398,10 +382,10 @@
       "name": "avelino/awesome-go",
       "description": "A curated list of awesome Go frameworks, libraries and software",
       "url": "https://github.com/avelino/awesome-go",
-      "stars": 203256,
+      "stars": 203462,
       "language": "Go",
       "created_at": "2014-07-06T13:42:15Z",
-      "pushed_at": "2026-12-31T23:25:33Z",
+      "pushed_at": "2027-01-01T23:24:22Z",
       "topics": [
         "awesome",
         "awesome-list",
@@ -416,10 +400,10 @@
       "name": "tensorflow/tensorflow",
       "description": "An Open Source Machine Learning Framework for Everyone",
       "url": "https://github.com/tensorflow/tensorflow",
-      "stars": 200517,
+      "stars": 200555,
       "language": "C++",
       "created_at": "2015-11-07T01:19:20Z",
-      "pushed_at": "2027-01-01T05:14:35Z",
+      "pushed_at": "2027-01-02T05:53:16Z",
       "topics": [
         "deep-learning",
         "deep-neural-networks",
@@ -436,10 +420,10 @@
       "name": "microsoft/vscode",
       "description": "Visual Studio Code",
       "url": "https://github.com/microsoft/vscode",
-      "stars": 194957,
+      "stars": 195007,
       "language": "TypeScript",
       "created_at": "2015-09-03T20:23:38Z",
-      "pushed_at": "2027-01-01T03:21:51Z",
+      "pushed_at": "2027-01-02T06:07:52Z",
       "topics": [
         "editor",
         "electron",
@@ -453,10 +437,10 @@
       "name": "ultraworkers/claw-code",
       "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex \u2014 developed and maintained with no human intervention.",
       "url": "https://github.com/ultraworkers/claw-code",
-      "stars": 194023,
+      "stars": 194013,
       "language": "Rust",
       "created_at": "2026-03-31T08:58:08Z",
-      "pushed_at": "2027-01-01T06:58:36Z",
+      "pushed_at": "2027-01-02T05:58:50Z",
       "topics": [],
       "trending_multiday": true
     },
@@ -464,10 +448,10 @@
       "name": "ollama/ollama",
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "url": "https://github.com/ollama/ollama",
-      "stars": 192082,
+      "stars": 192187,
       "language": "Go",
       "created_at": "2023-06-26T19:39:32Z",
-      "pushed_at": "2027-01-01T03:09:02Z",
+      "pushed_at": "2027-01-02T06:26:38Z",
       "topics": [
         "deepseek",
         "gemma",
@@ -490,7 +474,7 @@
       "name": "ohmyzsh/ohmyzsh",
       "description": "\ud83d\ude43 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
       "url": "https://github.com/ohmyzsh/ohmyzsh",
-      "stars": 191891,
+      "stars": 191927,
       "language": "Shell",
       "created_at": "2009-08-28T18:15:37Z",
       "pushed_at": "2026-12-31T09:25:40Z",
@@ -522,7 +506,7 @@
       "prize": "$0",
       "source": "Devpost",
       "closing_soon": true,
-      "days_left": 1
+      "days_left": 0
     },
     {
       "title": "Dev Winter of Creativity",
@@ -531,7 +515,7 @@
       "prize": "$0",
       "source": "Devpost",
       "closing_soon": true,
-      "days_left": 1
+      "days_left": 0
     },
     {
       "title": "HackTheCure",
@@ -540,7 +524,7 @@
       "prize": "$CAD 1,900",
       "source": "Devpost",
       "closing_soon": true,
-      "days_left": 2
+      "days_left": 1
     },
     {
       "title": "CrackleHacks",
@@ -549,7 +533,7 @@
       "prize": "$335",
       "source": "Devpost",
       "closing_soon": true,
-      "days_left": 2
+      "days_left": 1
     },
     {
       "title": "BeyondTomorrow Summit",
@@ -558,12 +542,21 @@
       "prize": "$1,750",
       "source": "Devpost",
       "closing_soon": true,
-      "days_left": 2
+      "days_left": 1
     },
     {
       "title": "VentureForge: Winter Break Startup Challenge",
       "url": "https://ventureforge.devpost.com/",
       "deadline": "Dec 27, 2026 - Jan 03, 2027",
+      "prize": "$0",
+      "source": "Devpost",
+      "closing_soon": true,
+      "days_left": 1
+    },
+    {
+      "title": "Interlake Programming Club 2026 Winter Hackathon",
+      "url": "https://ipc-26-winter-hackathon.devpost.com/",
+      "deadline": "Jan 02 - 04, 2027",
       "prize": "$0",
       "source": "Devpost",
       "closing_soon": true,
@@ -576,16 +569,7 @@
       "prize": "$0",
       "source": "Devpost",
       "closing_soon": true,
-      "days_left": 4
-    },
-    {
-      "title": "CodeTheCure Winter Hackathon: Advancing the Future of Oncology",
-      "url": "https://codethecure-winter-hackathon.devpost.com/",
-      "deadline": "Dec 19, 2026 - Jan 06, 2027",
-      "prize": "$0",
-      "source": "Devpost",
-      "closing_soon": true,
-      "days_left": 5
+      "days_left": 3
     }
   ],
   "bug_bounties": [
@@ -652,13 +636,6 @@
   ],
   "hn_stories": [
     {
-      "title": "Claude Sift Beacon Evidence",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "summary": "<a href=\"https:&#x2F;&#x2F;x.com&#x2F;DavidRBellamy&#x2F;status&#x2F;2138458339247833340\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;DavidRBellamy&#x2F;status&#x2F;2138458339247833340</a><p><i>Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain</i>:<p><",
-      "published": "2026-12-31T16:22:24Z",
-      "source": "Hacker News"
-    },
-    {
       "title": "River-1-Base: 2.66T-parameter open-weight model",
       "url": "https://river.ai/river-1-base",
       "summary": "<a href=\"https:&#x2F;&#x2F;x.com&#x2F;river_ai_inc&#x2F;status&#x2F;2138699338805301254\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;river_ai_inc&#x2F;status&#x2F;2138699338805301254</a>",
@@ -666,45 +643,52 @@
       "source": "Hacker News"
     },
     {
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-      "summary": "",
-      "published": "2026-12-31T22:05:10Z",
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "summary": "Last time I posted this, 11\nmonths ago: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=46796779",
+      "published": "2027-01-01T13:04:49Z",
       "source": "Hacker News"
     },
     {
-      "title": "Nice Plaintext Formats",
-      "url": "https://aartaka.me/plaintext-formats.html",
-      "summary": "",
-      "published": "2026-12-29T15:18:35Z",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "summary": "If 2026 has taught us anything, it&#x27;s that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic&#x27;s recent fall from grace people are also re-learning that relying on a single vendo",
+      "published": "2027-01-01T14:12:19Z",
       "source": "Hacker News"
     },
     {
-      "title": "Humans will walk on the moon again before HS2 is finished",
-      "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
       "summary": "",
-      "published": "2026-12-31T19:26:24Z",
+      "published": "2027-01-01T15:42:20Z",
       "source": "Hacker News"
     },
     {
-      "title": "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
-      "url": "https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles",
-      "summary": "",
-      "published": "2026-12-31T14:36:05Z",
+      "title": "Stewart Brand has died",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "summary": "<a href=\"https:&#x2F;&#x2F;unwall.app&#x2F;www.nytimes.com&#x2F;2027&#x2F;01&#x2F;01&#x2F;us&#x2F;stewart-brand-dead.html\" rel=\"nofollow\">https:&#x2F;&#x2F;unwall.app&#x2F;www.nytimes.com&#x2F;2027&#x2F;01&#x2F;01&#x2F;us&#x2F;stewart-bra...</a>, <a href=\"https:&#x2F;&#x2F;archive.ph&#x2F;U14RQ\" rel",
+      "published": "2027-01-02T02:42:33Z",
       "source": "Hacker News"
     },
     {
-      "title": "Another jaguar spotted in Arizona, raising hope for species in US",
-      "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
-      "summary": "",
-      "published": "2026-12-30T04:35:53Z",
+      "title": "Show HN: OoOpsie \u2013 Out-of-order pipeline simulator and interactive explorer",
+      "url": "https://ooopsie.dev/",
+      "summary": "A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my &quot;retirement plan&quot; except I was able to do it before I retired...<p>AI Disclaimer: site was written with heavy AI assistance (<a href=\"https:&#x2F;&#",
+      "published": "2027-01-01T13:29:19Z",
       "source": "Hacker News"
     },
     {
-      "title": "AI isn't out of control. Its CEOs are",
-      "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+      "title": "Vim flaw allows Linux, macOS command execution when opening files",
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "summary": "<a href=\"https:&#x2F;&#x2F;www.bleepingcomputer.com&#x2F;news&#x2F;security&#x2F;vim-flaw-lets-a-crafted-text-file-run-commands-when-opened&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.bleepingcomputer.com&#x2F;news&#x2F;security&#x2F;vim-flaw-lets...</a>",
+      "published": "2026-12-28T19:09:21Z",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
       "summary": "",
-      "published": "2027-01-01T01:20:18Z",
+      "published": "2027-01-01T20:54:03Z",
       "source": "Hacker News"
     }
   ]

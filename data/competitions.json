@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01T07:14:59.920239+00:00",
+  "fetched_at": "2027-01-02T06:46:10.661039+00:00",
   "mlh_season_year": 2027,
   "season_quarter": "Q1 2027",
   "competitions": [
@@ -46,6 +46,13 @@
       "source": "Devpost"
     },
     {
+      "title": "Interlake Programming Club 2026 Winter Hackathon",
+      "url": "https://ipc-26-winter-hackathon.devpost.com/",
+      "deadline": "Jan 02 - 04, 2027",
+      "prize": "$0",
+      "source": "Devpost"
+    },
+    {
       "title": "AQX Sports Analytics Data Bowl 5.0",
       "url": "https://aqxanalyticsfive.devpost.com/",
       "deadline": "Dec 20, 2026 - Jan 05, 2027",
@@ -63,13 +70,6 @@
       "title": "New years goal hackothon",
       "url": "https://thanksgiving-code.devpost.com/",
       "deadline": "Jan 01 - 07, 2027",
-      "prize": "$0",
-      "source": "Devpost"
-    },
-    {
-      "title": "AI in Finance: Investing & Financial Decisions",
-      "url": "https://ai-in-finance-investing.devpost.com/",
-      "deadline": "Dec 10, 2026 - Jan 10, 2027",
       "prize": "$0",
       "source": "Devpost"
     },

@@ -1,69 +1,69 @@
 {
-  "fetched_at": "2027-01-01T07:15:07.421134+00:00",
+  "fetched_at": "2027-01-02T06:46:16.971157+00:00",
   "hot_topics": [
     {
       "type": "repo",
-      "title": "freeCodeCamp/freeCodeCamp",
-      "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
-      "url": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "big_question": "How can you contribute to the curriculum to help the next generation of developers?",
-      "head_fake": "The ultimate open-source classroom is waiting for your pull request."
+      "title": "public-apis/public-apis",
+      "description": "A collective list of free APIs",
+      "url": "https://github.com/public-apis/public-apis",
+      "big_question": "How can you build a full-stack project without spending a dime on backend services?",
+      "head_fake": "Stop paying for APIs you don't need. This list is your free tier to the moon."
     },
     {
       "type": "repo",
-      "title": "EbookFoundation/free-programming-books",
-      "description": ":books: Freely available programming books",
-      "url": "https://github.com/EbookFoundation/free-programming-books",
-      "big_question": "Which free resource can fill the gap in your current learning path?",
-      "head_fake": "Stop paying for knowledge that is already free and open."
+      "title": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "url": "https://github.com/obra/superpowers",
+      "big_question": "Can structured agentic workflows actually improve code quality over raw LLM generation?",
+      "head_fake": "Your AI agent is smart but chaotic. This framework gives it a brain and a spine."
     },
     {
       "type": "hn",
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "description": "A massive open-weight model release from River AI.",
-      "url": "https://river.ai/river-1-base",
-      "big_question": "What does a 2.66T parameter open model mean for local inference capabilities?",
-      "head_fake": "The open-source frontier just shifted with a massive parameter count."
+      "title": "Outperforming Rust's HashMap with 300 Lines of C",
+      "description": "A technical deep dive into optimizing hash map performance in C.",
+      "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+      "big_question": "Does 'Rust is fast' hold up against highly optimized C implementations in niche cases?",
+      "head_fake": "Rust fans, brace yourselves. 300 lines of C just beat the standard library."
     },
     {
       "type": "hn",
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "description": "Discussion on the reliability of AI-generated audits in scientific research.",
-      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-      "big_question": "Can AI be trusted to validate the integrity of academic research?",
-      "head_fake": "The intersection of AI and academic integrity is under the microscope."
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "description": "A paper on implementing speech detection in a tiny C footprint.",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "big_question": "How much of modern AI functionality can be replicated with traditional signal processing?",
+      "head_fake": "You don't need a GPU to hear. 18 KiB of C is all it takes."
     },
     {
       "type": "competition",
       "title": "Hack Canada 2027",
-      "description": "A major Canadian hackathon for developers and students.",
+      "description": "A major national hackathon for Canadian developers and students.",
       "url": "https://hackcanada.org",
-      "big_question": "How can you leverage this platform to build a portfolio-worthy project?",
-      "head_fake": "One of the largest student developer events in Canada is approaching."
+      "big_question": "What is the most impactful project you can build in 48 hours with a team of strangers?",
+      "head_fake": "The biggest stage in Canada is calling. Bring your best code and your worst sleep schedule."
     },
     {
       "type": "bugbounty",
       "title": "Twilio",
-      "description": "Public bug bounty program for Twilio's communication platform.",
+      "description": "Public bug bounty program for the Twilio communication platform.",
       "url": "https://hackerone.com/twilio",
-      "big_question": "What security vulnerabilities exist in high-traffic communication APIs?",
-      "head_fake": "A high-value target for those interested in API security and infrastructure."
+      "big_question": "Where are the security gaps in the infrastructure that powers global SMS and voice?",
+      "head_fake": "If you can break the pipes that connect the world, you get paid. Twilio is listening."
     },
     {
       "type": "floater",
-      "title": "The Rise of Agentic Frameworks",
-      "description": "New tools like superpowers and orca are changing how developers interact with AI agents.",
-      "url": "https://github.com/obra/superpowers",
-      "big_question": "Are agentic frameworks the next major shift in software development methodology?",
-      "head_fake": "The way we code is evolving from writing code to managing agents."
+      "title": "The Vim Flaw",
+      "description": "A critical vulnerability in Vim allows command execution on Linux and macOS.",
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "big_question": "How do we secure the tools we trust implicitly in our daily workflow?",
+      "head_fake": "Your editor is a backdoor. Update Vim or risk executing arbitrary code on open."
     },
     {
       "type": "floater",
-      "title": "Open-Source AI Ecosystem Growth",
-      "description": "A surge in open-source AI tools and models is democratizing access to advanced technology.",
-      "url": "https://github.com/openclaw/openclaw",
-      "big_question": "How will the proliferation of open-source AI tools impact proprietary software markets?",
-      "head_fake": "The barrier to entry for advanced AI development is rapidly disappearing."
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "description": "Simon Willison's analysis of the shift towards agentic tool use in LLMs.",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "big_question": "Is the future of AI not better models, but better orchestration of existing tools?",
+      "head_fake": "Stop training bigger brains. Start building better hands. The loop is the new model."
     }
   ]
 }
